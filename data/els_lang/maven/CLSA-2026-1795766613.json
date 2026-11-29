@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795766613",
+  "modified": "2026-11-29T14:17:21Z",
+  "published": "2026-11-27T09:03:34Z",
+  "summary": "TuxCare security update for com.amazonaws:aws-java-sdk-s3 (1 CVE)",
+  "details": "TuxCare rebuilt com.amazonaws:aws-java-sdk-s3 to address 1 CVE. Fixed in 1.11.820-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-31159"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.amazonaws:aws-java-sdk-s3",
+        "purl": "pkg:maven/com.amazonaws/aws-java-sdk-s3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.11.820"
+            },
+            {
+              "fixed": "1.11.820-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.11.820",
+        "1.11.820-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.11.820",
+          "fixed_version": "1.11.820-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

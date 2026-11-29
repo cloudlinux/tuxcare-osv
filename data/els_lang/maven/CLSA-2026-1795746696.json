@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795746696",
+  "modified": "2026-11-29T14:17:21Z",
+  "published": "2026-11-27T03:31:37Z",
+  "summary": "TuxCare security update for org.springframework.integration:spring-integration-ftp (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.integration:spring-integration-ftp to address 1 CVE. Fixed in 5.3.4.RELEASE-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-59416"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.integration:spring-integration-ftp",
+        "purl": "pkg:maven/org.springframework.integration/spring-integration-ftp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.4.RELEASE"
+            },
+            {
+              "fixed": "5.3.4.RELEASE-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.4.RELEASE",
+        "5.3.4.RELEASE-tuxcare.1",
+        "5.3.4.RELEASE-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.4.RELEASE",
+          "fixed_version": "5.3.4.RELEASE-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

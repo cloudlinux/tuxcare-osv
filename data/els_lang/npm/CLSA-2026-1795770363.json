@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795770363",
+  "modified": "2026-11-29T14:17:21Z",
+  "published": "2026-11-27T10:06:04Z",
+  "summary": "TuxCare security update for form-data (2 CVEs)",
+  "details": "TuxCare rebuilt form-data to address 2 CVEs. Fixed in 3.0.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-7783",
+    "CVE-2026-12143"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "form-data",
+        "purl": "pkg:npm/form-data"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.0",
+          "fixed_version": "3.0.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
