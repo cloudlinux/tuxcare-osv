@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2024-1720777628",
-  "summary": "Update of bind",
+  "summary": "bind: Fix of CVE-2023-4408",
   "affected": [
     {
       "package": {
@@ -324,13 +324,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2023-4408"
+  ],
   "published": "2024-07-12T09:47:11Z",
-  "modified": "2024-07-12T09:47:11Z",
+  "modified": "2026-11-29T10:09:15Z",
   "details": "- Bump the epoch to fix package upgrade",
   "references": [
     {
       "url": "https://errata.tuxcare.com/centos7-els/CLSA-2024-1720777628.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4408",
       "type": "ADVISORY"
     }
   ]
