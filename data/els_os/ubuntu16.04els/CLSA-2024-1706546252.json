@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2024-1706546252",
-  "summary": "Fix of 10 CVEs",
+  "summary": "Update of linux-meta",
   "affected": [
     {
       "package": {
@@ -697,7 +697,7 @@
     "CVE-2023-34324"
   ],
   "published": "2024-01-29T16:37:35Z",
-  "modified": "2024-01-29T16:37:35Z",
+  "modified": "2026-11-29T10:16:03Z",
   "details": "   * CVE-url: https://ubuntu.com/security/CVE-2022-36402\n     - drm/vmwgfx: Add support for SVGA3dCmdDefineGBSurface_v3\n     - drm/vmwgfx: Add SM4_1 flag\n     - drm/vmwgfx: Add CAP2 support in vmwgfx\n     - drm/vmwgfx: Bump version patchlevel and date\n     - drm/vmwgfx: Expose SM4_1 param to user space\n     - drm/vmwgfx: Update the device headers\n     - drm/vmwgfx: Fix shader stage validation\n   * CVE-url: https://ubuntu.com/security/CVE-2023-6040\n     - netfilter: nf_tables: Reject tables of unsupported family\n   * CVE-2023-4244 // CVE-url: https://ubuntu.com/security/CVE-2023-4244\n     - netfilter: nf_tables: don't skip expired elements during walk\n     - netfilter: nf_tables: GC transaction API to avoid race with control plane\n     - netfilter: nf_tables: adapt set backend to use GC transaction API\n     - netfilter: nf_tables: remove busy mark and gc batch API\n     - netfilter: nf_tables: fix GC transaction races with netns and netlink event\n       exit path\n     - netfilter: nf_tables: GC transaction race with netns dismantle\n     - netfilter: nf_tables: GC transaction race with abort path\n   * CVE-url: https://ubuntu.com/security/CVE-2023-4244\n     - netfilter: nf_tables: pass ctx to nf_tables_expr_destroy()\n     - netfilter: nf_tables: use net_generic infra for transaction data\n     - netfilter: nftables: add nft_pernet() helper function\n     - netfilter: nftables: rename set element data activation/deactivation\n       functions\n     - netfilter: nf_tables: fix chain dependency validation\n     - netfilter: nf_tables: place all set backends in one single module\n     - netfilter: nf_tables: make sets built-in\n   * Bionic update: upstream stable patchset 2022-07-06 (LP: #1980879) // CVE-\n     url: https://ubuntu.com/security/CVE-2022-48619\n     - Input: add bounds checking to input_set_capability()\n   * CVE-url: https://ubuntu.com/security/CVE-2023-51780\n     - atm: Fix Use-After-Free in do_vcc_ioctl\n   * CVE-url: https://ubuntu.com/security/CVE-2023-51782\n     - net/rose: Fix Use-After-Free in rose_ioctl\n   * CVE-url: https://ubuntu.com/security/CVE-2023-51781\n     - appletalk: Fix Use-After-Free in atalk_ioctl\n   * CVE-url: https://ubuntu.com/security/CVE-2023-0597\n     - random32: add noise from network and scheduling activity\n   * CVE-2023-51779 // CVE-url: https://ubuntu.com/security/CVE-2023-51779\n     - Bluetooth: af_bluetooth: Fix Use-After-Free in bt_sock_recvmsg\n   * Jammy update: v5.15.135 upstream stable release (LP: #2045809) // CVE-url:\n     https://ubuntu.com/security/CVE-2023-34324\n     - xen/events: replace evtchn_rwlock with RCU\n   * kernel crash : net_sched  race condition in tcindex_destroy()\n     (LP: #1825942) // CVE-url: https://ubuntu.com/security/CVE-2023-34324\n     - RCU, workqueue: Implement rcu_work\n   * Miscellaneous Ubuntu changes\n     - [Config] updateconfigs for CONFIG_NFT_SET_RBTREE CONFIG_NFT_SET_HASH\n       CONFIG_NFT_SET_BITMAP\n   * Miscellaneous upstream changes\n     - drm/vmwgfx: Use enum to represent graphics context capabilities",
   "references": [
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2023-1695901043",
-  "summary": "Fix of 5 CVEs",
+  "summary": "Update of linux-meta",
   "affected": [
     {
       "package": {
@@ -692,7 +692,7 @@
     "CVE-2023-4921"
   ],
   "published": "2023-09-28T11:37:27Z",
-  "modified": "2023-09-28T11:37:27Z",
+  "modified": "2026-11-29T10:16:11Z",
   "details": "\n   * CVE-url: https://ubuntu.com/security/CVE-2023-42753\n     - netfilter: ipset: add the missing IP_SET_HASH_WITH_NET0 macro for\n       ip_set_hash_netportnet.c\n   * CVE-2022-40982 // CVE-url: https://ubuntu.com/security/CVE-2022-40982\n     - init: Provide arch_cpu_finalize_init()\n     - x86/cpu: Switch to arch_cpu_finalize_init()\n     - init: Remove check_bugs() leftovers\n     - x86/speculation: Add Gather Data Sampling mitigation\n     - x86/speculation: Add force option to GDS mitigation\n     - x86/speculation: Add Kconfig option for GDS\n     - KVM: Add GDS_NO support to KVM\n   * CVE-url: https://ubuntu.com/security/CVE-2022-40982\n     - vmlinux.lds.h: Create section for protection against instrumentation\n     - x86/cpu: Move arch_smt_update() to a neutral place\n   * CVE-2023-20588 // CVE-url: https://ubuntu.com/security/CVE-2023-20588\n     - x86/bugs: Increase the x86 bugs vector size to two u32s\n     - x86/CPU/AMD: Do not leak quotient data after a division by 0\n     - x86/CPU/AMD: Fix the DIV(0) initial fix attempt\n   * CVE-2023-3863 // CVE-url: https://ubuntu.com/security/CVE-2023-3863\n     - nfc: llcp: simplify llcp_sock_connect() error paths\n     - net: nfc: Fix use-after-free caused by nfc_llcp_find_local\n   * CVE-url: https://ubuntu.com/security/CVE-2023-3863\n     - nfc: Fix to check for kmemdup failure\n   * CVE-url: https://ubuntu.com/security/CVE-2023-4921\n     - net: sched: sch_qfq: Fix UAF in qfq_dequeue()\n   * Miscellaneous Ubuntu changes\n     - [Config] CONFIG_GDS_FORCE_MITIGATION=n",
   "references": [
     {

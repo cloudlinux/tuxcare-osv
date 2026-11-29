@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2025-1755791708",
-  "summary": "Update of linux-firmware",
+  "summary": "linux-firmware: Fix of CVE-2023-31315",
   "affected": [
     {
       "package": {
@@ -344,13 +344,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2023-31315"
+  ],
   "published": "2025-08-21T15:55:12Z",
-  "modified": "2025-08-21T15:55:12Z",
+  "modified": "2026-11-29T10:14:49Z",
   "details": "- Addition AMD CPU microcode for processor family 0x19:\n  cpuid:0x00A70FC0(ver:0x0A70C005), cpuid:0x00A70F52(ver:0x0A705206),\n  cpuid:0x00A00F82(ver:0x0A00820C), cpuid:0x00A40F41(ver:0x0A404107),\n  cpuid:0x00A70F80(ver:0x0A708007), cpuid:0x00A20F10(ver:0x0A20102D),\n  cpuid:0x00A70F41(ver:0x0A704107), cpuid:0x00A60F12(ver:0x0A601209),\n  cpuid:0x00A10F81(ver:0x0A108108), cpuid:0x00A50F00(ver:0x0A500011),\n  cpuid:0x00A20F12(ver:0x0A201210);\n- Addition AMD CPU microcode for processor family 0x17:\n  cpuid:0x00870F10(ver:0x08701034), cpuid:0x00860F01(ver:0x0860010D),\n  cpuid:0x00860F81(ver:0x08608108);\n- Update AMD CPU microcode for processor family 0x17:\n  cpuid:0x008A0F00(ver:0x08A0000A);",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/rhel7els/CLSA-2025-1755791708.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31315",
       "type": "ADVISORY"
     }
   ]

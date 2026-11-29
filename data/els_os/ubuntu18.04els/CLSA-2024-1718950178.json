@@ -709,11 +709,99 @@
     "CVE-2024-26791"
   ],
   "published": "2024-06-21T06:09:41Z",
-  "modified": "2024-06-21T06:09:41Z",
+  "modified": "2026-11-29T10:39:34Z",
   "details": "   * CVE-url: https://ubuntu.com/security/CVE-2024-26764\n     - aio: remove an outdated BUG_ON and comment in aio_complete\n     - aio: remove the extra get_file/fput pair in io_submit_one\n     - aio: refactor read/write iocb setup\n     - fs/aio: Restrict kiocb_set_cancel_fn() to I/O submitted via libaio\n   * CVE-url: https://ubuntu.com/security/CVE-2024-36971\n     - net: fix __dst_negative_advice() race\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26840\n     - cachefiles: fix memory leak in cachefiles_add_cache()\n   * CVE-url: https://ubuntu.com/security/CVE-2021-47543\n     - perf report: Fix memory leaks around perf_tip()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-27405\n     - usb: gadget: ncm: Handle decoding of multiple NTB's in unwrap call\n     - usb: gadget: ncm: Avoid dropping datagrams of properly parsed NTBs\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26779\n     - wifi: mac80211: fix race condition on enabling fast-xmit\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26772\n     - ext4: avoid allocating blocks from corrupted group in ext4_mb_find_by_goal()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26845\n     - scsi: target: core: Add TMF to tmr_list handling\n   * CVE-url: https://ubuntu.com/security/CVE-2021-47063\n     - drm: bridge/panel: Cleanup connector on bridge detach\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26804\n     - net: ip_tunnel: prevent perpetual headroom growth\n   * CVE-url: https://ubuntu.com/security/CVE-2024-27410\n     - wifi: nl80211: reject iftype change with mesh ID change\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26793\n     - gtp: fix use-after-free and null-ptr-deref in gtp_newlink()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26754\n     - gtp: fix use-after-free and null-ptr-deref in gtp_genl_dump_pdp()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26839\n     - IB/hfi1: Fix a memleak in init_credit_return\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26773\n     - ext4: avoid allocating blocks from corrupted group in\n       ext4_mb_try_best_found()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-27413\n     - efi/capsule-loader: fix incorrect allocation size\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26736\n     - afs: Increase buffer size in afs_update_volume_status()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26777\n     - fbdev: sis: Error out if pixclock equals zero\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26778\n     - fbdev: savage: Error out if pixclock equals zero\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26763\n     - dm-crypt: don't modify the data when using authenticated encryption\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26733\n     - arp: Prevent overflow in arp_req_get().\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26791\n     - btrfs: dev-replace: properly validate device names",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1718950178.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-47063",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-47543",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26733",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26736",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26754",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26763",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26764",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26772",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26773",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26777",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26778",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26779",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26791",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26793",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26804",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26839",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26840",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26845",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27405",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27410",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27413",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-36971",
       "type": "ADVISORY"
     }
   ]

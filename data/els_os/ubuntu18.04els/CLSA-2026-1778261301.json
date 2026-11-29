@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1778261301",
-  "summary": "Update of linux",
+  "summary": "Fix CVE(s): CVE-2026-43284",
   "affected": [
     {
       "package": {
@@ -444,13 +444,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2026-43284"
+  ],
   "published": "2026-05-08T19:47:44Z",
-  "modified": "2026-05-08T19:47:44Z",
+  "modified": "2026-11-29T10:16:11Z",
   "details": "   * Miscellaneous upstream changes\n     - xfrm: esp: avoid in-place decrypt on shared skb frags",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1778261301.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43284",
       "type": "ADVISORY"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2023-1684277794",
-  "summary": "Fix CVE(s): CVE-2022-1012",
+  "summary": "Update of linux-meta",
   "affected": [
     {
       "package": {
@@ -688,7 +688,7 @@
     "CVE-2022-1012"
   ],
   "published": "2023-05-16T22:56:40Z",
-  "modified": "2023-05-16T22:56:40Z",
+  "modified": "2026-11-29T10:16:03Z",
   "details": "\n   * Bionic update: upstream stable patchset 2022-09-12 (LP: #1989374) //\n     CVE-2022-1012\n     - tcp: use different parts of the port_offset for index and offset\n     - tcp: add small random increments to the source port\n     - tcp: dynamically allocate the perturb table used by source ports\n     - tcp: increase source port perturb table to 2^16\n     - tcp: drop the hash_32() part from the index calculation\n   * Bionic update: upstream stable patchset 2022-09-12 (LP: #1989374)\n     - tcp: add some entropy in __inet_hash_connect()\n   * Bionic update: upstream stable patchset 2022-07-06 (LP: #1980879) //\n     CVE-2022-1012\n     - tcp: resalt the secret every 10 seconds\n     - secure_seq: use the 64 bits of the siphash for port offset calculation\n   * Bionic update: upstream stable patchset 2022-07-06 (LP: #1980879)\n     - tcp: change source port randomizarion at connect() time\n   * Miscellaneous upstream changes\n     - Revert \"tcp: drop the hash_32() part from the index calculation\"\n     - Revert \"tcp: increase source port perturb table to 2^16\"\n     - Revert \"tcp: dynamically allocate the perturb table used by source ports\"\n     - Revert \"tcp: add small random increments to the source port\"\n     - Revert \"tcp: resalt the secret every 10 seconds\"\n     - Revert \"tcp: use different parts of the port_offset for index and offset\"\n     - Revert \"secure_seq: use the 64 bits of the siphash for port offset\n       calculation\"\n     - Revert \"tcp: change source port randomizarion at connect() time\"\n     - Revert \"secure_seq: use SipHash in place of MD5\"\n     - Revert \"tcp: allow to turn tcp timestamp randomization off\"\n     - Revert \"tcp/dccp: better use of ephemeral ports in connect()\"\n     - tcp/dccp: better use of ephemeral ports in connect()\n     - tcp: randomize tcp timestamp offsets for each connection\n     - tcp: allow to turn tcp timestamp randomization off\n     - secure_seq: use SipHash in place of MD5",
   "references": [
     {

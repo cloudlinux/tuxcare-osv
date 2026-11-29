@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792769384",
-  "summary": "Update of linux",
+  "summary": "Fix CVE(s): CVE-2026-99284",
   "affected": [
     {
       "package": {
@@ -724,13 +724,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2026-99284"
+  ],
   "published": "2026-11-12T06:52:50Z",
-  "modified": "2026-11-12T06:52:50Z",
+  "modified": "2026-11-29T10:14:10Z",
   "details": "   * Bump kernel ABI to 52: ship the ELS kernel as 5.10.0-52-*, distinct from\n     the prior 5.10.0-51.\n   * Miscellaneous upstream changes\n     - net: skbuff: propagate shared-frag marker in skb_zerocopy()",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1792769384.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99284",
       "type": "ADVISORY"
     }
   ]

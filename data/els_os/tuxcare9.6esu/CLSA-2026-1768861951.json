@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1768861951",
-  "summary": "Update of gnutls",
+  "summary": "gnutls: Fix of CVE-2025-6395",
   "affected": [
     {
       "package": {
@@ -104,13 +104,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2025-6395"
+  ],
   "published": "2026-01-19T22:32:35Z",
-  "modified": "2026-01-19T22:32:35Z",
+  "modified": "2026-11-29T10:15:53Z",
   "details": "- Backport CVE fixes\n- Bump version to solve conflict with community package",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1768861951.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-6395",
       "type": "ADVISORY"
     }
   ]

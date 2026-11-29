@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2025-1740645619",
-  "summary": "Update of tomcat9",
+  "summary": "Fix CVE(s): CVE-2024-38286",
   "affected": [
     {
       "package": {
@@ -164,13 +164,19 @@
       ]
     }
   ],
-  "upstream": [],
+  "upstream": [
+    "CVE-2024-38286"
+  ],
   "published": "2025-02-27T08:40:24Z",
-  "modified": "2025-02-27T08:40:24Z",
+  "modified": "2026-11-29T10:16:11Z",
   "details": "   * Internal tests:\n     - debian/test_certs/*:\n       Update the keystore files and certificates from the upstream branch\n       9.0.x to fix internal tests",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2025-1740645619.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38286",
       "type": "ADVISORY"
     }
   ]
