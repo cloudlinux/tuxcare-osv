@@ -248,11 +248,15 @@
     "CVE-2024-0450"
   ],
   "published": "2024-08-21T16:55:49Z",
-  "modified": "2024-08-21T16:55:49Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Prevent Quoted-Overlap Zip-Bombs\n     - debian/patches/CVE-2024-0450.patch: Protect zipfile from quoted-overlap\n       zipbomb by raising BadZipFile when trying to read an entry that overlaps\n       with other entry or central directory\n     - CVE-2024-0450",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1724259346.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0450",
       "type": "ADVISORY"
     }
   ]

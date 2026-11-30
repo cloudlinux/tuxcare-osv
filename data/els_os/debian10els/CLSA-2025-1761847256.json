@@ -709,11 +709,19 @@
     "CVE-2023-25584"
   ],
   "published": "2025-10-30T18:00:59Z",
-  "modified": "2025-10-30T18:00:59Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: multiple vulnerabilities in vms-alpha.c parse_module\n     - debian/patches/CVE-2022-47673_CVE-2023-25584-*.patch: fix null pointer\n       dereference in parse_module by adding return value checking for\n       bfd_zalloc calls, fix potential out of bounds memory access\n       in DST record parsing loop\n     - CVE-2022-47673, CVE-2023-25584",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761847256.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-47673",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25584",
       "type": "ADVISORY"
     }
   ]

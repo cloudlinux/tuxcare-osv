@@ -428,11 +428,15 @@
     "CVE-2026-24481"
   ],
   "published": "2026-03-16T13:37:06Z",
-  "modified": "2026-03-16T13:37:06Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: heap information disclosure in PSD handler\n     - debian/patches/CVE-2026-24481.patch: zero-initialize pixel buffer\n       in ReadPSDChannelZip to prevent heap info leak when ZIP-compressed\n       layer data decompresses to fewer bytes than expected\n     - CVE-2026-24481",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1773668222.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24481",
       "type": "ADVISORY"
     }
   ]

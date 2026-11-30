@@ -90,11 +90,15 @@
     "CVE-2022-2068"
   ],
   "published": "2022-07-14T16:09:25Z",
-  "modified": "2022-07-14T16:09:25Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY REGRESSION: Invalid fix for CVE-2022-1473\n     - debian/patches/CVE-2022-1473.patch: removing unnecessary patch since\n       this version is actually not affected\n   * SECURITY UPDATE: c_rehash script allows command injection\n     - debian/patches/CVE-2022-1292.patch: switch to upstream patch, and\n       apply it before c_rehash-compat.patch\n     - debian/patches/CVE-2022-2068.patch: fix file operations in\n       tools/c_rehash.in\n     - debian/patches/c_rehash-compat.patch: updated patch to apply after\n       the security updates\n     - CVE-2022-2068",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1657814965",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2068",
       "type": "ADVISORY"
     }
   ]

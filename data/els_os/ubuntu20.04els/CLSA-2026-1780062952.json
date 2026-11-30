@@ -88,11 +88,15 @@
     "CVE-2026-28389"
   ],
   "published": "2026-05-29T13:55:57Z",
-  "modified": "2026-05-29T13:55:57Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: NULL pointer dereference in CMS EnvelopedData processing\n     when a KeyAgreeRecipientInfo message omits the optional parameters field of\n     KeyEncryptionAlgorithmIdentifier. Both dh_cms_set_shared_info() and\n     ecdh_cms_set_shared_info() dereference alg->parameter without a NULL check,\n     allowing a remote attacker to crash applications that process untrusted CMS\n     data (e.g. S/MIME decryption), causing Denial of Service before any\n     authentication or cryptographic operations occur.\n     - debian/patches/CVE-2026-28389.patch: use X509_ALGOR_get0() to safely\n       extract algorithm OID and parameter type/value in dh_cms_set_shared_info()\n       in crypto/dh/dh_ameth.c and ecdh_cms_set_shared_info() in\n       crypto/ec/ec_ameth.c instead of dereferencing alg->parameter directly\n     - CVE-2026-28389",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1780062952.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28389",
       "type": "ADVISORY"
     }
   ]

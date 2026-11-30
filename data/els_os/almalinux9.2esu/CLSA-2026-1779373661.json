@@ -48,11 +48,15 @@
     "CVE-2024-26306"
   ],
   "published": "2026-05-21T14:27:53Z",
-  "modified": "2026-05-21T14:27:53Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2024-26306: use OAEP padding instead of PKCS1 padding for OpenSSL to\n  address timing side-channel in RSA authentication. Note: peers running\n  patched and unpatched iperf3 will fail to authenticate unless the legacy\n  behavior is explicitly opted into via --use-pkcs1-padding on both ends.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1779373661.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26306",
       "type": "ADVISORY"
     }
   ]

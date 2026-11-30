@@ -408,11 +408,15 @@
     "CVE-2022-3437"
   ],
   "published": "2023-02-02T21:14:46Z",
-  "modified": "2023-02-02T21:14:46Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: heap-based buffer overflows in Heimdal ARC4 and DES3\n     - debian/patches/CVE-2022-3437.patch: add extra NULL pointer and buffer\n       boundaries checks, fix undefined behaviour and input data length\n       calculations, remove accidentally duplicated code in arcfour.c\n     - CVE-2022-3437",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2023-1675372486",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3437",
       "type": "ADVISORY"
     }
   ]

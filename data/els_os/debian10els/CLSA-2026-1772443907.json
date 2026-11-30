@@ -168,11 +168,15 @@
     "CVE-2025-14524"
   ],
   "published": "2026-03-02T09:31:51Z",
-  "modified": "2026-03-02T09:31:51Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: bearer token leakage to IMAP/LDAP/POP3/SMTP hosts via\n     cross-protocol redirects\n     - debian/patches/CVE-2025-14524.patch: Require permission when redirected\n       for bearer use and prevent sending bearer token to other hosts; fix\n       unconditional reuse of oauth bearer during redirects.\n     - CVE-2025-14524",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1772443907.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14524",
       "type": "ADVISORY"
     }
   ]

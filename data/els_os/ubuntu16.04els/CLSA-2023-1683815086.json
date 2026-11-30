@@ -329,11 +329,19 @@
     "CVE-2023-29007"
   ],
   "published": "2023-05-11T14:24:53Z",
-  "modified": "2023-05-11T14:24:53Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: By feeding specially crafted input to\n     `git apply --reject`, a path outside the working tree can be\n     overwritten with partially controlled contents (corresponding to the\n     rejected hunk(s) from the given patch)\n     - debian/patches/CVE-2023-25652.patch: removing a link instead of\n       writing into\n     - CVE-2023-25652\n   * SECURITY UPDATE: A specially crafted `.gitmodules` file with submodule\n     URLs that are longer than 1024 characters can used to exploit a bug in\n     `config.c::git_config_rename_section_in_file()` that can lead to a\n     remote code execution\n     - debian/patches/CVE-2023-29007.patch: restrict the config file line\n       length to parse it whole either as a section or as a parameter\n     - CVE-2023-29007",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1683815086",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25652",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-29007",
       "type": "ADVISORY"
     }
   ]

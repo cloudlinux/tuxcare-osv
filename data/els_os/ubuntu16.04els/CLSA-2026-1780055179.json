@@ -328,11 +328,15 @@
     "CVE-2026-46483"
   ],
   "published": "2026-05-29T11:46:24Z",
-  "modified": "2026-05-29T11:46:24Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: command injection in tar plugin Vimuntar()\n     - debian/patches/CVE-2026-46483.patch: pass shellescape(tartail, 1)\n       instead of shellescape(tartail) in the two :!gunzip / :!gzip -d\n       lines of runtime/autoload/tar.vim::tar#Vimuntar() so Vim's\n       special characters (!, %, #) are escaped before the filename\n       reaches the shell; matches upstream patch 9.2.0479\n     - CVE-2026-46483",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1780055179.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46483",
       "type": "ADVISORY"
     }
   ]

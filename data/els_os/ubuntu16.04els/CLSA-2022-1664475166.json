@@ -429,11 +429,19 @@
     "CVE-2022-2795"
   ],
   "published": "2022-09-29T18:12:46Z",
-  "modified": "2022-09-29T18:12:46Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: degrade resolver performance\n     - debian/patches/CVE-2022-2795.patch: adds limits in fctx_getaddresses\n       to avoid spending excessive amounts of time on processing large\n       delegations in resolver code in lib/dns/resolver.c.\n     - CVE-2022-2795\n   * SECURITY UPDATE: memory leak\n     - debian/patches/CVE-2022-38177.patch: avoid return DST_RET when there is a\n       signature length mismatch in lib/dns/opensslecdsa_link.c.\n     - CVE-2022-38177",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1664475166",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2795",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-38177",
       "type": "ADVISORY"
     }
   ]

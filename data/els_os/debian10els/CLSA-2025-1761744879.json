@@ -48,11 +48,15 @@
     "CVE-2019-9923"
   ],
   "published": "2025-10-29T13:34:44Z",
-  "modified": "2025-10-29T13:34:44Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: NULL pointer dereference\n     - debian/patches/CVE-2019-9923.patch: fix a NULL pointer dereference when\n       parsing certain archives that have malformed extended headers in\n       pax_decode_header() in sparse.c\n     - CVE-2019-9923",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761744879.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9923",
       "type": "ADVISORY"
     }
   ]

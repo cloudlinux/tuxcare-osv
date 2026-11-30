@@ -128,11 +128,15 @@
     "CVE-2021-28831"
   ],
   "published": "2021-10-28T22:12:34Z",
-  "modified": "2021-10-28T22:12:34Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: operation on invalid pointer\n     - debian/patches/CVE-2021-28831.patch: decompress_gunzip.c mishandles the error bit\n       on the huft_build result pointer, with a resultant invalid free\n       or segmentation fault, via malformed gzip data.\n     - CVE-2021-28831",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459154",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28831",
       "type": "ADVISORY"
     }
   ]

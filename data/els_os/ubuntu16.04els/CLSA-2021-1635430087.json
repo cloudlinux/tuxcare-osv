@@ -249,11 +249,19 @@
     "CVE-2021-3733"
   ],
   "published": "2021-10-28T14:08:07Z",
-  "modified": "2021-10-28T14:08:07Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Denial of service\n     - debian/patches/CVE-2021-3737-*.patch: Fix http client infinite line reading (DoS) after\n       a HTTP 100 continue in Lib/http/client.py, Lib/test/test_httplib.py.\n     - CVE-2021-3737\n   * SECURITY UPDATE: Denial of service\n     - debian/patches/CVE-2021-3733.patch: fix a ReDoS in urllib\n       AbstractBasicAuthHandler in Lib/urllib/request.py.\n     - CVE-2021-3733",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635430087",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3733",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3737",
       "type": "ADVISORY"
     }
   ]

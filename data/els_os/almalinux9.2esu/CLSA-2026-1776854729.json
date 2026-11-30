@@ -69,11 +69,19 @@
     "CVE-2026-2443"
   ],
   "published": "2026-04-22T10:45:34Z",
-  "modified": "2026-04-22T10:45:34Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-1801: use CRLF as line boundary when parsing chunked encoding data\n  to prevent HTTP request smuggling via lone LF\n- CVE-2026-2443: reject Range header ends exceeding content length to prevent\n  out-of-bounds read in byte range handling",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1776854729.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1801",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2443",
       "type": "ADVISORY"
     }
   ]

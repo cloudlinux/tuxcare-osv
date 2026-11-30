@@ -428,11 +428,19 @@
     "CVE-2020-27767"
   ],
   "published": "2024-11-25T17:18:18Z",
-  "modified": "2024-11-25T17:18:18Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Undefined behavior due to values outside range in quantum.h\n     - debian/patches/CVE-2020-27767.patch: Fix quantum.h to include float.h to\n       handle min and max values for Quantum type\n     - debian/patches/CVE-2020-27767-1.patch: Fix ClampToQuantum function to\n       handle negative values correctly and prevent buffer overflow in quantum-\n       import.c\n     - CVE-2020-27767",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1732555093.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27767",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27769",
       "type": "ADVISORY"
     }
   ]

@@ -190,11 +190,23 @@
     "CVE-2025-1377"
   ],
   "published": "2025-12-23T14:45:29Z",
-  "modified": "2025-12-23T14:45:29Z",
+  "modified": "2026-11-29T19:00:57Z",
   "details": "- CVE-2025-1371: fix null pointer dereference in eu-readelf when processing\n  corrupt ELF files with broken program headers\n- CVE-2025-1376: fix denial of service in libelf when processing sections\n  without data (elf_strptr on sections with sh_size set but no data)\n- CVE-2025-1377: fix denial of service in eu-strip when processing relocation\n  tables with invalid symbol table sections (SHT_NOBITS)",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2025-1766501126.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1371",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1376",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1377",
       "type": "ADVISORY"
     }
   ]

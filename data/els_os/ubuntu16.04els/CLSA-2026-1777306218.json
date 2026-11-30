@@ -328,11 +328,15 @@
     "CVE-2026-33412"
   ],
   "published": "2026-04-27T16:10:23Z",
-  "modified": "2026-04-27T16:10:23Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Command injection via newline in glob()\n     - debian/patches/CVE-2026-33412.patch: add '\\n' to SHELL_SPECIAL in\n       src/os_unix.c so newlines in glob() patterns are shell-escaped\n       before mch_expand_wildcards() hands the string to the user's shell\n     - CVE-2026-33412",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1777306218.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33412",
       "type": "ADVISORY"
     }
   ]

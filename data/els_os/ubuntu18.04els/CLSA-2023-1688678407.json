@@ -128,11 +128,15 @@
     "CVE-2023-2953"
   ],
   "published": "2023-07-06T21:20:13Z",
-  "modified": "2023-07-06T21:20:13Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: null pointer dereference in ber_memalloc_x()\n     - debian/patches/CVE-2023-2953.patch: added check for strdup failure in\n       ldif_open_url, ldap_url_parsehosts.\n     - CVE-2023-2953",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1688678407",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2953",
       "type": "ADVISORY"
     }
   ]

@@ -108,11 +108,15 @@
     "CVE-2025-5318"
   ],
   "published": "2025-09-12T07:36:08Z",
-  "modified": "2025-09-12T07:36:08Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: out-of-bounds read in sftp_handle function\n     - debian/patches/CVE-2025-5318.patch: fix possible buffer overrun by\n       changing '> SFTP_HANDLES' to '>= SFTP_HANDLES'\n     - CVE-2025-5318",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1757662564.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5318",
       "type": "ADVISORY"
     }
   ]

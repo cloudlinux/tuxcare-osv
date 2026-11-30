@@ -108,11 +108,15 @@
     "CVE-2026-3731"
   ],
   "published": "2026-03-19T18:19:44Z",
-  "modified": "2026-03-19T18:19:44Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: out-of-bounds read from manipulated SFTP extension index\n     - debian/patches/CVE-2026-3731.patch: Fix out-of-bound read in sftp\n       extensions by replacing '>' with '>=' in index checks; cause: off-by-one\n       error in index comparison allowing idx equal count.\n     - CVE-2026-3731",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1773930007.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3731",
       "type": "ADVISORY"
     }
   ]

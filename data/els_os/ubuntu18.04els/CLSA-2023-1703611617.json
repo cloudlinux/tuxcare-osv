@@ -68,11 +68,15 @@
     "CVE-2023-45539"
   ],
   "published": "2023-12-26T17:27:00Z",
-  "modified": "2023-12-26T17:27:00Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: Accepting '#' as part of the URI component might\n     allow remote attackers to obtain sensitive information or have\n     unspecified other impact\n     - debian/patches/CVE-2023-45539.patch: h1: do not accept '#' as part\n       of the URI component; h2: reject more chars from the :path pseudo\n       header\n     - CVE-2023-45539",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1703611617",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45539",
       "type": "ADVISORY"
     }
   ]

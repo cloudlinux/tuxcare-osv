@@ -331,11 +331,27 @@
     "CVE-2022-2343"
   ],
   "published": "2022-08-04T18:12:53Z",
-  "modified": "2022-08-04T18:12:53Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Using freed memory with recursive substitute\n     - debian/patches/CVE-2022-2345.patch: Always make a copy for\n     reg_prev_sub\n     - CVE-2022-2345\n   * SECURITY UPDATE: Reading past end of completion with duplicate match\n     - debian/patches/CVE-2022-2344.patch: Check string length\n     - CVE-2022-2344\n   * SECURITY UPDATE: Reading past end of completion with a long line and\n     'infercase' set\n     - debian/patches/CVE-2022-2343.patch: Allocate the string if needed\n     - CVE-2022-2343\n   * SECURITY UPDATE: Accessing uninitialized memory when completing long\n     line\n     - debian/patches/CVE-2022-2522.patch: Terminate string with NUL.\n     - CVE-2022-2522",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1659636773",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2343",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2344",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2345",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2522",
       "type": "ADVISORY"
     }
   ]

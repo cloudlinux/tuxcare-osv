@@ -28,11 +28,23 @@
     "CVE-2024-48991"
   ],
   "published": "2024-12-03T17:21:11Z",
-  "modified": "2024-12-03T17:21:11Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Race condition allows local attackers to execute arbitrary\n     code as root\n     - debian/patches/CVE-2024-48991.patch: Prevent race condition on\n       /proc/$PID/exec evaluation by synchronizing $exe with the initial value\n       from Proc:ProcessTable\n     - CVE-2024-48991",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1733246466.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11003",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-48990",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-48991",
       "type": "ADVISORY"
     }
   ]

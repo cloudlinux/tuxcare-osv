@@ -310,11 +310,23 @@
     "CVE-2021-35942"
   ],
   "published": "2021-10-28T22:13:07Z",
-  "modified": "2021-10-28T22:13:07Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * debian/patches/any/add-pthread-attr-copy.patch: adopt\n     pthread_attr_copy functionality.\n   * debian/patches/any/add-test-for-pthread-attr-copy.patch: add\n     test case for it.\n   * SECURITY UPDATE: Use-after-free in mq_notify\n     - debian/patches/any/CVE-2021-33574.patch: use __pthread_attr_copy\n       to completely duplicate thread attribute, avoid NULL pointer\n       dereference in helper_thread as per CVE-2021-38604.\n     - CVE-2021-33574\n     - CVE-2021-38604\n   * SECURITY UPDATE: Out-of-bounds read in wordexp\n     - debian/patches/any/CVE-2021-35942.patch: use strtoul and\n       'unsigned long' to prevent signed integer overflow\n       in array index.\n     - CVE-2021-35942",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459187",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-33574",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-35942",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38604",
       "type": "ADVISORY"
     }
   ]

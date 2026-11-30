@@ -208,11 +208,15 @@
     "CVE-2026-42945"
   ],
   "published": "2026-05-15T11:18:33Z",
-  "modified": "2026-05-15T11:18:33Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-42945: fix heap buffer overflow in ngx_http_rewrite_module when an\n  unnamed PCRE capture group with '?' in the replacement is followed by another\n  rewrite, if, or set directive; clear stale is_args flag in regex end code to\n  prevent buffer overrun and possible worker crash or code execution",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1778843906.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42945",
       "type": "ADVISORY"
     }
   ]

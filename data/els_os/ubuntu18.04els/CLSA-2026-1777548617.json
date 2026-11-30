@@ -249,11 +249,15 @@
     "CVE-2026-4786"
   ],
   "published": "2026-04-30T11:30:22Z",
-  "modified": "2026-04-30T11:30:22Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: webbrowser.open accepts URLs with leading dashes\n     - debian/patches/CVE-2026-4519-CVE-2026-4786.patch: reject URLs whose\n       lstrip starts with '-' in Lib/webbrowser.py; also fix bypass via\n       %action substitution in UnixBrowser.open().\n     - CVE-2026-4519\n     - CVE-2026-4786",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1777548617.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4519",
       "type": "ADVISORY"
     }
   ]

@@ -169,11 +169,19 @@
     "CVE-2025-15079"
   ],
   "published": "2026-03-12T11:48:14Z",
-  "modified": "2026-03-12T11:48:14Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: OAuth2 bearer token leak on cross-protocol redirect\n     - debian/patches/CVE-2025-14524.patch: do not use bearer when following\n       redirect unless allow_auth_to_other_hosts is set\n     - CVE-2025-14524\n   * SECURITY UPDATE: libssh global known_hosts override\n     - debian/patches/CVE-2025-15079.patch: set SSH_OPTIONS_GLOBAL_KNOWNHOSTS\n       to same path as SSH_OPTIONS_KNOWNHOSTS\n     - CVE-2025-15079\n   * Resolve test failure\n     - debian/patches/fix-test-46.patch: updated outdated cookies' timestamps",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1773316090.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14524",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15079",
       "type": "ADVISORY"
     }
   ]

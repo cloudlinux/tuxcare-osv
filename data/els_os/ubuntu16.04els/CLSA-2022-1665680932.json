@@ -329,11 +329,19 @@
     "CVE-2022-3324"
   ],
   "published": "2022-10-13T17:08:52Z",
-  "modified": "2022-10-13T17:08:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Buffer underflow with unexpected :finally\n     - debian/patches/CVE-2022-3296.patch: Check CSF_TRY can be found\n     - CVE-2022-3296\n   * SECURITY UPDATE: Using negative array index with negative width window\n     - debian/patches/CVE-2022-3324.patch: Make sure the window width does\n     not become negative\n     - CVE-2022-3324\n   * Fix Makefile:\n     - debian/patches/fix-tests.patch: add some tests",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1665680932",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3296",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3324",
       "type": "ADVISORY"
     }
   ]

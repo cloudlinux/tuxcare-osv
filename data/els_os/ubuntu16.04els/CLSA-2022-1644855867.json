@@ -331,11 +331,27 @@
     "CVE-2022-0361"
   ],
   "published": "2022-02-14T16:24:27Z",
-  "modified": "2022-02-14T16:24:27Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Condition with many \"(\" causes a crash\n     - debian/patches/CVE-2022-0351.patch: Limit recursion depth to 1000\n     - CVE-2022-0351\n   * SECURITY UPDATE: Illegal memory access with large tabstop in Ex mode\n     - debian/patches/CVE-2022-0359.patch: Allocate enough memory\n     - CVE-2022-0359\n   * SECURITY UPDATE: Illegal memory access when copying lines in Visual mode\n     - debian/patches/CVE-2022-0361.patch: Adjust the Visual position after\n       copying lines\n     - CVE-2022-0361\n   * SECURITY UPDATE: Illegal memory access when undo makes Visual area invalid\n     - debian/patches/CVE-2022-0368.patch: Correct the Visual area after undo\n     - CVE-2022-0368",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1644855867",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0351",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0359",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0361",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0368",
       "type": "ADVISORY"
     }
   ]

@@ -388,11 +388,15 @@
     "CVE-2026-34980"
   ],
   "published": "2026-04-24T11:40:03Z",
-  "modified": "2026-04-24T11:40:03Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: arbitrary code execution via PPD keyword injection\n     - debian/patches/CVE-2026-34980.patch: filter control characters\n       from option values and allowlist PPD keywords merged from\n       CUPSD_LOG_PPD messages in scheduler/job.c\n     - CVE-2026-34980",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1777030799.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34980",
       "type": "ADVISORY"
     }
   ]

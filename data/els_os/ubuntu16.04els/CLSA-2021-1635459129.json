@@ -171,11 +171,27 @@
     "CVE-2020-35452"
   ],
   "published": "2021-10-28T22:12:09Z",
-  "modified": "2021-10-28T22:12:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Unexpected URL matching with 'MergeSlashes OFF'\n     - debian/patches/CVE-2021-30641.patch: legacy default slash-matching behavior\n       with 'MergeSlashes OFF'.\n     - CVE-2021-30641\n   * SECURITY UPDATE: heap overflow in mod_session\n     - debian/patches/CVE-2021-26691.patch: A specially crafted SessionHeader\n       sent by an origin server could cause a heap overflow.\n     - CVE-2021-26691\n   * SECURITY UPDATE: NULL pointer dereference in mod_session\n     - debian/patches/CVE-2021-26690.patch: A specially crafted Cookie header\n       handled by mod_session can cause a NULL pointer dereference and crash,\n       leading to a possible Denial Of Service.\n     - CVE-2021-26690\n   * SECURITY UPDATE: mod_auth_digest possible stack overflow by one nul byte\n     - debian/patches/CVE-2020-35452.patch: A specially crafted Digest nonce can cause\n     a stack overflow in mod_auth_digest.\n     - CVE-2020-35452",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459129",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-35452",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26690",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26691",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-30641",
       "type": "ADVISORY"
     }
   ]

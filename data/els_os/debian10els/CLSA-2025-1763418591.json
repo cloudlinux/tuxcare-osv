@@ -329,11 +329,19 @@
     "CVE-2019-3844"
   ],
   "published": "2025-11-17T22:29:56Z",
-  "modified": "2025-11-17T22:29:56Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Privilege chaining vulnerability\n     - debian/patches/CVE-2019-3843.patch: introduce functionality\n       for blocking chmod() for suid/sgid files with new unit\n       setting RestrictSUIDSGID=\n     - CVE-2019-3843\n   * SECURITY UPDATE: Privilege chaining vulnerability\n     - debian/patches/CVE-2019-3844.patch: imply NNP and SUID/SGID\n       restriction for DynamicUser=yes service\n     - CVE-2019-3844",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1763418591.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-3843",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-3844",
       "type": "ADVISORY"
     }
   ]

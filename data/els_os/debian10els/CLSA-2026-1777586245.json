@@ -128,11 +128,15 @@
     "CVE-2026-35385"
   ],
   "published": "2026-04-30T21:57:30Z",
-  "modified": "2026-04-30T21:57:30Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: scp(1) downloading as root in legacy mode without -p\n     did not clear setuid/setgid bits on downloaded files.\n     - debian/patches/CVE-2026-35385.patch: clear setuid/setgid bits from\n       umask in sink() when -p is not set\n     - CVE-2026-35385",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1777586245.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35385",
       "type": "ADVISORY"
     }
   ]

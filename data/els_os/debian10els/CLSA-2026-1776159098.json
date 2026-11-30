@@ -348,11 +348,15 @@
     "CVE-2025-30258"
   ],
   "published": "2026-04-14T09:31:43Z",
-  "modified": "2026-04-14T09:31:43Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: signature verification DoS via malicious subkey\n     - debian/patches/CVE-2025-30258.patch: require signing usage when\n       looking up public key for signature verification, filtering out\n       subkeys without valid backsig. Include upstream regression fixes\n       to preserve verification of signatures from expired/revoked keys.\n       Widen pubkey_usage and req_usage fields from byte to u16 to\n       prevent PUBKEY_USAGE_VERIFY (16384) from being truncated on\n       GnuPG 2.2.x. Add primary-key-only lookup during import to\n       prevent malicious subkey attack at import time. Fix double-free\n       in check_signature_over_key_or_uid when signer is caller-owned.\n     - CVE-2025-30258",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1776159098.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-30258",
       "type": "ADVISORY"
     }
   ]

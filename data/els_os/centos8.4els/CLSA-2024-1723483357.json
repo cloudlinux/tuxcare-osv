@@ -551,11 +551,27 @@
     "CVE-2023-42669"
   ],
   "published": "2024-08-12T17:22:41Z",
-  "modified": "2024-08-12T17:22:41Z",
+  "modified": "2026-11-29T18:57:12Z",
   "details": "- CVE-2023-4091: fix file truncation issue in acl_xattr module by enforcing\n  kernel file system permissions checks, use open_access_mask for access\n  check in open_file() in smbd\n- CVE-2023-34967: fix type confusion vulnerability in mdssvc RPC service by\n  implementing proper type checking in dalloc_value_for_key function\n- CVE-2023-34968: fix path disclosure vulnerability by sanitizing search query\n  results\n- CVE-2023-42669: disable the rpcecho server",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/centos8.4-els/CLSA-2024-1723483357.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34967",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34968",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4091",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-42669",
       "type": "ADVISORY"
     }
   ]

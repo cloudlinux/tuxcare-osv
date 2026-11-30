@@ -174,11 +174,39 @@
     "CVE-2026-41284"
   ],
   "published": "2026-05-28T14:02:01Z",
-  "modified": "2026-05-28T14:02:01Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Authentication Bypass in digest authentication\n     - debian/patches/CVE-2026-43512.patch: reject digest authentication\n       attempts for unknown users in getDigest()\n     - CVE-2026-43512\n   * SECURITY UPDATE: Account lockout bypass in LockOutRealm via case\n     variation of user names\n     - debian/patches/CVE-2026-43513.patch: add a caseSensitive attribute\n       to LockOutRealm and treat user names case-insensitively by default\n     - CVE-2026-43513\n   * SECURITY UPDATE: Observable timing discrepancy in AJP secret comparison\n     - debian/patches/CVE-2026-43514.patch: add ConstantTime helper and\n       switch the AJP secret comparison to a constant time algorithm\n     - CVE-2026-43514\n   * SECURITY UPDATE: Improper authorisation when multiple method\n     constraints define an HTTP method for the same extension\n     - debian/patches/CVE-2026-43515.patch: evaluate findMethod() against\n       every matching SecurityCollection rather than only the last one\n     - CVE-2026-43515\n   * SECURITY UPDATE: Exposure of HTTP authorisation header to unexpected\n     hosts during WebSocket authentication\n     - debian/patches/CVE-2026-42498.patch: drop the cached Authorization\n       header from userProperties before following a WebSocket upgrade\n       redirect so it is not sent to the host named in Location\n     - CVE-2026-42498\n   * SECURITY UPDATE: HTTP/2 header values were not validated for control\n     characters and other illegal bytes\n     - debian/patches/CVE-2026-41293.patch: validate field names and values\n       in HpackDecoder and HPackHuffman using the new HttpParser\n       isFieldVChar / isFieldContent tables\n     - CVE-2026-41293\n   * SECURITY UPDATE: Allocation of resources without limits in WebDAV\n     LOCK and PROPFIND request bodies\n     - debian/patches/CVE-2026-41284.patch: read PROPFIND and LOCK bodies\n       through a new BoundedByteArrayOutputStream limited by the new\n       maxRequestBodySize init parameter (default 4096 bytes)\n     - CVE-2026-41284",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1779968889.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41284",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41293",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42498",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43512",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43513",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43514",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43515",
       "type": "ADVISORY"
     }
   ]

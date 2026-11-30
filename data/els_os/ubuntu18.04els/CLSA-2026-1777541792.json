@@ -88,11 +88,15 @@
     "CVE-2026-28390"
   ],
   "published": "2026-04-30T09:36:38Z",
-  "modified": "2026-04-30T09:36:38Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: NULL dereference in CMS RSA-OAEP decryption when the\n     optional pSourceFunc parameters field is omitted from a\n     KeyTransportRecipientInfo, leading to a denial of service.\n     - debian/patches/CVE-2026-28390.patch: check plab->parameter for NULL\n       before accessing its type field in rsa_cms_decrypt()\n     - CVE-2026-28390",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1777541792.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28390",
       "type": "ADVISORY"
     }
   ]

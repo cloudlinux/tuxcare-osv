@@ -491,11 +491,23 @@
     "CVE-2023-25585"
   ],
   "published": "2023-06-26T16:03:09Z",
-  "modified": "2023-06-26T16:03:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: fixing the existing CVE-2017-12450 patches that were\n     incorrectly ported from upstream\n     - debian/patches/CVE-2017-12450-1.patch: fix address violation errors\n     - debian/patches/CVE-2017-12450-2.patch: import patches from mainline\n       to fix minor binutils bugs\n     - CVE-2017-12450\n   * SECURITY UPDATE: heap-based buffer overflow\n     - debian/patches/CVE-2023-25584.patch: lack of bounds checking in\n       vms-alpha.c\n     - CVE-2023-25584\n   * SECURITY UPDATE: segmentation fault due to uninitialized\n     - debian/patches/CVE-2023-25585.patch: field file_table of struct\n       module is uninitialized\n     - CVE-2023-25585\n   * SECURITY UPDATE: segmentation fault due to uninitialized\n     - debian/patches/CVE-2023-25588.patch: field `the_bfd` of `asymbol`\n       is uninitialised\n     - CVE-2023-25588\n   * Fix memory leaks and buffer overflow in vms-alpha.c\n     - debian/patches/vms-alpha-buffer-overflow-fix.patch: fix heap-based buffer\n       overflow in build_module_list in vms-alpha.c\n     - debian/patches/vms-alpha-memory-leaks-fix.patch: fix memory leaks and\n       buffer overflow in vms-alpha.c",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1687795384",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25584",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25585",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25588",
       "type": "ADVISORY"
     }
   ]

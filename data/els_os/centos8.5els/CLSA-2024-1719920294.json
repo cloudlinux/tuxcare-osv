@@ -4249,11 +4249,19 @@
     "CVE-2023-4813"
   ],
   "published": "2024-07-02T11:38:17Z",
-  "modified": "2024-07-02T11:38:17Z",
+  "modified": "2026-11-29T18:57:45Z",
   "details": "- Fix a memory leak in convert_hostent_to_gaih_addrtuple function with AI_ALL\n- CVE-2023-4806: fix memory access issue in getaddrinfo function by implementing\n  _nss_*_gethostbyname3_r hook\n- CVE-2023-4813: fix memory leakage in gaih_inet function to prevent application\n  crash when getaddrinfo function is called with specified hosts database\n  configurations in /etc/nsswitch.conf",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/centos8.5-els/CLSA-2024-1719920294.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4806",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4813",
       "type": "ADVISORY"
     }
   ]

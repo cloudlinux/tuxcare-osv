@@ -49,11 +49,19 @@
     "CVE-2024-38286"
   ],
   "published": "2025-12-01T19:08:17Z",
-  "modified": "2025-12-01T19:08:17Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2024-50379: fix TOCTOU vulnerability in JSP compilation to prevent RCE on\n  case insensitive file systems\n- CVE-2024-38286: fix issue of resource allocation without limits or throttling\n  vulnerability in TLS handshake process\n- Apply skip-common-daemon patch to remove the commons-daemon.jar copy in build.xml,\n  as Alma/RHEL cannot ship bundled JARs and must use the system commons-daemon\n  The ELS-provided source archive requires this adaptation",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2025-1764580671.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38286",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-50379",
       "type": "ADVISORY"
     }
   ]

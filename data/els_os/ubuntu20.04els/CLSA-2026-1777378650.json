@@ -348,11 +348,15 @@
     "CVE-2023-26604"
   ],
   "published": "2026-04-28T12:17:35Z",
-  "modified": "2026-04-28T12:17:35Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: systemctl may pass arbitrary shell commands from a\n     pager like more(1) that does not honor LESSSECURE, allowing privilege\n     escalation under sudo.\n     - debian/patches/CVE-2023-26604.patch: set LESSSECURE=1 when invoking\n       a pager, rename to SYSTEMD_PAGERSECURE, gate insecure pagers behind\n       sd_pid_get_owner_uid()/euid check, skip non-\"less\" pagers in secure\n       mode, and read the envvar via secure_getenv(). Squash of upstream\n       commits 612ebf6c91, 0a42426d79, and b8f736b30e (src/shared/pager.c\n       only; man-page hunks dropped).\n     - CVE-2023-26604",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777378650.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26604",
       "type": "ADVISORY"
     }
   ]

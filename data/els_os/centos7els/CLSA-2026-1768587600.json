@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1768587600",
-  "summary": "git: Fix of 2 CVEs",
+  "summary": "git: Fix of CVE-2024-52006",
   "affected": [
     {
       "package": {
@@ -365,15 +365,19 @@
     }
   ],
   "upstream": [
-    "CVE-2025-52005",
-    "CVE-2024-52006"
+    "CVE-2024-52006",
+    "CVE-2025-52005"
   ],
   "published": "2026-01-20T12:08:21Z",
-  "modified": "2026-01-20T12:08:21Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2025-52005: add sideband.allowControlCharacters config which gives\n  a possibility to avoid control characters in sideband\n- CVE-2024-52006: fix newline confusion in credential helpers that can lead to\n  credential exfiltration",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1768587600.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52006",
       "type": "ADVISORY"
     }
   ]

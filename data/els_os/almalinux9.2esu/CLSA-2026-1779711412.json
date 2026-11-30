@@ -148,11 +148,15 @@
     "CVE-2026-41651"
   ],
   "published": "2026-05-25T12:16:56Z",
-  "modified": "2026-05-25T12:16:56Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-41651: Fix TOCTOU race on transaction flags that allowed unprivileged\n  users to install arbitrary RPMs and execute scriptlets as root; prevent\n  unconditional flag overwrite, enforce state-transition validation, and read\n  cached flags at authorization time rather than at dispatch.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1779711412.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41651",
       "type": "ADVISORY"
     }
   ]

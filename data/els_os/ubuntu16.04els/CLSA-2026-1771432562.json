@@ -248,11 +248,15 @@
     "CVE-2025-15366"
   ],
   "published": "2026-02-18T16:36:07Z",
-  "modified": "2026-02-18T16:36:07Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: defect in imaplib module, when passed a user-controlled\n     command, commands can be injected using newlines\n     - debian/patches/CVE-2025-15366.patch: Fix command injection by rejecting\n       commands containing control characters\n     - CVE-2025-15366",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1771432562.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15366",
       "type": "ADVISORY"
     }
   ]

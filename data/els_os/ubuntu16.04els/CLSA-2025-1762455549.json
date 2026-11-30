@@ -328,11 +328,15 @@
     "CVE-2025-24014"
   ],
   "published": "2025-11-06T18:59:13Z",
-  "modified": "2025-11-06T18:59:13Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: segmentation fault in silent Ex mode due to scrolling\n     function vulnerability\n     - debian/patches/CVE-2025-24014.patch: Fix segfault in win_line() by\n       checking that ScreenLines is not NULL in gui_do_scroll()\n     - CVE-2025-24014",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2025-1762455549.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24014",
       "type": "ADVISORY"
     }
   ]

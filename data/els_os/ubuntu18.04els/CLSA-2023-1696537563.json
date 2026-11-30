@@ -288,11 +288,15 @@
     "CVE-2023-39417"
   ],
   "published": "2023-10-05T20:26:07Z",
-  "modified": "2023-10-05T20:26:07Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: SQL injection when @extowner@, @extschema@, or\n     @extschema:...@ appeared inside a quoting construct\n     (dollar quoting, '', or \"\")\n     - debian/patches/CVE-2023-39417: reject substituting extension\n       schemas or owners matching [\"$'\\].\n     - CVE-2023-39417\n   -- Pavel Kopylov <pkopylov@cloudlinux.com>  Fri, 15 Sep 2023 10:55:03 +0300",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1696537563",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39417",
       "type": "ADVISORY"
     }
   ]

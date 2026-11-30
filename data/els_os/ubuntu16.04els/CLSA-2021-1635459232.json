@@ -288,11 +288,15 @@
     "CVE-2021-33910"
   ],
   "published": "2021-10-28T22:13:52Z",
-  "modified": "2021-10-28T22:13:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: crash in systemd leading to a kernel panic\n     - debian/patches/CVE-2021-33910.patch: use strdup instead of strdupa\n       to avoid stack memory exhaustion.\n     - CVE-2021-33910",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459232",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-33910",
       "type": "ADVISORY"
     }
   ]

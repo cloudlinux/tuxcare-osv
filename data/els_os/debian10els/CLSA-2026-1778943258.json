@@ -771,11 +771,27 @@
     "CVE-2026-7568"
   ],
   "published": "2026-05-16T14:54:23Z",
-  "modified": "2026-05-16T14:54:23Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: SOAP use-after-free with SOAP_PERSISTENCE_SESSION\n     - debian/patches/CVE-2026-7261.patch: skip zval_ptr_dtor on the persisted\n       soap_obj after header parsing failure when persistence is\n       SOAP_PERSISTENCE_SESSION\n     - CVE-2026-7261\n   * SECURITY UPDATE: SOAP use-after-free via Apache Map with duplicate keys\n     - debian/patches/CVE-2026-6722.patch: do not store stale pointers in\n       SOAP_GLOBAL(ref_map) when the encoded zval is freed during Apache Map\n       decoding with duplicate keys\n     - CVE-2026-6722\n   * SECURITY UPDATE: signed integer overflow of char array offset in metaphone()\n     - debian/patches/CVE-2026-7568.patch: switch metaphone position tracker to\n       size_t and bound character-offset arithmetic to prevent signed overflow\n       on inputs larger than INT_MAX bytes\n     - CVE-2026-7568\n   * SECURITY UPDATE: SOAP NULL pointer dereference in Apache Map decoding\n     - debian/patches/CVE-2026-7262.patch: check the value element before\n       dereferencing it when decoding Apache Map entries\n     - CVE-2026-7262",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1778943258.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6722",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7261",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7262",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7568",
       "type": "ADVISORY"
     }
   ]

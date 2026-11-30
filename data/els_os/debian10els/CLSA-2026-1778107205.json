@@ -228,11 +228,15 @@
     "CVE-2026-23918"
   ],
   "published": "2026-05-06T22:40:15Z",
-  "modified": "2026-05-06T22:40:15Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: double free / possible RCE in mod_http2 stream purge\n     - debian/patches/CVE-2026-23918.patch: deduplicate inserts into the\n       spurge array in modules/http2/h2_mplx.c via a new add_for_purge()\n       helper to prevent the same h2_stream from being freed twice.\n     - CVE-2026-23918",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1778107205.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23918",
       "type": "ADVISORY"
     }
   ]

@@ -648,11 +648,15 @@
     "CVE-2026-25795"
   ],
   "published": "2026-03-16T17:32:29Z",
-  "modified": "2026-03-16T17:32:29Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: null pointer dereference and crash during image reading\n     - debian/patches/CVE-2026-25795.patch: Fix NULL pointer dereference by\n       reordering DestroyImageInfo after copy of filename; cause: Free read_info\n       before access of read_info->filename\n     - CVE-2026-25795",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1773682345.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25795",
       "type": "ADVISORY"
     }
   ]

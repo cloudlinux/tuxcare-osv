@@ -68,11 +68,15 @@
     "CVE-2024-50602"
   ],
   "published": "2024-12-25T12:16:30Z",
-  "modified": "2024-12-25T12:16:30Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Crash in XML_ResumeParser due to XML_StopParser issue\n     - debian/patches/CVE-2024-50602.patch: Refuse to stop/suspend an unstarted\n       parser due to XML_ERROR_NOT_STARTED\n     - debian/patches/CVE-2024-50602-1.patch: Explicitly specify XML_PARSING in\n       XML_StopParser to ensure correct parsing status handling\n     - debian/patches/CVE-2024-50602-2.patch: Add test_misc_resumeparser_not_crashing\n       and test_misc_stopparser_rejects_unstarted_parser to cover the issue\n     - CVE-2024-50602",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1735128985.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-50602",
       "type": "ADVISORY"
     }
   ]

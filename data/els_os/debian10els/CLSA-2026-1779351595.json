@@ -88,11 +88,15 @@
     "CVE-2026-23631"
   ],
   "published": "2026-05-21T09:28:51Z",
-  "modified": "2026-05-21T09:28:51Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Use-after-free in readSyncBulkPayload during fullsync\n     - debian/patches/0015-CVE-2026-23631.patch: guard readSyncBulkPayload\n       in src/replication.c with an early return when server.lua_timedout is\n       set, so a fullsync cannot free the Lua scripting engine while a\n       timed-out script is still running on the replica. Backport of upstream\n       redis commit 80c2b5a0a (7.2 branch), adapted to 5.0 by using\n       server.lua_timedout in place of isInsideYieldingLongCommand().\n     - CVE-2026-23631",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1779351595.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23631",
       "type": "ADVISORY"
     }
   ]

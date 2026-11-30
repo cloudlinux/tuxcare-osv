@@ -108,11 +108,15 @@
     "CVE-2026-0968"
   ],
   "published": "2026-04-16T18:09:34Z",
-  "modified": "2026-04-16T18:09:34Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: heap read past bounds in sftp_parse_longname from\n     malicious SFTP longname field\n     - debian/patches/CVE-2026-0968.patch: validate longname pointer and\n       longname_field; bound string walks at NUL; fail if field not found\n     - CVE-2026-0968",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1776362968.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0968",
       "type": "ADVISORY"
     }
   ]

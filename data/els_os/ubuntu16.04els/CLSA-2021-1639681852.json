@@ -330,11 +330,23 @@
     "CVE-2021-3903"
   ],
   "published": "2021-12-16T19:10:52Z",
-  "modified": "2021-12-16T19:10:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: illegal memory access if buffer name is very long\n     - debian/patches/CVE-2021-3872.patch: make sure not to go over\n       the end of the buffer in screen.c\n     - CVE-2021-3872\n   * SECURITY UPDATE: ml_get error after search with range\n     - debian/patches/CVE-2021-3875.patch: limit the line number\n       to the buffer line count in ex_docmd.c\n     - CVE-2021-3875\n   * SECURITY UPDATE: invalid memory access when scrolling without a valid screen\n     - debian/patches/CVE-2021-3903.patch: do not set VALID_BOTLINE in w_valid\n       in move.c\n     - CVE-2021-3903",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1639681852",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3872",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3875",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3903",
       "type": "ADVISORY"
     }
   ]

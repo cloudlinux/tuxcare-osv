@@ -248,11 +248,15 @@
     "CVE-2021-28861"
   ],
   "published": "2023-07-13T14:43:17Z",
-  "modified": "2023-07-13T14:43:17Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: Redirection vulnerability in http.server\n     - debian/patches/CVE-2021-28861.patch: Fix an open\n       redirection vulnerability in the `http.server` module\n       when an URI path starts with `//`\n     - debian/patches/expat-regression.patch: some tests were\n       fixed\n     - CVE-2021-28861",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1689259392",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28861",
       "type": "ADVISORY"
     }
   ]

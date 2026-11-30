@@ -700,11 +700,63 @@
     "CVE-2022-3594"
   ],
   "published": "2022-12-05T17:36:21Z",
-  "modified": "2022-12-05T17:36:21Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * CVE-2022-42703\n     - mm/rmap.c: don't reuse anon_vma if we just want a copy\n     - mm: rmap: explicitly reset vma->anon_vma in unlink_anon_vmas()\n     - mm, rmap: handle anon_vma_prepare() common case inline\n     - mm/rmap: Fix anon_vma->degree ambiguity leading to double-reuse\n   * CVE-2022-3565\n     - mISDN: fix use-after-free bugs in l1oip timer handlers\n   * CVE-2022-43750\n     - usb: mon: make mmapped memory read only\n   * CVE-2022-3566\n     - tcp: Fix data races around icsk->icsk_af_ops.\n   * CVE-2022-3567\n     - ipv6: annotate some data-races around sk->sk_prot\n     - ipv6: Fix data races around sk->sk_prot.\n   * CVE-2022-3621\n     - nilfs2: fix NULL pointer dereference at nilfs_bmap_lookup_at_level()\n   * CVE-2022-3564\n     - Bluetooth: remove unneeded variable in l2cap_stream_rx\n     - Bluetooth: L2CAP: Fix use-after-free caused by l2cap_reassemble_sdu\n   * CVE-2022-3524\n     - tcp/udp: Fix memory leak in ipv6_renew_options().\n   * CVE-2022-3635\n     - atm: idt77252: fix use-after-free bugs caused by tst_timer\n   * CVE-2022-40768\n     - scsi: stex: Properly zero out the passthrough command structure\n   * CVE-2022-3239\n     - media: em28xx: initialize refcount before kref_get\n   * CVE-2022-3649\n     - nilfs2: fix use-after-free bug of struct nilfs_root\n   * CVE-2022-3594\n     - r8152: Rate limit overflow messages",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1670261781",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3239",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3524",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3564",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3565",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3566",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3567",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3594",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3621",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3635",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3649",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-40768",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-42703",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-43750",
       "type": "ADVISORY"
     }
   ]

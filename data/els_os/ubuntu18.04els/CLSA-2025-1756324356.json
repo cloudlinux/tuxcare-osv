@@ -188,11 +188,15 @@
     "CVE-2025-49630"
   ],
   "published": "2025-08-27T19:52:40Z",
-  "modified": "2025-08-27T19:52:40Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: denial of service attack caused by untrusted clients\n     triggering assertion in mod_proxy_http2\n     - debian/patches/CVE-2025-49630.patch: tolerate missing host header in h2\n       proxy to fix issue with HTTP/0.9 request without Host header\n     - CVE-2025-49630",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1756324356.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-49630",
       "type": "ADVISORY"
     }
   ]

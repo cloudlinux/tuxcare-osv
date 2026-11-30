@@ -548,11 +548,15 @@
     "CVE-2023-4091"
   ],
   "published": "2026-05-21T10:24:36Z",
-  "modified": "2026-05-21T10:24:36Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2023-4091: fix open_file() access check that allowed a client with\n  read-only share access to truncate files via SMB2 OVERWRITE; the access\n  check now uses open_access_mask instead of the requested access_mask",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1779132536.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4091",
       "type": "ADVISORY"
     }
   ]

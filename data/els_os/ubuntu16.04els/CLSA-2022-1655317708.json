@@ -168,11 +168,15 @@
     "CVE-2022-22576"
   ],
   "published": "2022-06-15T18:28:28Z",
-  "modified": "2022-06-15T18:28:28Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Reusing OAUTH2-authenticated connections without\n     properly making sure that the connection was authenticated with the\n     same credentials\n     - debian/patches/CVE-2022-22576.patch: Check additional SASL\n       parameters for connection reuse\n     - CVE-2022-22576",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1655317708",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-22576",
       "type": "ADVISORY"
     }
   ]

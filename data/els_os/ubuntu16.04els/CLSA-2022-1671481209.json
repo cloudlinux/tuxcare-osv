@@ -309,11 +309,19 @@
     "CVE-2019-25013"
   ],
   "published": "2022-12-19T20:20:09Z",
-  "modified": "2022-12-19T20:20:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: buffer overrun in EUC-KR conversion module\n     - debian/patches/any/CVE-2019-25013: skip two bytes when told to\n       skip over the unknown designation, potentially running over\n       the buffer end\n     - CVE-2019-25013\n   * SECURITY UPDATE: hang in the iconv program\n     - debian/patches/any/CVE-2020-27618: adjust the converter to\n       accept redundant shift sequences in IBM1364, IBM1371, IBM1388,\n       IBM1390 and IBM1399 character sets\n     - CVE-2020-27618",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1671481209",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-25013",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27618",
       "type": "ADVISORY"
     }
   ]

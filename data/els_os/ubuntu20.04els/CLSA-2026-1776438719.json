@@ -648,11 +648,15 @@
     "CVE-2026-32636"
   ],
   "published": "2026-04-17T15:12:03Z",
-  "modified": "2026-04-17T15:12:03Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: heap buffer overflow in UTF-16 to UTF-8 conversion\n     - debian/patches/CVE-2026-32636.patch: allocate (*length+1) instead\n       of *length in ConvertUTF16ToUTF8() in magick/xml-tree.c to make\n       room for the null terminator.\n     - CVE-2026-32636",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1776438719.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32636",
       "type": "ADVISORY"
     }
   ]

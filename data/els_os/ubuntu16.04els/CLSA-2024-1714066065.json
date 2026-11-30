@@ -788,11 +788,15 @@
     "CVE-2024-3096"
   ],
   "published": "2024-04-25T17:27:48Z",
-  "modified": "2024-04-25T17:27:48Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: improper handling of user input vulnerability\n     - debian/patches/CVE-2024-3096.patch: Disallow null character in bcrypt\n       password to prevent password_verify from erroneously returning true\n     - CVE-2024-3096",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1714066065.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3096",
       "type": "ADVISORY"
     }
   ]

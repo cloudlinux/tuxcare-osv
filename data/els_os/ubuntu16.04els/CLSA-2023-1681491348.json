@@ -170,11 +170,23 @@
     "CVE-2023-27533"
   ],
   "published": "2023-04-14T16:55:52Z",
-  "modified": "2023-04-14T16:55:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Telnet option IAC injection\n     - debian/patches/CVE-2023-27533.patch: only accept option arguments in\n       ascii to avoid embedded telnet negotiation commands\n     - CVE-2023-27533\n   * SECURITY UPDATE: FTP too eager connection reuse\n     - debian/patches/CVE-2023-27535.patch: add more conditions for connection\n       reuse\n     - CVE-2023-27535\n   * SECURITY UPDATE: GSS delegation too eager connection re-use\n     - debian/patches/CVE-2023-27536.patch: only reuse connections with same\n       GSS delegation\n     - CVE-2023-27536",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1681491348",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27533",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27535",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27536",
       "type": "ADVISORY"
     }
   ]

@@ -88,11 +88,15 @@
     "CVE-2026-28390"
   ],
   "published": "2026-04-29T07:00:37Z",
-  "modified": "2026-04-29T07:00:37Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: A NULL pointer dereference in rsa_cms_decrypt() when\n     processing CMS messages with RSA-OAEP encryption where pSourceFunc is\n     present but its parameters field is absent can trigger a crash, leading\n     to Denial of Service.\n     - debian/patches/CVE-2026-28390.patch: use X509_ALGOR_get0 and\n       ASN1_STRING_* accessors to safely parse pSourceFunc; duplicate the\n       OAEP label before handing it to EVP_PKEY_CTX_set0_rsa_oaep_label.\n     - CVE-2026-28390",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777397374.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28390",
       "type": "ADVISORY"
     }
   ]

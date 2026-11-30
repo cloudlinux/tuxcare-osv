@@ -150,11 +150,23 @@
     "CVE-2024-31081"
   ],
   "published": "2025-04-09T18:28:39Z",
-  "modified": "2025-04-09T18:28:39Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2024-31080: xorg-x11-server: fix heap-based buffer over-read\n  vulnerability in ProcXIGetSelectedEvents() by avoiding byte-swapped\n  length values in replies\n- CVE-2024-9632: xorg-x11-server: fix improperly tracked allocation size\n  in _XkbSetCompatMap to prevent buffer overflow condition\n- CVE-2024-31081: xorg-x11-server: fix heap-based buffer over-read\n  vulnerability in ProcXIPassiveGrabDevice() function to prevent memory\n  leakage and segmentation faults by handling byte-swapped length values\n  in replies correctly",
   "references": [
     {
       "url": "https://errata.tuxcare.com/almalinux9.2-esu/CLSA-2025-1744223313.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-31080",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-31081",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9632",
       "type": "ADVISORY"
     }
   ]

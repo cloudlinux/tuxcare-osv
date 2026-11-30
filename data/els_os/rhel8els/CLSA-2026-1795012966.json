@@ -52,7 +52,7 @@
     "CVE-2026-120059"
   ],
   "published": "2026-11-18T14:43:00Z",
-  "modified": "2026-11-18T14:43:00Z",
+  "modified": "2026-11-29T18:55:06Z",
   "details": "- CVE-2026-120057: clamp large-object function replies to the caller's buffer\n  and reject short integer replies\n- CVE-2026-120058: reject a cursor FETCH whose column count differs from the\n  cached result and a keyset reply with fewer columns than the key fields\n- CVE-2026-120061: bound and initialize the {fn} escape argument positions and\n  keep the {d}/{t}/{ts} escape copy inside its buffer\n- CVE-2026-120065: double '\"' in the stored auto-increment row identifier name\n- CVE-2026-120059: double '%' in the same name before it is used in a printf\n  format",
   "references": [
     {
@@ -73,6 +73,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120065",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120059",
       "type": "ADVISORY"
     }
   ]

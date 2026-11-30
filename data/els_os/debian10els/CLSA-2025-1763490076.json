@@ -128,11 +128,15 @@
     "CVE-2025-62168"
   ],
   "published": "2025-11-18T18:21:20Z",
-  "modified": "2025-11-18T18:21:20Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: failure to redact HTTP authentication credentials in error\n     handling allows information disclosure\n     - debian/patches/CVE-2025-62168.patch: Fix HttpRequest::pack to mask\n       sensitive information to prevent disclosure\n     - CVE-2025-62168",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1763490076.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62168",
       "type": "ADVISORY"
     }
   ]

@@ -28,11 +28,15 @@
     "CVE-2022-48624"
   ],
   "published": "2024-04-19T10:49:24Z",
-  "modified": "2024-04-19T10:49:24Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: shell-quote filenames when invoking LESSCLOSE.\n     - debian/patches/CVE-2022-48624.patch: Fix close_altfile in filename.c\n       in less before 606 omits shell_quote calls for LESSCLOSE.\n     - CVE-2022-48624",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1713523762.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-48624",
       "type": "ADVISORY"
     }
   ]

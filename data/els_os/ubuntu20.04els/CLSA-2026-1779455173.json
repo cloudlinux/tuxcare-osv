@@ -28,11 +28,15 @@
     "CVE-2026-43618"
   ],
   "published": "2026-05-22T13:06:17Z",
-  "modified": "2026-05-22T13:06:17Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: integer overflow in compressed-token decoder allows\n     memory disclosure to a malicious sender\n     - debian/patches/CVE-2026-43618.patch: cap rx_token at MAX_TOKEN_INDEX\n       and add overflow checks in recv_compressed_token_num/run; add\n       CHUNK_SIZE bound check in simple_recv_token; initialize data=NULL\n       per iteration and validate literal token pointer in receiver\n     - CVE-2026-43618",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1779455173.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-43618",
       "type": "ADVISORY"
     }
   ]

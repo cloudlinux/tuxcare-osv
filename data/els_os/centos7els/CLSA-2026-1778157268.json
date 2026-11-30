@@ -48,11 +48,15 @@
     "CVE-2022-0934"
   ],
   "published": "2026-05-08T11:50:59Z",
-  "modified": "2026-05-08T11:50:59Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2022-0934: Fix write-after-free in DHCPv6 relay handling that\n  could be triggered by a crafted packet, leading to denial of service\n- rfc3315: fix bad reply to DHCPCONFIRM messages (wrong message type)\n- rfc3315: fix integer underflow and heap overflow in log6_opts\n  STATUS_CODE\n- rfc3315: fix DHCPv6 \"use multicast\" response which previously failed",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1778157268.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0934",
       "type": "ADVISORY"
     }
   ]

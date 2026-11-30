@@ -2088,11 +2088,15 @@
     "CVE-2017-11671"
   ],
   "published": "2023-02-22T20:07:16Z",
-  "modified": "2023-02-22T20:07:16Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Under certain circumstances the status flag of\n     the RDRAND and RDSEED intrinsics before it can be read, potentially\n     causing failures of these instructions to go unreported. This could\n     potentially lead to less randomness in random number generation.\n     - debian/patches/0010-cve-2017-11671.diff: moves expansion out of\n       the link.\n     - CVE-2017-11671",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1677096436",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-11671",
       "type": "ADVISORY"
     }
   ]

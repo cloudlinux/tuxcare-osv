@@ -438,11 +438,51 @@
     "CVE-2020-27750"
   ],
   "published": "2022-03-24T17:15:09Z",
-  "modified": "2022-03-24T17:15:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Crash if image dimensions are too large\n     - debian/patches/CVE-2017-13144-*.patch: Fix memory leak in MPC image\n       format\n     - CVE-2017-13144\n   * SECURITY UPDATE: Stack-based buffer overflow\n     - debian/patches/CVE-2020-19667.patch: Zero-out memory before use\n     - CVE-2020-19667\n   * SECURITY UPDATE: Heap-based buffer overflow\n     - debian/patches/CVE-2020-25664.patch: Expand virtual memory allocation\n       by 256 bytes\n     - CVE-2020-25664\n   * SECURITY UPDATE: Heap-based buffer overflow\n     - debian/patches/CVE-2020-25665.patch: Expand virtual memory allocation\n       by 256 bytes\n     - CVE-2020-25665\n   * SECURITY UPDATE: Heap-based buffer overflow\n     - debian/patches/CVE-2020-25674.patch: Properly calculate upper limit\n       for color loop\n     - CVE-2020-25674\n   * SECURITY UPDATE: Signed integer overflows\n     - debian/patches/CVE-2020-25676.patch: Constrain pixel offsets\n       in magick/pixel.c\n     - CVE-2020-25676\n   * SECURITY UPDATE: Division by zero\n     - debian/patches/CVE-2020-27750.patch: Replace division by multiplication\n       in magick/colorspace-private.h\n     - CVE-2020-27750\n   * SECURITY UPDATE: Memory leaks\n     - debian/patches/CVE-2020-27753.patch: Fix memory handling\n       in coders/miff.c\n     - CVE-2020-27753\n   * SECURITY UPDATE: Division by zero\n     - debian/patches/CVE-2020-27760.patch: Fix division by zeros\n       in magick/enhance.c\n     - CVE-2020-27760\n   * SECURITY UPDATE: Outside the range of representable values\n     - debian/patches/CVE-2020-27762.patch: Adds consistency checks\n       in coders/hdr.c\n     - CVE-2020-27762\n   * SECURITY UPDATE: Unsigned int overflow\n     - debian/patches/CVE-2020-27770.patch: Guard against underflow when\n       decrement value in magick/string.c\n     - CVE-2020-27770",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1648142109",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13144",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-19667",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25664",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25665",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25674",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25676",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27750",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27753",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27762",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27770",
       "type": "ADVISORY"
     }
   ]

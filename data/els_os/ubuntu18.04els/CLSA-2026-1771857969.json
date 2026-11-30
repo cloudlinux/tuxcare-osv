@@ -149,11 +149,23 @@
     "CVE-2025-14512"
   ],
   "published": "2026-02-23T14:46:14Z",
-  "modified": "2026-02-23T14:46:14Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Buffer underflow in GVariant parser leads to heap\n     corruption\n     - debian/patches/CVE-2025-14087_14512.patch: Fix integer overflows in\n       GVariant text format parser when processing input longer than INT_MAX\n     - CVE-2025-14087\n   * SECURITY UPDATE: Integer overflow in escape_byte_string() leads to heap\n     buffer overflow\n     - debian/patches/CVE-2025-14087_14512.patch: Fix integer overflow in\n       escape_byte_string() for byte strings with many invalid characters\n     - CVE-2025-14512",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1771857969.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13601",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14087",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14512",
       "type": "ADVISORY"
     }
   ]

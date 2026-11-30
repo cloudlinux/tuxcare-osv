@@ -109,11 +109,19 @@
     "CVE-2026-33526"
   ],
   "published": "2026-04-09T11:31:29Z",
-  "modified": "2026-04-09T11:31:29Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: denial of service via use-after-free in ICP\n     - debian/patches/CVE-2026-33526.patch: remove duplicate\n       rfc1738_escape call in icpGetRequest that invalidated the\n       previously escaped URL pointer\n     - CVE-2026-33526\n   * SECURITY UPDATE: denial of service via use-after-free in ICP\n     request handling\n     - debian/patches/CVE-2026-32748.patch: return HttpRequestPointer\n       and move icpAccessAllowed into icpGetRequest to fix HttpRequest\n       lifetime for ICP v3 queries\n     - CVE-2026-32748",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1775734284.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32748",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33526",
       "type": "ADVISORY"
     }
   ]

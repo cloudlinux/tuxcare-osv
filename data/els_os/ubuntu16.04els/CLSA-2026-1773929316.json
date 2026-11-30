@@ -108,11 +108,15 @@
     "CVE-2026-3731"
   ],
   "published": "2026-03-19T14:08:41Z",
-  "modified": "2026-03-19T14:08:41Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: remote out-of-bounds read in SFTP extension name handler\n     - debian/patches/CVE-2026-3731.patch: Fix out-of-bound read from sftp\n       extensions; correct index comparison from '>' to '>=' and prevent access\n       past extension count.\n     - CVE-2026-3731",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1773929316.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3731",
       "type": "ADVISORY"
     }
   ]

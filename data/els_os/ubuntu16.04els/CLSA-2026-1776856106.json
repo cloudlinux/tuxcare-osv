@@ -789,11 +789,19 @@
     "CVE-2019-19246"
   ],
   "published": "2026-04-22T11:08:31Z",
-  "modified": "2026-04-22T11:08:31Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: use-after-free in oniguruma onig_new_deluxe()\n     - debian/patches/CVE-2019-13224.patch: reject mismatched encodings\n       in ext/mbstring/oniguruma/regext.c so onig_new_deluxe() returns\n       ONIGERR_NOT_SUPPORTED_ENCODING_COMBINATION instead of calling the\n       buggy conv_encoding() path.\n     - CVE-2019-13224\n   * SECURITY UPDATE: heap buffer over-read in oniguruma str_lower_case_match\n     - debian/patches/CVE-2019-19246.patch: add bounds check (t >= tend)\n       inside the lowlen loop of str_lower_case_match in\n       ext/mbstring/oniguruma/regexec.c before dereferencing t.\n     - CVE-2019-19246",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1776856106.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13224",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-19246",
       "type": "ADVISORY"
     }
   ]

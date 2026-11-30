@@ -170,11 +170,27 @@
     "CVE-2021-39275"
   ],
   "published": "2021-10-28T22:09:29Z",
-  "modified": "2021-10-28T22:09:29Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Buffer overflow with crafted input\n     - debian/patches/CVE-2021-39275.patch:ap_escape_quotes() may write beyond\n       the end of a buffer when given malicious input\n     - CVE-2021-39275\n   * SECURITY UPDATE: Malformed requests may cause the server to dereference a NULL pointer\n     - debian/patches/CVE-2021-34798.patch: prevent ap_increment_counts() from pointer\n       dereference without check\n     - CVE-2021-34798\n   * SECURITY UPDATE: A crafted request uri-path can cause mod_proxy to forward the request\n     to an origin server choosen by the remote user.\n     - debian/patches/CVE-2021-40438.patch: add checks for the configured UDS path\n     - CVE-2021-40438",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635458969",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1303",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-34798",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-39275",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438",
       "type": "ADVISORY"
     }
   ]

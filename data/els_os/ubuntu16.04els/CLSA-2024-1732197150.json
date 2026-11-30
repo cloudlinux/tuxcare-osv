@@ -207,11 +207,91 @@
     "CVE-2024-21235"
   ],
   "published": "2024-11-21T13:52:39Z",
-  "modified": "2024-11-21T13:52:39Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * Update to 8u432-ga fixing a number of CVEs\n     - CVE-2024-20918: missing array range check in C1 compiler leads to\n       out-of-bounds access\n     - CVE-2024-20919: unverified bytecode execution because of the flaw in\n       JVM class file verifier\n     - CVE-2024-20921: optimization issue of loop range check in IfNode and\n       LoopNode\n     - CVE-2024-20926: execution of arbitrary Java code in Nashorn\n     - CVE-2024-20945: private keys for digital signatures leak to logs\n     - CVE-2024-20952: RSA padding problem, TLS timing side-channel attack\n     - CVE-2024-21011: extended Exception message causing a crash\n     - CVE-2024-21068: Integer overflow in address generation by the C1\n       compiler\n     - CVE-2024-21085: excessive memory allocation in Pack200\n     - CVE-2024-21094: \"exceeded _node_regs array\" C2 compilation error\n     - CVE-2024-21131: UTF8 size overflow\n     - CVE-2024-21138: infinite loop vunlerability in SymbolTable\n     - CVE-2024-21140: int overflow/underflow in Range Check Elimination\n     - CVE-2024-21144: invalid header validation leads to Pack200 excessive\n       loading time\n     - CVE-2024-21145: out-of-bounds access in MaskFill\n     - CVE-2024-21147: out-of-bounds array index in Range Check Elimination\n     - CVE-2024-21208: improper handling of maxHeaderSize in HTTP client\n     - CVE-2024-21210: integer overflow in array indexing in SuperWord\n     - CVE-2024-21217: out-of-memory because of unbounded allocation in\n       MessageFormat\n     - CVE-2024-21235: incorrect range check because of integer conversion\n       error in LoopNode\n   * Update patches\n     - debian/patches/zero-sh.diff",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1732197150.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20918",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20919",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20921",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20926",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20945",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20952",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21011",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21068",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21085",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21094",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21131",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21138",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21140",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21144",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21145",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21147",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21208",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21210",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21217",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21235",
       "type": "ADVISORY"
     }
   ]

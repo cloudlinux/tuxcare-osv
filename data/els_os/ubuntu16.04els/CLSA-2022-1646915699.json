@@ -331,11 +331,27 @@
     "CVE-2022-0554"
   ],
   "published": "2022-03-10T12:34:59Z",
-  "modified": "2022-03-10T12:34:59Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: May end up with no current buffer\n     - debian/patches/CVE-2022-0554.patch: When deleting the current\n       buffer to not pick a quickfix buffer as the new current buffer\n     - CVE-2022-0554\n   * SECURITY UPDATE: Crash when repeatedly using :retab\n     - debian/patches/CVE-2022-0572.patch: Bail out when the line is\n       getting too long\n     - CVE-2022-0572\n   * SECURITY UPDATE: Crash when using special multi-byte character\n     - debian/patches/CVE-2022-0685.patch: Don't use isalpha() for an\n       arbitrary character\n     - CVE-2022-0685\n   * SECURITY UPDATE: Crash with specific regexp pattern and string\n     - debian/patches/CVE-2022-0729.patch: Stop at the start of the string\n     - CVE-2022-0729",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1646915699",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0554",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0572",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0685",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0729",
       "type": "ADVISORY"
     }
   ]

@@ -428,11 +428,15 @@
     "CVE-2021-20224"
   ],
   "published": "2022-12-08T16:52:37Z",
-  "modified": "2022-12-08T16:52:37Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Integer overflow\n     - debian/patches/CVE-2021-20224.patch: fix outside the range of\n       representable values of type 'unsigned char'\n     - CVE-2021-20224\n   * Fix internal test system:\n     - debian/patches/fix-validation-suite.patch: fix validate suite\n     - debian/patches/fix-improper-image-header-xbm.patch: fix 'improper\n       image header' for XBM tests\n   * debian/rules:\n     - fix several install issues\n     - script termination when a subcommand fails",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1670518357",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20224",
       "type": "ADVISORY"
     }
   ]

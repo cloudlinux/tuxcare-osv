@@ -68,11 +68,15 @@
     "CVE-2018-10841"
   ],
   "published": "2026-04-30T16:32:33Z",
-  "modified": "2026-04-30T16:32:33Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: privilege escalation on glusterd nodes via the CLI\n     RPC program being exposed on the TCP listener when management-plane\n     SSL is enabled, allowing a TLS-authenticated client outside the\n     trusted storage pool to issue privileged volume-management commands\n     via gluster --remote-host\n     - debian/patches/CVE-2018-10841.patch: drop gd_inet_programs[1] =\n       &gd_svc_cli_prog rebinding in glusterd init() so the trusted-pool\n       CLI program remains bound to the TCP listener and the full CLI\n       RPC program continues to be served only over the local UNIX\n       domain socket\n     - CVE-2018-10841",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1777566732.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-10841",
       "type": "ADVISORY"
     }
   ]

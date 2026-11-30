@@ -408,11 +408,15 @@
     "CVE-2021-3738"
   ],
   "published": "2025-10-13T15:55:46Z",
-  "modified": "2025-10-13T15:55:46Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: improper handling of association groups can lead to use-\n     after-free vulnerability\n     - debian/patches/CVE-2021-3738.patch: Fix routines for preparing service\n       before handling CVE-2021-3738\n     - debian/patches/CVE-2021-3738-1.patch: Fix DsBindAssocGroupAdmin to use\n       admin credentials for DsBind\n     - CVE-2021-3738",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2025-1760370936.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3738",
       "type": "ADVISORY"
     }
   ]

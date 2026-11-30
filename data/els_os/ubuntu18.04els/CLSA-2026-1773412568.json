@@ -168,11 +168,15 @@
     "CVE-2025-15224"
   ],
   "published": "2026-03-13T14:36:13Z",
-  "modified": "2026-03-13T14:36:13Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: unexpected SSH agent authentication during public-key SSH-\n     based transfers\n     - debian/patches/CVE-2025-15224.patch: Require private key or SSH agent for\n       public-key authentication; prevent attempted public-key auth when neither\n       private key nor agent present; fix missing check that allowed public-key\n       auth flag without key or agent.\n     - CVE-2025-15224",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1773412568.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15224",
       "type": "ADVISORY"
     }
   ]

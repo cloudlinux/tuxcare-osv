@@ -648,11 +648,31 @@
     "CVE-2026-28690"
   ],
   "published": "2026-05-05T10:18:21Z",
-  "modified": "2026-05-05T10:18:21Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: stack buffer overflow in MNG/JNG encoder \u2014 missing NULL\n     check after ImageToBlob() in WriteOneJNGImage could propagate a NULL blob\n     pointer into later stack buffer operations (GHSA-7h7q-j33q-hvpf).\n     - debian/patches/CVE-2026-28690.patch: bail out of WriteOneJNGImage when\n       ImageToBlob() returns NULL, destroying jpeg_image and jpeg_image_info\n       before returning MagickFalse (upstream e6e874875e48dd9838acca3bd22c14a4d2f1b3ca)\n     - CVE-2026-28690",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1777976295.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28688",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28690",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32636",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33900",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33905",
       "type": "ADVISORY"
     }
   ]

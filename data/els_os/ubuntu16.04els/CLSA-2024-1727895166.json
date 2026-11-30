@@ -229,11 +229,19 @@
     "CVE-2024-7592"
   ],
   "published": "2024-10-02T18:52:49Z",
-  "modified": "2024-10-02T18:52:49Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Regular expressions that allowed excessive\n     backtracking during tarfile\n     - debian/patches/CVE-2024-6232.patch: fix regexp handling in\n       tarfile\n     - CVE-2024-6232\n   * SECURITY UPDATE: Algorithm with quadratic complexity using\n     excess CPU resources while parsing the cookie value\n     - debian/patches/CVE-2024-7592.patch: fix algorithm with\n       quadratic complexity\n     - CVE-2024-7592",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1727895166.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6232",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7592",
       "type": "ADVISORY"
     }
   ]

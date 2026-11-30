@@ -150,11 +150,23 @@
     "CVE-2018-16881"
   ],
   "published": "2022-05-16T13:05:09Z",
-  "modified": "2022-05-16T13:05:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: denial of dervice\n     - debian/patches/CVE-2018-16881.patch: introduces a frame size check in\n       the processDataRcvd function of plugins/imptcp/imptcp.c.\n     - CVE-2018-16881\n   * SECURITY UPDATE: heap-based overflow\n     - debian/patches/CVE-2019-17041.patch: adds length checks for invalid\n       AIX log message in contrib/pmaixforwardedfrom/pmaixforwardedfrom.c.\n     - CVE-2019-17041\n   * SECURITY UPDATE: heap-based overflow\n     - debian/patches/CVE-2019-17042.patch: adds length checks for invalid\n       Cisco log messages in contrib/pmcisconames/pmcisconames.c.\n     - CVE-2019-17042",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1652706309",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-16881",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-17041",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-17042",
       "type": "ADVISORY"
     }
   ]

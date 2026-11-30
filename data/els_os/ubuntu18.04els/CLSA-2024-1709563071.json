@@ -148,11 +148,15 @@
     "CVE-2023-51766"
   ],
   "published": "2024-03-04T14:37:54Z",
-  "modified": "2024-03-04T14:37:54Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: SMTP smuggling because of <LF>.<CR><LF> support\n     - debian/patches/CVE-2023-51766.patch: reject \"dot, LF\" as\n       ending data phase. Testcase for \"smtp smuggling\".\n     - CVE-2023-51766",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1709563071.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-51766",
       "type": "ADVISORY"
     }
   ]

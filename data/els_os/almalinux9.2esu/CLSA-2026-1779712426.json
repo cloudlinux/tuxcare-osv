@@ -208,11 +208,15 @@
     "CVE-2026-9256"
   ],
   "published": "2026-05-25T12:33:51Z",
-  "modified": "2026-05-25T12:33:51Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-9256: heap buffer overflow in ngx_http_script_regex_start_code()\n  when a rewrite replacement contains overlapping captures with the redirect\n  parameter or argument string; the per-capture length accumulation is\n  refactored to also account for escape-uri expansion per capture region,\n  preventing under-allocation of the rewrite output buffer",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1779712426.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9256",
       "type": "ADVISORY"
     }
   ]

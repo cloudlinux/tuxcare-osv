@@ -429,11 +429,19 @@
     "CVE-2026-33905"
   ],
   "published": "2026-04-27T20:55:05Z",
-  "modified": "2026-04-27T20:55:05Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: out-of-bounds heap write in VIFF encoder due to integer\n     truncation on 32-bit builds\n     - debian/patches/CVE-2026-33900.patch: add overflow check in\n       WriteVIFFImage to reject packets values that truncate when cast to\n       size_t, preventing a heap write beyond the allocated buffer\n     - CVE-2026-33900\n   * SECURITY UPDATE: out-of-bounds read in -sample operation via user\n     supplied sample:offset artifact\n     - debian/patches/CVE-2026-33905.patch: rewrite SampleImage to compute\n       per-pixel x/y offsets inside the inner loop and fetch one virtual\n       pixel at a time, so out-of-range offsets no longer index past the\n       bounds of the source scan line; restores the PseudoClass/CMYK\n       index-queue guard accidentally dropped in the original fix\n     - CVE-2026-33905",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1777323301.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33900",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33905",
       "type": "ADVISORY"
     }
   ]

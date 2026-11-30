@@ -409,11 +409,19 @@
     "CVE-2022-42898"
   ],
   "published": "2023-07-18T17:25:24Z",
-  "modified": "2023-07-18T17:25:24Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: use after free in Samba AD DC RPC server\n     - debian/patches/CVE-2021-3738-pre.patch: prepare service routines before\n       fixing CVE-2021-3738\n     - debian/patches/CVE-2021-3738.patch: avoids a crash caused by\n       use-after-free in Samba AD DC RPC server\n     - CVE-2021-3738.patch\n   * SECURITY UPDATE: integer overflow in PAC parsing\n     - debian/patches/CVE-2022-42898.patch: catch overflows that result from\n       adding PAC_INFO_BUFFER_SIZE\n     - CVE-2022-42898",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1689701119",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3738",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-42898",
       "type": "ADVISORY"
     }
   ]

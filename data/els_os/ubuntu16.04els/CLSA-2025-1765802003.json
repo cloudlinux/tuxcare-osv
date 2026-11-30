@@ -488,11 +488,15 @@
     "CVE-2025-8225"
   ],
   "published": "2025-12-15T12:33:27Z",
-  "modified": "2025-12-15T12:33:27Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: debug_information memory leak in process_debug_info\n     - debian/patches/CVE-2025-8225.patch: prevent memory leak by checking\n       alloc_num_debug_info_entries instead of num_debug_info_entries to\n       determine whether debug_information has been allocated\n     - CVE-2025-8225",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2025-1765802003.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8225",
       "type": "ADVISORY"
     }
   ]

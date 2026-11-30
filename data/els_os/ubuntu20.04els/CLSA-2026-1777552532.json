@@ -169,11 +169,19 @@
     "CVE-2025-65018"
   ],
   "published": "2026-04-30T12:35:45Z",
-  "modified": "2026-04-30T12:35:45Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * No-source-change rebuild against libpng (>= 1.6.37-2+tuxcare.els2) to\n     pick up the libpng security fixes for:\n     - CVE-2025-64720: png_image_read_composite OOB read on palette images\n       with PNG_FLAG_OPTIMIZE_ALPHA (libpng < 1.6.51).\n     - CVE-2025-65018: png_image_finish_read heap buffer overflow on 16-bit\n       interlaced PNGs with 8-bit output (libpng < 1.6.51).\n     Both vulnerabilities live entirely in libpng (used in OpenJDK only via\n     the system libpng linked into libsplashscreen / AWT image decoding via\n     libsplashscreen --with-libpng=system); no OpenJDK source change is\n     required. The fix is delivered by the libpng rebuild\n     (build 69ef31c7922f4d8bf30fd637, libpng1.6 1.6.37-2+tuxcare.els2).\n     Bumping the Build-Depends floor on libpng-dev guarantees the fixed\n     headers/library are linked in this rebuild.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777552532.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64720",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-65018",
       "type": "ADVISORY"
     }
   ]

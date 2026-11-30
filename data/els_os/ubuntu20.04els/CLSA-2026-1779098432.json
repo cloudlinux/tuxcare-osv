@@ -168,11 +168,15 @@
     "CVE-2026-5773"
   ],
   "published": "2026-05-18T10:00:37Z",
-  "modified": "2026-05-18T10:00:37Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: wrong SMB connection reused due to missing share comparison\n     - debian/patches/CVE-2026-5773.patch: disable connection reuse for SMB(S)\n       by replacing connkeep with connclose in smb_connect (lib/smb.c)\n     - CVE-2026-5773",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1779098432.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5773",
       "type": "ADVISORY"
     }
   ]

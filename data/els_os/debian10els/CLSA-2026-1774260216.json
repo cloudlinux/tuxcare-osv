@@ -170,11 +170,23 @@
     "CVE-2026-3784"
   ],
   "published": "2026-03-23T10:03:44Z",
-  "modified": "2026-03-23T10:03:44Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: reuse of connections using HTTP Negotiate\n     - debian/patches/CVE-2026-1965.patch: fix reuse of connections using\n       HTTP Negotiate and fix copy and paste url_match_auth_nego mistake.\n     - CVE-2026-1965\n   * Bearer token sent without checking auth is allowed\n     - debian/patches/CVE-2026-3783.patch: only send bearer if auth is\n       allowed.\n     - CVE-2026-3783\n   * Proxy credential reuse across different credentials\n     - debian/patches/CVE-2026-3784.patch: compare proxy credentials in\n       proxy_info_matches to prevent connection reuse with wrong auth.\n     - CVE-2026-3784",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1774260216.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1965",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3783",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3784",
       "type": "ADVISORY"
     }
   ]

@@ -148,11 +148,15 @@
     "CVE-2023-38408"
   ],
   "published": "2023-08-09T10:18:03Z",
-  "modified": "2023-08-09T10:18:03Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: helper programs can dlopen()/dlclose() any libraries\n     from /usr/lib\n     - debian/patches/CVE-2023-38408-Ensure-FIDO-PKCS11-libraries-contain-expect.patch:\n       checks libraries before dlopen\n     - debian/patches/CVE-2023-38408-Separate-ssh-pkcs11-helpers-for-each-p11-mo.patch:\n       separate ssh-pkcs11-helpers for each p11 module\n     - CVE-2023-38408",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1691576279",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408",
       "type": "ADVISORY"
     }
   ]

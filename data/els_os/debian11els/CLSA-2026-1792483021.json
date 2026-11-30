@@ -279,7 +279,7 @@
     "CVE-2026-87910"
   ],
   "published": "2026-10-29T13:43:15Z",
-  "modified": "2026-10-29T13:43:15Z",
+  "modified": "2026-11-29T18:55:37Z",
   "details": "   * SECURITY UPDATE: Directory traversal in tarfile extraction\n     - debian/patches/CVE-2007-4559.patch: make the PEP 706 extraction filters\n       available for tarfile and shutil.unpack_archive, including the 'data'\n       filter that rejects members escaping the destination directory. The\n       filters are opt-in and the default extraction behaviour is unchanged\n       (still 'fully_trusted', i.e. no filtering), matching upstream Python\n       3.9. Callers must opt in explicitly, via\n       tar.extractall(path, filter='data') per call,\n       TarFile.extraction_filter = tarfile.data_filter process-wide, or\n       shutil.unpack_archive(..., filter='data'); include the upstream\n       gh-135034 through gh-157265 rollups so the opt-in filters normalize\n       link targets, re-filter link fallbacks and directory fixups, skip\n       rejected members when errorlevel is zero, and resolve hardlink targets.\n     - CVE-2007-4559\n     - CVE-2024-12718\n     - CVE-2025-4138\n     - CVE-2025-4330\n     - CVE-2025-4435\n     - CVE-2025-4517\n     - CVE-2026-4360\n     - CVE-2026-7774\n     - CVE-2026-11940\n     - CVE-2026-19672\n     - CVE-2026-82049\n     - CVE-2026-87910",
   "references": [
     {
@@ -296,6 +296,42 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82049",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12718",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4138",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4330",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4435",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4517",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19672",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4360",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7774",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87910",
       "type": "ADVISORY"
     }
   ]

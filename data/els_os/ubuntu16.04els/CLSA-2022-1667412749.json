@@ -68,11 +68,15 @@
     "CVE-2022-43680"
   ],
   "published": "2022-11-02T18:12:29Z",
-  "modified": "2022-11-02T18:12:29Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Fix overeager DTD destruction\n     - debian/patches/CVE-2022-43680: Fix heap use-after-free after overeager\n       destruction of a shared DTD in function XML_ExternalEntityParserCreate\n       in out-of-memory situations\n     - CVE-2022-43680",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1667412749",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-43680",
       "type": "ADVISORY"
     }
   ]

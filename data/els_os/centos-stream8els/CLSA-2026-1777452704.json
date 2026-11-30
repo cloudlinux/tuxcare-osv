@@ -348,11 +348,15 @@
     "CVE-2026-1519"
   ],
   "published": "2026-04-29T08:51:49Z",
-  "modified": "2026-04-29T08:51:49Z",
+  "modified": "2026-11-29T18:58:02Z",
   "details": "- CVE-2026-1519: limit NSEC3 iteration count when proving an insecure\n  delegation so a maliciously crafted DNSSEC zone with a high-iteration\n  NSEC3 record cannot exhaust resolver CPU; treat the answer as insecure\n  above the 150-iteration limit. Backport of bind-9.11.36-16.el8_10.7\n  (RHSA-2026:8352).",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos-stream8els/CLSA-2026-1777452704.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1519",
       "type": "ADVISORY"
     }
   ]

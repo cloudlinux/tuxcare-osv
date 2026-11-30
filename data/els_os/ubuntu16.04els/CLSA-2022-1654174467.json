@@ -448,11 +448,15 @@
     "CVE-2021-33582"
   ],
   "published": "2022-06-02T12:54:27Z",
-  "modified": "2022-06-02T12:54:27Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: String hashing algorithm collisions\n     - debian/patches/CVE-2021-33582-pre.patch: gracefully handle lookup on\n       zero-sized tables\n     - debian/patches/CVE-2021-33582-1.patch: replace ad-hoc algorithm with\n       seeded djb2 in strhash\n     - debian/patches/CVE-2021-33582-2.patch: use a seed when hashing\n     - CVE-2021-33582",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1654174467",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-33582",
       "type": "ADVISORY"
     }
   ]

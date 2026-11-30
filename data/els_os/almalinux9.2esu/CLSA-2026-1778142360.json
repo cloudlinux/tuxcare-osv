@@ -49,11 +49,19 @@
     "CVE-2026-33948"
   ],
   "published": "2026-05-07T08:26:07Z",
-  "modified": "2026-05-07T08:26:07Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-33947: limit path depth in jv_setpath, jv_getpath, and jv_delpaths to prevent stack overflow from deep path arrays\n- CVE-2026-33948: remove strlen-based length calculation that truncated JSON input at embedded NUL bytes, preventing parser-differential attacks",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1778142360.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33947",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33948",
       "type": "ADVISORY"
     }
   ]

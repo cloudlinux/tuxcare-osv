@@ -229,11 +229,19 @@
     "CVE-2024-7592"
   ],
   "published": "2024-10-02T18:54:40Z",
-  "modified": "2024-10-02T18:54:40Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Excessive CPU resources usage while parsing cookies with\n     backslashes in value\n     - debian/patches/CVE-2024-7592.patch: Fix quadratic complexity in parsing\n       cookie values with backslashes\n     - CVE-2024-7592\n   * SECURITY UPDATE: Regular expressions that allowed excessive\n     backtracking during tarfile header parsing\n     - debian/patches/CVE-2024-6232.patch: Fix regexp handling in\n       tarfile\n     - CVE-2024-6232\n   * Replace PROTOCOL_TLSv1 with PROTOCOL_TLSv1_2 in Lib/test/test_ssl.py to\n     fix the check phase on the build system",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1727895277.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6232",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7592",
       "type": "ADVISORY"
     }
   ]

@@ -148,11 +148,15 @@
     "CVE-2026-35414"
   ],
   "published": "2026-04-30T23:31:41Z",
-  "modified": "2026-04-30T23:31:41Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: incorrect matching of authorized_keys principals=\"...\"\n     option when a certificate principal name contains a comma character\n     - debian/patches/CVE-2026-35414.patch: split principal_list on commas\n       and exact-match each entry instead of passing it to match_list()\n     - CVE-2026-35414",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1777591889.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35414",
       "type": "ADVISORY"
     }
   ]

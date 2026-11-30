@@ -89,7 +89,7 @@
     "CVE-2026-86144"
   ],
   "published": "2026-09-21T23:22:59Z",
-  "modified": "2026-09-21T23:22:59Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2026-86143: guard the size_t buffer length against INT_MAX before it is\n  narrowed to the int passed to writecallback in xmlOutputBufferWrite(),\n  xmlOutputBufferWriteEscape() and xmlOutputBufferFlush() (xmlIO.c), so a\n  negative length can no longer reach an output callback\n- CVE-2026-86144: propagate the document's parseFlags in xmlXIncludeProcess()\n  and xmlXIncludeProcessTree() and apply them to the parse=\"text\" sub-context\n  in xmlXIncludeLoadTxt() (xinclude.c), so XML_PARSE_NONET is honoured during\n  XInclude resolution",
   "references": [
     {

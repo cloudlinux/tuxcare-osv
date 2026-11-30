@@ -149,11 +149,19 @@
     "CVE-2026-40687"
   ],
   "published": "2026-05-21T13:23:43Z",
-  "modified": "2026-05-21T13:23:43Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: heap read out-of-bounds in UTF-8 expansion\n     - debian/patches/CVE-2026-40686.patch: harden ${from_utf8:} expansion\n       operator against malformed UTF-8 trailing bytes.\n     - CVE-2026-40686\n   * SECURITY UPDATE: SPA authenticator buffer hardening\n     - debian/patches/CVE-2026-40687.patch: zero spa_base64_to_bits output\n       buffer and replace static 1024-byte buffers in unicodeToString,\n       strToUnicode, toString with dynamic store_get allocations sized to\n       input.\n     - CVE-2026-40687",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1779369819.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40686",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40687",
       "type": "ADVISORY"
     }
   ]

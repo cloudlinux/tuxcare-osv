@@ -181,11 +181,51 @@
     "CVE-2024-21094"
   ],
   "published": "2024-11-21T13:07:03Z",
-  "modified": "2024-11-21T13:07:03Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * Update to 8u432-ga fixing a number of CVEs\n     - CVE-2024-21131: UTF8 size overflow\n     - CVE-2024-21138: infinite loop vunlerability in SymbolTable\n     - CVE-2024-21140: int overflow/underflow in Range Check Elimination\n     - CVE-2024-21144: invalid header validation leads to Pack200 excessive\n       loading time\n     - CVE-2024-21145: out-of-bounds access in MaskFill\n     - CVE-2024-21147: out-of-bounds array index in Range Check Elimination\n     - CVE-2024-21208: improper handling of maxHeaderSize in HTTP client\n     - CVE-2024-21210: integer overflow in array indexing in SuperWord\n     - CVE-2024-21217: out-of-memory because of unbounded allocation in\n       MessageFormat\n     - CVE-2024-21235: incorrect range check because of integer conversion\n       error in LoopNode\n   * Update patches\n     - debian/patches/zero-sh.diff\n   * Remove patches that became part of the update\n     - debian/patches/CVE-2024-21011.patch\n     - debian/patches/CVE-2024-21068.patch\n     - debian/patches/CVE-2024-21085.patch\n     - debian/patches/CVE-2024-21094.patch",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1732194412.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21131",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21138",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21140",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21144",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21145",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21147",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21208",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21210",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21217",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21235",
       "type": "ADVISORY"
     }
   ]

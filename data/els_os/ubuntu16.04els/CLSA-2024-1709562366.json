@@ -309,11 +309,19 @@
     "CVE-2023-4813"
   ],
   "published": "2024-03-04T14:26:10Z",
-  "modified": "2024-03-04T14:26:10Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: A flaw fixed when the getaddrinfo function may\n     access memory that has been freed, resulting in an application\n     crash\n     - debian/patches/any/CVE-2023-4806.patch: fix the flaw\n     - CVE-2023-4806\n   * SECURITY UPDATE: In an uncommon situation, the gaih_inet\n     function may use memory that has been freed, resulting in an\n     application crash\n     - debian/patches/any/CVE-2023-4813.patch: fix the flaw\n     - CVE-2023-4813",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1709562366.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4806",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4813",
       "type": "ADVISORY"
     }
   ]

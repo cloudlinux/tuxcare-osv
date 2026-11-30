@@ -309,11 +309,19 @@
     "CVE-2024-33599"
   ],
   "published": "2024-06-28T10:18:30Z",
-  "modified": "2024-06-28T10:18:30Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Buffer overflow in iconv() function when converting to\n     ISO-2022-CN-EXT character set\n     - debian/patches/any/CVE-2024-2961.patch: Fix out-of-bound writes in\n       ISO-2022-CN-EXT escape sequences\n     - CVE-2024-2961\n   * SECURITY UPDATE: stack-based buffer overflow in netgroup cache\n     - debian/patches/any/CVE-2024-33599.patch: fix buffer overflow in netgroup\n       cache\n     - CVE-2024-33599",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1719569907.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-2961",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-33599",
       "type": "ADVISORY"
     }
   ]

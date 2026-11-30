@@ -388,11 +388,15 @@
     "CVE-2024-1737"
   ],
   "published": "2024-08-23T17:40:14Z",
-  "modified": "2024-08-23T17:40:14Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Degraded performance issue in resolver caches\n     and authoritative zone databases\n     - debian/patches/CVE-2024-1737-1.patch: Mark certain RRTypes as priority,\n       limit the number of RRs in RRSets and RR types for single name\n     - debian/patches/CVE-2024-1737-2.patch: Smarter approach that considers\n       priority types when enforcing limits\n     - CVE-2024-1737",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1724434812.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1737",
       "type": "ADVISORY"
     }
   ]

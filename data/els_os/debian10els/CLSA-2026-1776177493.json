@@ -708,11 +708,15 @@
     "CVE-2025-11082"
   ],
   "published": "2026-04-14T14:38:18Z",
-  "modified": "2026-04-14T14:38:18Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: fix heap-based buffer overflow in _bfd_elf_parse_eh_frame\n     - debian/patches/CVE-2025-11082.patch: add bounds check before reading\n       buf[1] in the legacy \"eh\" CIE path\n     - CVE-2025-11082",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1776177493.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11082",
       "type": "ADVISORY"
     }
   ]

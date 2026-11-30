@@ -437,11 +437,51 @@
     "CVE-2021-20246"
   ],
   "published": "2021-10-28T22:13:14Z",
-  "modified": "2021-10-28T22:13:14Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: undefined behavior\n     - debian/patches/CVE-2020-27766.patch: fix undefined behavior\n       in the form of values outside the range of 'unsigned long' type.\n     - CVE-2020-27766\n   * SECURITY UPDATE: division by zero\n     - debian/patches/CVE-2021-*.patch: fix potential division by zero\n       in many places.\n     - CVE-2021-20176, CVE-2021-20241, CVE-2021-20243,\n       CVE-2021-20244, CVE-2021-20246, CVE-2021-20309,\n       CVE-2021-20311\n   * SECURITY UPDATE: integer overflow\n     - debian/patches/CVE-2021-20312.patch: fix potential integer overflow\n       in coders/thumbnail.c which can affect system availability.\n     - CVE-2021-20312\n   * SECURITY UPDATE: data leak\n     - debian/patches/CVE-2021-20313.patch: ensure memory is always zeroed\n       in magick/memory.c.\n     - CVE-2021-20313",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459194",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27766",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20176",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20241",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20243",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20244",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20246",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20309",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20311",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20312",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20313",
       "type": "ADVISORY"
     }
   ]

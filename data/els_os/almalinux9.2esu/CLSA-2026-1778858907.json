@@ -29,11 +29,19 @@
     "CVE-2024-10306"
   ],
   "published": "2026-05-15T15:28:32Z",
-  "modified": "2026-05-15T15:28:32Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2023-6710: stored XSS in mod_cluster-manager HTML output via virtual host\n  and context names rendered without HTML escaping\n- CVE-2024-10306: unauthorized MCMP requests due to <Directory> directive being\n  ignored for protocol-handler filtering; runtime guard now refuses <Directory>\n  siblings of EnableMCPMReceive, and the shipped conf.sample uses <Location>",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1778858907.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6710",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10306",
       "type": "ADVISORY"
     }
   ]

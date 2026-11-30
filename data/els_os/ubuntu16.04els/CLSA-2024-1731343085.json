@@ -428,11 +428,15 @@
     "CVE-2020-27772"
   ],
   "published": "2024-11-11T16:38:11Z",
-  "modified": "2024-11-11T16:38:11Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Integer overflow vulnerability in bmp.c\n     - debian/patches/CVE-2020-27772.patch: fix integer overflow causing\n       incorrect color primary values in BMP image encoding\n     - CVE-2020-27772\n     - debian/patches/fix-cast-to-ssize_t-always-resulting-in-zero.patch: Fix\n       cast to ssize_t always resulting in zero with bounds checking and fallback",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1731343085.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27772",
       "type": "ADVISORY"
     }
   ]

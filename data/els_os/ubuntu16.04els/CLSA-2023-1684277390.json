@@ -688,11 +688,79 @@
     "CVE-2022-1012"
   ],
   "published": "2023-05-16T22:49:57Z",
-  "modified": "2023-05-16T22:49:57Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * Bionic update: upstream stable patchset 2022-09-12 (LP: #1989374) //\n     CVE-2022-1012\n     - tcp: use different parts of the port_offset for index and offset\n     - tcp: add small random increments to the source port\n     - tcp: dynamically allocate the perturb table used by source ports\n     - tcp: increase source port perturb table to 2^16\n     - tcp: drop the hash_32() part from the index calculation\n   * Bionic update: upstream stable patchset 2022-09-12 (LP: #1989374)\n     - tcp: add some entropy in __inet_hash_connect()\n   * Bionic update: upstream stable patchset 2022-07-06 (LP: #1980879) //\n     CVE-2022-1012\n     - tcp: resalt the secret every 10 seconds\n     - secure_seq: use the 64 bits of the siphash for port offset calculation\n   * Bionic update: upstream stable patchset 2022-07-06 (LP: #1980879)\n     - tcp: change source port randomizarion at connect() time\n   * Miscellaneous upstream changes\n     - Revert \"tcp: drop the hash_32() part from the index calculation\"\n     - Revert \"tcp: increase source port perturb table to 2^16\"\n     - Revert \"tcp: dynamically allocate the perturb table used by source ports\"\n     - Revert \"tcp: add small random increments to the source port\"\n     - Revert \"tcp: resalt the secret every 10 seconds\"\n     - Revert \"tcp: use different parts of the port_offset for index and offset\"\n     - Revert \"secure_seq: use the 64 bits of the siphash for port offset\n       calculation\"\n     - Revert \"tcp: change source port randomizarion at connect() time\"\n     - Revert \"secure_seq: use SipHash in place of MD5\"\n     - Revert \"tcp: allow to turn tcp timestamp randomization off\"\n     - Revert \"tcp/dccp: better use of ephemeral ports in connect()\"\n     - tcp/dccp: better use of ephemeral ports in connect()\n     - tcp: randomize tcp timestamp offsets for each connection\n     - tcp: allow to turn tcp timestamp randomization off\n     - secure_seq: use SipHash in place of MD5",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1684277390",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4028",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1012",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1048",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-20369",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-24448",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26966",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3586",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-43945",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1073",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1513",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1670",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1829",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1989",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2007",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28328",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30456",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31436",
       "type": "ADVISORY"
     }
   ]

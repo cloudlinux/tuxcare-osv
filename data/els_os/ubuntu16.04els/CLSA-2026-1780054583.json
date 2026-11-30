@@ -428,11 +428,15 @@
     "CVE-2026-3039"
   ],
   "published": "2026-05-29T11:36:28Z",
-  "modified": "2026-05-29T11:36:28Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: GSS-API resource leak triggered by multi-round TKEY\n     - debian/patches/CVE-2026-3039.patch: reject GSS_S_CONTINUE_NEEDED in\n       dst_gssapi_acceptctx() and release the partial security context\n       and gouttoken so they don't accumulate per malicious TKEY query.\n     - CVE-2026-3039",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1780054583.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3039",
       "type": "ADVISORY"
     }
   ]

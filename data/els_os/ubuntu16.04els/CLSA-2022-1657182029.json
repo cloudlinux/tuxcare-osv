@@ -789,11 +789,19 @@
     "CVE-2022-31625"
   ],
   "published": "2022-07-07T08:20:29Z",
-  "modified": "2022-07-07T08:20:29Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: RCE via Uninitialized array in pg_query_params()\n     - debian/patches/CVE-2022-31625.patch: don't free parameters which\n       haven't initialized yet in ext/pgsql/pgsql.c,\n       ext/pgsql/tests/bug81720.phpt.\n     - CVE-2022-31625\n   * SECURITY UPDATE: RCE via mysqlnd/pdo password buffer overflow\n     - debian/patches/CVE-2022-31626.patch: properly calculate size in\n       ext/mysqlnd/mysqlnd_wireprotocol.c.\n     - CVE-2022-31626",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1657182029",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31625",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31626",
       "type": "ADVISORY"
     }
   ]

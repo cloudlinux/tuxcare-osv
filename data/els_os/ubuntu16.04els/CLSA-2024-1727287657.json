@@ -451,11 +451,19 @@
     "CVE-2024-37371"
   ],
   "published": "2024-09-25T18:07:40Z",
-  "modified": "2024-09-25T18:07:40Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: fix GSS vulnerabilities\n     - debian/patches/CVE-2021-37370.patch: prevent modification of Extra\n       Count field in GSS krb5 wrap CFX wrap token to avoid appearing\n       truncated to application header\n     - debian/patches/CVE-2021-37371.patch: fix invalid memory reads\n       during GSS message token handling\n     - CVE-2024-37370\n     - CVE-2024-37371",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1727287657.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37370",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37371",
       "type": "ADVISORY"
     }
   ]

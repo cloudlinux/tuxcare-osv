@@ -548,11 +548,15 @@
     "CVE-2021-43566"
   ],
   "published": "2026-05-30T10:26:00Z",
-  "modified": "2026-05-30T10:26:00Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2021-43566: fix mkdir_internal() symlink race that allowed an SMB1\n  or NFS client to create a directory outside the exported share; pin\n  the parent via vfs_ChDir() and validate the relative path before\n  SMB_VFS_MKDIR()",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1780064574.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43566",
       "type": "ADVISORY"
     }
   ]

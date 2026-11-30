@@ -248,11 +248,15 @@
     "CVE-2024-0450"
   ],
   "published": "2024-08-21T17:12:11Z",
-  "modified": "2024-08-21T17:12:11Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: exploit \u201cquoted-overlap\u201d zip-bombs with a high compression ratio\n     - debian/patches/CVE-2024-0450.patch: Protect zipfile from \"quoted-overlap\"\n       zipbomb\n     - CVE-2024-0450\n   * replace TLSv1 by TLSv1.2 since TLSv1 is not supported in the following tests:\n       - Lib/test/test_ftplib.py\n       - Lib/test/test_httplib.py\n       - Lib/test/test_poplib.py\n       - Lib/test/test_ssl.py\n       - Lib/test/test_urllib2_localnet.py",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1724260328.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0450",
       "type": "ADVISORY"
     }
   ]

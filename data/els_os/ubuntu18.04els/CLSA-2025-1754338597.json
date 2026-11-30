@@ -128,11 +128,15 @@
     "CVE-2025-6965"
   ],
   "published": "2025-08-04T20:16:41Z",
-  "modified": "2025-08-04T20:16:41Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: excessive aggregate terms potentially leading to memory\n     corruption\n     - debian/patches/CVE-2025-6965.patch: fix a potential memory corruption if the number\n       of aggregate terms in a query exceeds the maximum number of columns\n     - CVE-2025-6965",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1754338597.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-6965",
       "type": "ADVISORY"
     }
   ]

@@ -149,11 +149,19 @@
     "CVE-2023-42119"
   ],
   "published": "2023-11-16T18:56:29Z",
-  "modified": "2023-11-16T18:56:29Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Remote code execution because of improper\n     neutralization of special elements\n     - debian/patches/CVE-2023-42117.patch: fix string_is_ip_address()\n     - CVE-2023-42117\n   * SECURITY UPDATE: dnsdb out-of-bounds read information disclosure\n     - debian/patches/CVE-2023-42119.patch: harden dnsdb against crafted\n       DNS responses\n     - CVE-2023-42119",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1700160963",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-42117",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-42119",
       "type": "ADVISORY"
     }
   ]

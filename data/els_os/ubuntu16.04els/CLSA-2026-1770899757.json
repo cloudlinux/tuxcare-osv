@@ -68,11 +68,15 @@
     "CVE-2026-24515"
   ],
   "published": "2026-02-12T12:36:01Z",
-  "modified": "2026-02-12T12:36:01Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: XML_ExternalEntityParserCreate failure to copy the\n     encoding handler data can cause a NULL dereference (CWE-476) from external\n     entities that declare use of an unknown encoding. The expected impact is\n     denial of service.\n     - debian/patches/CVE-2026-24515.patch: Make XML_ExternalEntityParserCreate\n       copy unknown encoding handler user data\n     - CVE-2026-24515",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1770899757.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24515",
       "type": "ADVISORY"
     }
   ]

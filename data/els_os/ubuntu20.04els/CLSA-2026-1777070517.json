@@ -649,11 +649,19 @@
     "CVE-2026-33905"
   ],
   "published": "2026-04-24T22:42:04Z",
-  "modified": "2026-04-24T22:42:04Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: integer truncation in VIFF encoder leading to out-of-bounds heap write\n     - debian/patches/CVE-2026-33900.patch: add truncation check before\n       AcquireVirtualMemory() call in WriteVIFFImage() in coders/viff.c\n     - CVE-2026-33900\n   * SECURITY UPDATE: out-of-bounds read in SampleImage via sample:offset define\n     - debian/patches/CVE-2026-33905.patch: rewrite SampleImage() in\n       magick/resize.c to compute x_offset/y_offset per pixel and fetch a\n       single virtual pixel instead of indexing a preallocated row buffer\n     - CVE-2026-33905",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777070517.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33900",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33905",
       "type": "ADVISORY"
     }
   ]

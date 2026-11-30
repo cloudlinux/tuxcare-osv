@@ -772,11 +772,23 @@
     "CVE-2025-1736"
   ],
   "published": "2025-10-21T21:31:18Z",
-  "modified": "2025-10-21T21:31:18Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: out-of-bound write\n     - debian/patches/CVE-2024-11236: fix integer overflow causing in an out-of-bounds write\n       ldap_escape()\n     - CVE-2024-11236\n   * SECURITY UPDATE: incorrect URL truncation\n     - debian/patches/CVE-2025-1861: fix possible incorrect URL truncation and\n       redirecting to a wrong location\n     - CVE-2025-1217\n     - CVE-2025-1734\n     - CVE-2025-1861\n   * SECURITY UPDATE: inadequate validation of user-supplied headers may lead to\n     header misinterpretation\n     - debian/patches/CVE-2025-1736.patch: Fix GHSA-hgf5-96fm-v528: Correct http\n       user header CRLF check\n     - CVE-2025-1736",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761082274.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11236",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1736",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1861",
       "type": "ADVISORY"
     }
   ]

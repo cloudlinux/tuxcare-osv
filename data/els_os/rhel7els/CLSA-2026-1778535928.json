@@ -149,11 +149,19 @@
     "CVE-2021-23336"
   ],
   "published": "2026-05-11T21:45:32Z",
-  "modified": "2026-05-11T21:45:32Z",
+  "modified": "2026-11-29T18:58:48Z",
   "details": "- CVE-2021-3733: fix ReDoS in urllib2 AbstractBasicAuthHandler regex; the\n  legacy '(?:.*,)*' prefix is replaced with the upstream-3.x form\n  '(?:^|,)' and the scheme charset excludes ',' to prevent quadratic\n  backtracking on crafted WWW-Authenticate headers\n- CVE-2021-23336: stop accepting ';' as a default query-string separator\n  in urlparse.parse_qs/parse_qsl and cgi.parse* / FieldStorage; only '&'\n  is used by default, with an opt-in 'separator' kwarg for callers that\n  need legacy behavior\n- Additional tests for CVE-2021-23336: drop obsolete legacy-';' entries\n  from Lib/test/test_cgi.py parse_strict_test_cases",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/rhel7els/CLSA-2026-1778535928.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23336",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3733",
       "type": "ADVISORY"
     }
   ]

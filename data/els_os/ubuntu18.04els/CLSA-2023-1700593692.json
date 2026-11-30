@@ -88,11 +88,15 @@
     "CVE-2023-3446"
   ],
   "published": "2023-11-21T19:08:15Z",
-  "modified": "2023-11-21T19:08:15Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "\n   * SECURITY UPDATE: Denial of service could be encountered if a DH key\n     or DH parameters check experience long delays.\n     - debian/patches/CVE-2023-3446.patch: Adds check to prevent the testing\n       of an excessively large modulus in DH_check().\n     - CVE-2023-3446",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18_04-els/CLSA-2023-1700593692",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3446",
       "type": "ADVISORY"
     }
   ]

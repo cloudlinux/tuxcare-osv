@@ -109,11 +109,19 @@
     "CVE-2023-28484"
   ],
   "published": "2023-04-27T11:12:34Z",
-  "modified": "2023-04-27T11:12:34Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Null dereference\n     - debian/patches/CVE-2023-28484.patch: Fix null-pointer-deref in\n       xmlSchemaFixupComplexType\n     - CVE-2023-28484\n   * SECURITY UPDATE: Fix a null pointer dereference\n     - debian/patches/fix-null-ptr-deref.patch: use XML_SCHEMAS_ANYTYPE\n       instead of a null pointer\n     - CVE-2023-28484\n   * SECURITY UPDATE: Logic or memory errors\n     - debian/patches/CVE-2023-29469.patch: check whether namelen is less than\n       or equal to zero\n     - CVE-2023-29469\n   * Add test suite\n     - debian/patches/enable-building-tests.patch: enable building tests\n     - debian/patches/fix-testapi.patch: fix buffer overflow in tests",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1682593947",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28484",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-29469",
       "type": "ADVISORY"
     }
   ]

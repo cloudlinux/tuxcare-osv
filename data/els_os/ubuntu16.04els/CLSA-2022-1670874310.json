@@ -329,11 +329,19 @@
     "CVE-2022-3520"
   ],
   "published": "2022-12-12T19:45:10Z",
-  "modified": "2022-12-12T19:45:10Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: With a Visual block a put command column may go\n     negative\n     - debian/patches/CVE-2022-3520.patch: Check that the column does\n     not become negative\n     - CVE-2022-3520\n   * SECURITY UPDATE: Invalid memory access in substitute with function\n     that goes to another file\n     - debian/patches/CVE-2022-4141.patch: Check for text locked in CTRL-W\n     gf\n     - CVE-2022-4141",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1670874310",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3520",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4141",
       "type": "ADVISORY"
     }
   ]

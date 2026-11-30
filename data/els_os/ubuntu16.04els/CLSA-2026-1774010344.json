@@ -435,11 +435,43 @@
     "CVE-2026-25988"
   ],
   "published": "2026-03-20T12:39:07Z",
-  "modified": "2026-03-20T12:39:07Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: stack buffer overflow in msl.c (attribute handling),\n     path traversal bypass of security policy, XSS in HTML coder output,\n     and MSL attribute overflow\n     - debian/patches/CVE-2026-25797_CVE-2026-25965_CVE-2026-25968_CVE-2026-25982.patch: Fix memory leaks,\n       stack overflows, integer overflows and out\u2011of\u2011bounds reads; add bounds\n       checks, validate DCM entry sizes, sanitize PostScript filenames,\n       canonicalize paths and free resources; escape user-controlled strings\n       written as raw HTML in the HTML coder; cause was unsafe header and\n       filename parsing, incorrect assumptions about byte counts, path\n       resolution, unnormalized path matching allowing policy bypass, and\n       unescaped HTML output enabling cross-site scripting.\n     - CVE-2026-25797\n     - CVE-2026-25965\n     - CVE-2026-25968\n     - CVE-2026-25982\n   * SECURITY UPDATE: null pointer dereference in msl.c (repage/roll handlers)\n     - debian/patches/CVE-2026-25983.patch: move image null\u2011checks before\n       accessing image attributes in the repage and roll MSL tag handlers;\n       cause was dereferencing the image pointer for page geometry and\n       dimensions before verifying the image was defined.\n     - CVE-2026-25983\n   * SECURITY UPDATE: infinite recursion via crafted MSL/SVG/MVG files\n     - debian/patches/CVE-2026-25971.patch: add global Splay tree guards in\n       MSL and SVG coders to detect and reject recursive image references;\n       block dangerous protocols (ftp, http, mvg, vid) in DrawPrimitive;\n       cause was unbounded recursion through nested image reads.\n     - CVE-2026-25971\n   * SECURITY UPDATE: null pointer dereference in msl.c (comment/label handlers)\n     - debian/patches/CVE-2026-23952.patch: add image null-checks before\n       accessing image properties in the comment and label MSL end-element\n       handlers; cause was dereferencing the image pointer for\n       DeleteImageProperty before verifying the image was defined.\n     - CVE-2026-23952\n   * SECURITY UPDATE: MSLPushImage return value not captured\n     - debian/patches/CVE-2026-25988.patch: change MSLPushImage to return\n       the new image index and capture the return value in the MSL image\n       tag handler; cause was the local index variable not being updated\n       after pushing a new image onto the stack.\n     - CVE-2026-25988",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1774010344.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23952",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25797",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25965",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25968",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25971",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25982",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25983",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25988",
       "type": "ADVISORY"
     }
   ]

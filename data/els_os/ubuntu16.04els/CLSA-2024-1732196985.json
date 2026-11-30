@@ -428,11 +428,15 @@
     "CVE-2020-27765"
   ],
   "published": "2024-11-21T13:49:50Z",
-  "modified": "2024-11-21T13:49:50Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Division by zero vulnerability in segment.c\n     - debian/patches/CVE-2020-27765.patch: Fix average_tau calculation by\n       multiplying instead of dividing by number_nodes in OptimalTau function to\n       prevent incorrect segmentation output\n     - CVE-2020-27765",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1732196985.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27765",
       "type": "ADVISORY"
     }
   ]

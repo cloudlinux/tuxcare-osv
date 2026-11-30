@@ -388,11 +388,15 @@
     "CVE-2022-45141"
   ],
   "published": "2025-10-21T21:35:29Z",
-  "modified": "2025-10-21T21:35:29Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: AD DC can be forced to issue rc4-hmac Kerberos tickets\n   - debian/patches/CVE-2022-45141.patch: fix session key selection algorithm\n     for selecting the ticket in strongest-to-weakest order, thus allowing\n     the target server to select better encryption\n   - CVE-2022-45141",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761082525.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-45141",
       "type": "ADVISORY"
     }
   ]

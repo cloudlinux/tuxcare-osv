@@ -89,11 +89,19 @@
     "CVE-2026-28389"
   ],
   "published": "2026-05-18T09:01:19Z",
-  "modified": "2026-05-18T09:01:19Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: NULL pointer dereference in check_delta_base() when a\n     delta CRL is processed without the required CRL Number extension and\n     X509_V_FLAG_USE_DELTAS is enabled, leading to a denial of service.\n     - debian/patches/CVE-2026-28388.patch: add NULL check for\n       delta->crl_number before ASN1_INTEGER_cmp() in check_delta_base()\n     - CVE-2026-28388\n   * SECURITY UPDATE: NULL pointer dereference in dh_cms_set_shared_info()\n     and ecdh_cms_set_shared_info() when a CMS EnvelopedData message uses\n     KeyAgreeRecipientInfo with a KeyEncryptionAlgorithmIdentifier whose\n     optional parameter field is omitted, leading to a denial of service.\n     - debian/patches/CVE-2026-28389.patch: check alg->parameter for NULL\n       before accessing its type field in dh_cms_set_shared_info() and\n       ecdh_cms_set_shared_info()\n     - CVE-2026-28389",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1779094874.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28388",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28389",
       "type": "ADVISORY"
     }
   ]

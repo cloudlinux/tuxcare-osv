@@ -68,11 +68,15 @@
     "CVE-2024-50602"
   ],
   "published": "2026-05-16T01:33:24Z",
-  "modified": "2026-05-16T01:33:24Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Crash in XML_ResumeParser because XML_StopParser\n     can stop/suspend an unstarted parser\n     - debian/patches/CVE-2024-50602.patch: make XML_StopParser refuse\n       to stop/suspend an unstarted parser\n     - CVE-2024-50602",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1778895199.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-50602",
       "type": "ADVISORY"
     }
   ]

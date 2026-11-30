@@ -228,11 +228,15 @@
     "CVE-2026-23918"
   ],
   "published": "2026-05-06T12:06:20Z",
-  "modified": "2026-05-06T12:06:20Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: double free and possible remote code execution via\n     HTTP/2 stream double-purge in mod_http2\n     - debian/patches/CVE-2026-23918.patch: prevent double purge of a\n       stream by introducing add_for_purge() helper that checks for\n       duplicates before adding to the purge queue in\n       modules/http2/h2_mplx.c\n     - CVE-2026-23918",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1778054005.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23918",
       "type": "ADVISORY"
     }
   ]

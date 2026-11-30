@@ -268,11 +268,15 @@
     "CVE-2026-34980"
   ],
   "published": "2026-04-24T21:53:21Z",
-  "modified": "2026-04-24T21:53:21Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: control-character injection in scheduler option\n     handling\n     - debian/patches/CVE-2026-34980.patch: filter control characters\n       from IPP string option values and reject \"special\" PPD keywords\n       (cupsFilter, cupsFilter2, etc.) reported back by job filters to\n       prevent filter/command injection via crafted job options\n     - CVE-2026-34980",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777026478.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34980",
       "type": "ADVISORY"
     }
   ]

@@ -771,11 +771,27 @@
     "CVE-2025-1861"
   ],
   "published": "2025-09-04T19:37:36Z",
-  "modified": "2025-09-04T19:37:36Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: misinterpretation of HTTP response headers\n     - debian/patches/CVE-2025-1217.patch: adds HTTP header folding support\n       for HTTP wrapper response headers in ext/standard/http_fopen_wrapper.c\n     - CVE-2025-1217\n   * SECURITY UPDATE: insufficient HTTP header validation\n     - debian/patches/CVE-2025-1734.patch: adds logic to fail invalid HTTP\n       headers in ext/standard/http_fopen_wrapper.c\n     - CVE-2025-1734\n   * SECURITY UPDATE: http redirect location truncation\n     - debian/patches/CVE-2025-1861.patch: converts the allocation of location\n       to be on heap instead of stack and errors if the location length is\n       greater than 8086 bytes in ext/standard/http_fopen_wrapper.c\n     - CVE-2025-1861\n   * SECURITY UPDATE: insufficient HTTP header validation\n     - debian/patches/CVE-2025-1736.patch: updates the http user header check\n       for crlf in ext/standard/http_fopen_wrapper.c\n     - CVE-2025-1736",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1757014652.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1217",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1734",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1736",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1861",
       "type": "ADVISORY"
     }
   ]

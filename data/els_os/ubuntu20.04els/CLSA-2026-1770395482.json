@@ -68,11 +68,15 @@
     "CVE-2026-24515"
   ],
   "published": "2026-02-06T16:31:27Z",
-  "modified": "2026-02-06T16:31:27Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: XML_ExternalEntityParserCreate does not copy unknown\n     encoding handler user data\n     - debian/patches/CVE-2026-24515.patch: Fix a null pointer dereference\n       in the XML parser caused by the failure to copy user data for\n       unknown encoding handlers\n     - CVE-2026-24515",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1770395482.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24515",
       "type": "ADVISORY"
     }
   ]

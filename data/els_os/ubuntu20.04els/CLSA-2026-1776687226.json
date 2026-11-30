@@ -288,11 +288,15 @@
     "CVE-2024-52005"
   ],
   "published": "2026-04-20T12:13:51Z",
-  "modified": "2026-04-20T12:13:51Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: ANSI escape sequence injection via sideband\n     - debian/patches/CVE-2024-52005.patch: add strbuf_add_sanitized()\n       to mask control characters in sideband output in sideband.c.\n     - CVE-2024-52005",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1776687226.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52005",
       "type": "ADVISORY"
     }
   ]

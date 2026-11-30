@@ -250,11 +250,23 @@
     "CVE-2025-0938"
   ],
   "published": "2025-03-19T10:10:33Z",
-  "modified": "2025-03-19T10:10:33Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Improper validation of bracketed hosts in urllib\n     - debian/patches/CVE-2024-11168.patch: add checks to ensure that bracketed\n       hosts found by urlsplit are of IPv6 or IPvFuture format\n     - CVE-2024-11168\n   * SECURITY UPDATE: Incomplete validation of bracketed hosts in urllib\n     - debian/patches/CVE-2025-0938.patch: disallow square brackets\n       (`[` and `]`) in domain names for parsed URLs\n     - CVE-2025-0938\n   * SECURITY UPDATE: Incorrent information about whether certain IPv4 and IPv6\n     addresses were designated as \u201cglobally reachable\u201d or \u201cprivate\u201d in\n     ipaddress module\n     - debian/patches/CVE-2024-4032.patch: fix \"private\" (non-global) IP\n      address ranges\n     - CVE-2024-4032",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2025-1742379028.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11168",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4032",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0938",
       "type": "ADVISORY"
     }
   ]

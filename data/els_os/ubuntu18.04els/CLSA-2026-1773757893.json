@@ -88,11 +88,15 @@
     "CVE-2025-14847"
   ],
   "published": "2026-03-17T14:31:37Z",
-  "modified": "2026-03-17T14:31:37Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Unauthenticated heap memory disclosure via mismatched\n     zlib compressed protocol headers (MongoBleed)\n     - debian/patches/CVE-2025-14847.patch: Return actual decompressed size\n       instead of buffer size in ZlibMessageCompressor::decompressData\n     - CVE-2025-14847",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1773757893.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14847",
       "type": "ADVISORY"
     }
   ]

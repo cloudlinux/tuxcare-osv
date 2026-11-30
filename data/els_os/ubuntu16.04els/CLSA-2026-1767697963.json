@@ -488,11 +488,15 @@
     "CVE-2025-11083"
   ],
   "published": "2026-01-06T11:12:47Z",
-  "modified": "2026-01-06T11:12:47Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Heap-based buffer overflow in elf_swap_shdr function\n     - debian/patches/CVE-2025-11083.patch: Avoid a linker crash by rejecting\n       corrupt section headers in linker input files. Changed elf_swap_shdr_in\n       to return bfd_boolean and validate section sizes against file size to\n       detect and reject corrupt headers\n     - CVE-2025-11083",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1767697963.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11083",
       "type": "ADVISORY"
     }
   ]

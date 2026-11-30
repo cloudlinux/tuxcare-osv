@@ -108,11 +108,15 @@
     "CVE-2026-0966"
   ],
   "published": "2026-05-05T17:49:01Z",
-  "modified": "2026-05-05T17:49:01Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: heap buffer underflow in ssh_get_hexa() when called\n     with a NULL pointer or zero-length input\n     - debian/patches/CVE-2026-0966.patch: add NULL/zero-length input\n       validation in ssh_get_hexa(); add unit-test coverage\n     - CVE-2026-0966",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1778003336.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0966",
       "type": "ADVISORY"
     }
   ]

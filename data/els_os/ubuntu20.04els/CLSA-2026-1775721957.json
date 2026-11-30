@@ -670,11 +670,23 @@
     "CVE-2025-5245"
   ],
   "published": "2026-04-09T08:06:02Z",
-  "modified": "2026-04-09T08:06:02Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: segfault in debug_type_samep on crafted input\n     - debian/patches/CVE-2025-5245.patch: correct incomplete enum\n       test in debug_type_samep and remove dead code in\n       debug_write_type\n     - CVE-2025-5245\n   * SECURITY UPDATE: segfault in ld on fuzzed object with empty group\n     - debian/patches/CVE-2025-5244.patch: add NULL check for first\n       section in elf_gc_sweep to protect against empty group\n     - CVE-2025-5244\n   * SECURITY UPDATE: read beyond .eh_frame section size\n     - debian/patches/CVE-2025-11082.patch: use memchr instead of\n       strlen to avoid reading beyond .eh_frame section bounds in\n       _bfd_elf_parse_eh_frame\n     - CVE-2025-11082",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1775721957.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11082",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5244",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5245",
       "type": "ADVISORY"
     }
   ]

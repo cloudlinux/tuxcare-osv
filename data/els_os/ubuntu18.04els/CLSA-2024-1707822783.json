@@ -289,11 +289,19 @@
     "CVE-2023-5870"
   ],
   "published": "2024-02-13T11:13:05Z",
-  "modified": "2024-02-13T11:13:05Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Memory disclosure in aggregate function calls\n     - debian/patches/CVE-2023-5868.patch: Compute aggregate argument types\n       correctly in transformAggregateCall().\n     - CVE-2023-5868\n   * SECURITY UPDATE: Role \"pg_signal_backend\" can signal certain superuser processes\n     - debian/patches/CVE-2023-5870.patch: Ban role pg_signal_backend from more\n       superuser backend.\n     - CVE-2023-5870\n   -- Vladimir D. Seleznev <vseleznev@cloudlinux.com>  Thu, 25 Jan 2024 21:31:25 +0200",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1707822783.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5868",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5870",
       "type": "ADVISORY"
     }
   ]

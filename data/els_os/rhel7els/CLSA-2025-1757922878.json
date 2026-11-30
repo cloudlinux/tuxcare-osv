@@ -231,11 +231,23 @@
     "CVE-2025-37798"
   ],
   "published": "2025-09-15T07:54:42Z",
-  "modified": "2025-09-15T07:54:42Z",
+  "modified": "2026-11-29T18:58:48Z",
   "details": "- net/sched: Always pass notifications when child class becomes empty {CVE-2025-38350}\n- sch_cbq: make cbq_qlen_notify() idempotent {CVE-2025-38000}\n- sch_htb: make htb_qlen_notify() idempotent {CVE-2025-37932}\n- codel: remove sch->q.qlen check before qdisc_tree_reduce_backlog() {CVE-2025-37798}\n- sch_qfq: make qfq_qlen_notify() idempotent {CVE-2025-38350}\n- sch_drr: make drr_qlen_notify() idempotent {CVE-2025-38350}\n- sch_htb: make htb_deactivate() idempotent {CVE-2025-38350}",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/rhel7els/CLSA-2025-1757922878.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-37798",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-37932",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-38350",
       "type": "ADVISORY"
     }
   ]

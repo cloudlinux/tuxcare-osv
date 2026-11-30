@@ -148,11 +148,15 @@
     "CVE-2022-28321"
   ],
   "published": "2023-01-30T20:39:50Z",
-  "modified": "2023-01-30T20:39:50Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: access denial bypass in pam_access.so\n     - debian/patches-applied/CVE-2022-28321.patch: properly use getnameinfo()\n       and getaddrinfo() to handle hostnames in access.conf, add freeaddrinfo()\n       to avoid memory leaks on return from network_netmask_match() as well\n     - CVE-2022-28321",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2023-1675111190",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28321",
       "type": "ADVISORY"
     }
   ]

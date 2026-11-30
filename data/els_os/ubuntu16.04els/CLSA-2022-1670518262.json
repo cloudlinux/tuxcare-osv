@@ -109,11 +109,19 @@
     "CVE-2022-40304"
   ],
   "published": "2022-12-08T16:51:02Z",
-  "modified": "2022-12-08T16:51:02Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Integer overflows with XML_PARSE_HUGE\n     - debian/patches/CVE-2022-40303.patch: Impose size limits when\n       XML_PARSE_HUGE is set and add length checks to core parser functions\n     - CVE-2022-40303\n   * SECURITY UPDATE: Dict corruption caused by entity reference cycles\n     - debian/patches/CVE-2022-40304.patch: Stop storing entity content, orig,\n       ExternalID and SystemID in a dict since these values are unlikely to\n       occur multiple times in a document, so they shouldn't have been stored\n       in a dict in the first place\n     - CVE-2022-40304",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1670518262",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-40303",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-40304",
       "type": "ADVISORY"
     }
   ]

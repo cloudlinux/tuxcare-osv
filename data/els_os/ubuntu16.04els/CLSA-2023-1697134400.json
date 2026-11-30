@@ -428,11 +428,15 @@
     "CVE-2023-3341"
   ],
   "published": "2023-10-12T18:13:25Z",
-  "modified": "2023-10-12T18:13:25Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: A stack exhaustion flaw in control channel code may cause\n     named to terminate unexpectedly\n     - debian/patches/CVE-2023-3341.patch: Named and rndc do not need a lot of\n       recursion so the depth is set to 10.\n     - CVE-2023-3341",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1697134400",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3341",
       "type": "ADVISORY"
     }
   ]

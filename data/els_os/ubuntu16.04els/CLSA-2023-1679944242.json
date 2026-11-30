@@ -790,11 +790,23 @@
     "CVE-2022-31631"
   ],
   "published": "2023-03-27T19:10:42Z",
-  "modified": "2023-03-27T19:10:42Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Denial of service\n     - debian/patches/CVE-2022-31628.patch: Fix potential infinite\n       recursion in phar wrapper when using quine gzip file\n     - CVE-2022-31628\n   * SECURITY UPDATE: Cookie injection\n     - debian/patches/CVE-2022-31629.patch: Add cookie integrity validation\n     - CVE-2022-31629\n   * SECURITY UPDATE: Integer overflow\n     - debian/patches/CVE-2022-31631.patch: Fix integer overflow that could\n       cause PDO::quote() to return an improperly quoted string\n     - CVE-2022-31631",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1679944242",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31628",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31629",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31631",
       "type": "ADVISORY"
     }
   ]

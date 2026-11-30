@@ -459,11 +459,143 @@
     "CVE-2020-36385"
   ],
   "published": "2022-01-31T13:54:54Z",
-  "modified": "2022-01-31T13:54:54Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "  * CVE-2021-38198\n    - ELSCVE-686: KVM: MMU: return page fault error code from permission_fault\n    - ELSCVE-686: kvm: x86: MMU support for EPT accessed/dirty bits\n    - ELSCVE-686: KVM: nVMX: fix EPT permissions as reported in exit\nqualification\n    - ELSCVE-686: KVM: X86: MMU: Use the correct inherited permissions to get\n      shadow page\n\n  * CVE-2021-3655\n    - ELSCVE-715: sctp: add size validation when walking chunks\n    - ELSCVE-715: sctp: add param size validation for SCTP_PARAM_SET_PRIMARY\n    - ELSCVE-715: sctp: validate chunk size in __rcv_asconf_lookup\n    - ELSCVE-715: sctp: validate from_addr_param return\n    - ELSCVE-715: sctp: fix return value check in __sctp_rcv_asconf_lookup\n\n  * CVE-2021-3428\n    - ELSCVE-1704: ext4: don't allow overlapping system zones\n    - ELSCVE-1704: ext4: check journal inode extents more carefully\n\n  * CVE-2021-38205\n    - ELSCVE-389: net: xilinx_emaclite: Do not print real IOMEM pointer\n\n  * CVE-2021-28688\n    - ELSCVE-670: xen-blkback: don't leak persistent grants from xen_blkbk_map()\n\n  * CVE-2021-34693\n    - ELSCVE-668: can: bcm: fix infoleak in struct bcm_msg_head\n\n  * CVE-2020-25673\n    - ELSCVE-819: nfc: Avoid endless loops caused by repeated\nllcp_sock_connect()\n\n  * CVE-2021-23134\n    - ELSCVE-620: net/nfc: fix use-after-free llcp_sock_bind/connect\n\n  * CVE-2021-3573\n    - ELSCVE-846: Bluetooth: use correct lock to prevent UAF of hdev object\n\n  * CVE-2021-38204\n    - ELSCVE-457: usb: max-3421: Prevent corruption of freed memory\n\n  * CVE-2021-42008\n    - ELSCVE-1730: net: 6pack: fix slab-out-of-bounds in decode_data\n\n  * CVE-2020-36385\n    - ELSCVE-1181: RDMA/ucma: Rework ucma_migrate_id() to avoid races\nwith destroy",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1643637294",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-24586",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-24587",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25670",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25671",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25672",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25673",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-26139",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-26147",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-36322",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-36385",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20292",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23134",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28688",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28964",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28972",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-29650",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-31916",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32399",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-33033",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-33034",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3428",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-34693",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3564",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3573",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3612",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3655",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-37576",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38160",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38198",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38204",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-38205",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40490",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42008",
       "type": "ADVISORY"
     }
   ]

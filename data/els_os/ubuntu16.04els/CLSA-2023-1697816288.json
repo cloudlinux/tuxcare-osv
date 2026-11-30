@@ -49,11 +49,19 @@
     "CVE-2023-41360"
   ],
   "published": "2023-10-20T15:38:13Z",
-  "modified": "2023-10-20T15:38:13Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: bgpd/bgp_packet.c can read the initial byte of the\n     ORF header in an ahead-of-stream situation\n     - debian/patches/CVE-2023-41360.patch: don't read the first byte of\n       ORF header if we are ahead of stream.\n     - CVE-2023-41360\n   * SECURITY UPDATE: bgpd/bgp_packet.c processes NLRIs if the attribute\n     length is zero\n     - debian/patches/CVE-2023-41358.patch: do not process NLRIs if the\n       attribute length is zero\n     - CVE-2023-41358\n   * Fix documentation pdf generation",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1697816288",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41358",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41360",
       "type": "ADVISORY"
     }
   ]

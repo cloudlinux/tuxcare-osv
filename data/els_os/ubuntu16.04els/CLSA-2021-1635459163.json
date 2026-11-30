@@ -169,11 +169,19 @@
     "CVE-2021-22947"
   ],
   "published": "2021-10-28T22:12:43Z",
-  "modified": "2021-10-28T22:12:43Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Protocol downgrade required TLS bypassed\n     - debian/patches/CVE-2021-22946-pre1.patch: separate FTPS from FTP over\n       HTTPS proxy in lib/ftp.c, lib/urldata.h.\n     - debian/patches/CVE-2021-22946-pre2.patch: support PREAUTH response code\n       in lib/imap.c, lib/imap.h, tests/data/Makefile.inc, tests/data/test846.\n     - debian/patches/CVE-2021-22946.patch: do not ignore --ssl-reqd in\n       lib/ftp.c, lib/imap.c, lib/pop3.c, tests/data/Makefile.inc,\n       tests/data/test984, tests/data/test985, tests/data/test986.\n     - CVE-2021-22946\n   * SECURITY UPDATE: STARTTLS protocol injection via MITM\n     - debian/patches/CVE-2021-22947.patch: reject STARTTLS server response\n       pipelining in lib/ftp.c, lib/imap.c, lib/pop3.c, lib/smtp.c,\n       tests/data/Makefile.inc, tests/data/test980, tests/data/test981,\n       tests/data/test982, tests/data/test983.\n     - CVE-2021-22947",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459163",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22946",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22947",
       "type": "ADVISORY"
     }
   ]

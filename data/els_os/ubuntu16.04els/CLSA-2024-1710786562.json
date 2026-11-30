@@ -168,11 +168,15 @@
     "CVE-2023-46218"
   ],
   "published": "2024-03-18T18:29:24Z",
-  "modified": "2024-03-18T18:29:24Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Improper cookie domain verification allows malicious HTTP\n     server to set 'super cookies' in package\n     - debian/control: Build-Depends: add libpsl-dev\n     - debian/patches/CVE-2023-46218.patch: Lowercase domain names before PSL\n       checks to ensure proper comparison\n     - CVE-2023-46218",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1710786562.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46218",
       "type": "ADVISORY"
     }
   ]

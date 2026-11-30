@@ -230,11 +230,19 @@
     "CVE-2026-4786"
   ],
   "published": "2026-05-05T01:25:22Z",
-  "modified": "2026-05-05T01:25:22Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: tarfile DoS via negative member offsets\n     - debian/patches/CVE-2025-8194.patch: validate that member offsets are\n       non-negative in Lib/tarfile.py.\n     - CVE-2025-8194\n   * SECURITY UPDATE: webbrowser.open accepts URLs with leading dashes\n     - debian/patches/CVE-2026-4519-CVE-2026-4786.patch: reject URLs whose\n       lstrip starts with '-' in Lib/webbrowser.py; also fix bypass via\n       %action substitution in UnixBrowser.open().\n     - CVE-2026-4519\n     - CVE-2026-4786",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1777944317.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8194",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4519",
       "type": "ADVISORY"
     }
   ]

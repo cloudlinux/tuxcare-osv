@@ -148,11 +148,15 @@
     "CVE-2024-52533"
   ],
   "published": "2024-11-25T17:20:21Z",
-  "modified": "2024-11-25T17:20:21Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Buffer overflow due to off-by-one error in gsocks4aproxy.c\n     - debian/patches/CVE-2024-52533.patch: Fix single byte buffer overflow in\n       connect messages due to incorrect calculation in SOCKS4_CONN_MSG_LEN\n     - CVE-2024-52533",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1732555216.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-52533",
       "type": "ADVISORY"
     }
   ]

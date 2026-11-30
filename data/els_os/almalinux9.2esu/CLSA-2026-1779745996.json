@@ -448,11 +448,15 @@
     "CVE-2026-41316"
   ],
   "published": "2026-05-25T21:53:21Z",
-  "modified": "2026-05-25T21:53:21Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-41316: prohibit ERB#def_method on marshal-loaded ERB instances by\n  extending the @_init singleton-class guard to def_method (and transitively\n  def_module/def_class), preventing RCE via Marshal.load gadgets",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1779745996.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41316",
       "type": "ADVISORY"
     }
   ]

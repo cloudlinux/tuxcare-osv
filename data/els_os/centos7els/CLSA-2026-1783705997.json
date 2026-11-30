@@ -151,7 +151,7 @@
     "CVE-2025-13462"
   ],
   "published": "2026-07-11T16:58:40Z",
-  "modified": "2026-07-11T16:58:40Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2026-0672: reject control characters in the Cookie module - add the\n  _has_control_character() helper and validate in Morsel.__setitem__,\n  Morsel.setdefault(), Morsel.set() and BaseCookie.output(). Applied as the\n  prerequisite for CVE-2026-3644; Python 2.7.5 shipped neither fix.\n- CVE-2026-3644: reject control characters in Morsel.update(), the unpickling\n  path (Morsel.__setstate__) and Morsel.js_output().\n- CVE-2026-4224: guard conv_content_model() in pyexpat with\n  Py_EnterRecursiveCall()/Py_LeaveRecursiveCall() to avoid a C stack overflow\n  when parsing a deeply nested content model in an inline DTD with a registered\n  ElementDeclHandler.\n- CVE-2025-13462: skip the old-v7 AREGTYPE -> DIRTYPE normalization in tarfile\n  when reading a follow-up header (GNU long name/link or PAX extended header),\n  so crafted multi-block members are no longer misinterpreted.",
   "references": [
     {

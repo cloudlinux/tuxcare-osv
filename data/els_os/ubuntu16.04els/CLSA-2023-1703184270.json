@@ -129,11 +129,19 @@
     "CVE-2023-49286"
   ],
   "published": "2023-12-21T18:44:34Z",
-  "modified": "2023-12-21T18:44:34Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Buffer OverRead in RFC 1123 date/time\n     - debian/patches/CVE-2023-49285.patch: Fix date parsing in RFC 1123\n     - CVE-2023-49285\n   * SECURITY UPDATE: Denial of Service attack against Helper\n     process management\n     - debian/patches/CVE-2023-49286.patch: Add exit without\n       asserting when helper process startup fails\n     - CVE-2023-49286",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1703184270",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-49285",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-49286",
       "type": "ADVISORY"
     }
   ]

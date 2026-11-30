@@ -650,11 +650,23 @@
     "CVE-2026-25987"
   ],
   "published": "2026-03-17T17:35:39Z",
-  "modified": "2026-03-17T17:35:39Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: stack buffer overflow in MSL opacity attribute parser\n     - debian/patches/CVE-2026-25968.patch: replace fixed-size stack buffer\n       with heap-allocated string and add length check\n     - CVE-2026-25968\n   * SECURITY UPDATE: heap buffer overflow write in YUV 4:2:2 image processing\n     - debian/patches/CVE-2026-25986.patch: fix off-by-one in pixel-pair loop\n       bound in ReadYUVImage and WriteYUVImage\n     - CVE-2026-25986\n   * SECURITY UPDATE: heap buffer over-read in MAP image decoder\n     - debian/patches/CVE-2026-25987.patch: validate colormap size against\n       depth before buffer allocation\n     - CVE-2026-25987",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1773768935.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25968",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25986",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25987",
       "type": "ADVISORY"
     }
   ]

@@ -702,11 +702,71 @@
     "CVE-2024-38602"
   ],
   "published": "2024-10-21T13:45:14Z",
-  "modified": "2024-10-21T13:45:14Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * CVE-url: https://ubuntu.com/security/CVE-2024-38632\n     - vfio/pci: fix potential memory leak in vfio_intx_enable()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-46840\n     - btrfs: clean up our handling of refs == 0 in snapshot delete\n   * CVE-url: https://ubuntu.com/security/CVE-2024-44954\n     - ALSA: line6: Fix racy access to midibuf\n   * CVE-url: https://ubuntu.com/security/CVE-2024-45003\n     - vfs: Don't evict inode under the inode lru traversing context\n   * CVE-url: https://ubuntu.com/security/CVE-2024-46841\n     - btrfs: don't BUG_ON on ENOMEM from btrfs_lookup_extent_info() in\n       walk_down_proc()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-44950\n     - serial: sc16is7xx: fix invalid FIFO access with special register set\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26812\n     - vfio: Introduce interface to flush virqfd inject workqueue\n     - vfio/pci: Create persistent INTx handler\n   * CVE-url: https://ubuntu.com/security/CVE-2023-52510\n     - ieee802154: ca8210: Fix a potential UAF in ca8210_probe\n   * CVE-url: https://ubuntu.com/security/CVE-2023-52528\n     - net: usb: smsc75xx: Fix uninit-value access in __smsc75xx_read_reg\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26960\n     - mm, swap: fix race between swapoff and some swap operations\n     - mm: swap: fix race between free_swap_and_cache() and swapoff()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-27051\n     - cpufreq: brcmstb-avs-cpufreq: add check for cpufreq_cpu_get's return value\n     - cpufreq: brcmstb-avs-cpufreq: ISO C90 forbids mixed declarations\n   * CVE-url: https://ubuntu.com/security/CVE-2024-41073\n     - nvme: avoid double free special payload\n   * CVE-url: https://ubuntu.com/security/CVE-2024-45016\n     - netem: fix return value if duplicate enqueue fails\n   * CVE-url: https://ubuntu.com/security/CVE-2024-42229\n     - crypto: aead,cipher - zeroize key buffer after use\n   * CVE-url: https://ubuntu.com/security/CVE-2024-38602\n     - ax25: Fix reference count leak issues of ax25_dev",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1729518310.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52510",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52528",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26812",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26960",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27051",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38602",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38632",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41073",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42229",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-44950",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-44954",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45003",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45016",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-46840",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-46841",
       "type": "ADVISORY"
     }
   ]

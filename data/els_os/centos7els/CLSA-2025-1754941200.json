@@ -190,11 +190,23 @@
     "CVE-2019-6111"
   ],
   "published": "2025-08-11T19:40:04Z",
-  "modified": "2025-08-11T19:40:04Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2018-20685: fix a vulnerability scp client where a malicious server\n  could bypass intended access restrictions and modify target directory\n  permissions via crafted filenames\n- CVE-2019-6109: fix scp client where a malicious server could manipulate\n  the client's progress display output due to missing character encoding\n- CVE-2019-6111: fix scp client vulnerability that allowed a malicious\n  server to overwrite arbitrary files in the client's target directory,\n  including subdirectories, when performing transfers",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2025-1754941200.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-20685",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-6109",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-6111",
       "type": "ADVISORY"
     }
   ]

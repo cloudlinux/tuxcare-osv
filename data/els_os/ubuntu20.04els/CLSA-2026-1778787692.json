@@ -750,11 +750,35 @@
     "CVE-2026-7568"
   ],
   "published": "2026-05-14T19:41:39Z",
-  "modified": "2026-05-14T19:41:39Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: NULL pointer dereference in SOAP apache:Map decoder\n     - debian/patches/CVE-2026-7262.patch: fix wrong variable checked in\n       to_zval_map() NULL check, changing if (!xmlKey) to if (!xmlValue)\n     - CVE-2026-7262\n   * SECURITY UPDATE: Signed integer overflow in metaphone() char array offset\n     - debian/patches/CVE-2026-7568.patch: widen w_idx in metaphone() and\n       how_far/idx in Lookahead() from int to size_t in\n       ext/standard/metaphone.c to prevent signed overflow on inputs\n       exceeding 2^31 bytes\n     - CVE-2026-7568\n   * SECURITY UPDATE: Denial of service via signed char passed to ctype functions\n     - debian/patches/CVE-2026-7258.patch: consistently cast chars to\n       unsigned char before all ctype.h calls (isxdigit, isdigit, isalpha,\n       isalnum, isspace, tolower, toupper) across 54 files including\n       ext/standard/url.c (php_url_decode, php_raw_url_decode) and\n       ext/standard/formatted_print.c, Zend/zend_virtual_cwd.c, and others\n     - CVE-2026-7258",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1778787692.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14179",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6722",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7258",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7261",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7262",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-7568",
       "type": "ADVISORY"
     }
   ]

@@ -290,11 +290,23 @@
     "CVE-2025-46835"
   ],
   "published": "2025-08-11T19:21:04Z",
-  "modified": "2025-08-11T19:21:04Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: multiple vulnerabilities in Gitk and Git GUI\n     - debian/patches/CVE-2025-27614_CVE-2025-27613_CVE-2025-46835.patch:\n       Prevent script execution via specially crafted filenames in Gitk.\n       Sanitize filename handling to avoid unintended file creation/truncation.\n       Validate directory names in Git GUI to prevent unsafe file overwrites\n       when editing files\n     - CVE-2025-27614, CVE-2025-27613, CVE-2025-46835",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1754940060.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27613",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27614",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46835",
       "type": "ADVISORY"
     }
   ]

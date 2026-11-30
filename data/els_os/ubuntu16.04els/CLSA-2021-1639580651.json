@@ -332,11 +332,39 @@
     "CVE-2021-4069"
   ],
   "published": "2021-12-15T15:04:11Z",
-  "modified": "2021-12-15T15:04:11Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Using freed memory with regexp using a mark\n     - debian/patches/CVE-2021-3974.patch: Get the line again after\n       getting the mark position\n     - CVE-2021-3974\n   * SECURITY UPDATE: Illegal memory access when C-indenting\n     - debian/patches/CVE-2021-3984.patch: Also set the cursor column\n     - CVE-2021-3984\n   * SECURITY UPDATE: Crash when using CTRL-W f without finding a file name\n     - debian/patches/CVE-2021-3973.patch: Bail out when the file name length\n       is zero\n     - CVE-2021-3973\n   * SECURITY UPDATE: Buffer overflow with long help argument\n     - debian/patches/CVE-2021-4019.patch: Use snprintf\n     - CVE-2021-4019\n   * SECURITY UPDATE: Using freed memory in open command\n     - debian/patches/CVE-2021-4069.patch: Make a copy of the current line\n     - CVE-2021-4069",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1639580651",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3778",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3796",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3973",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3974",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3984",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4019",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4069",
       "type": "ADVISORY"
     }
   ]

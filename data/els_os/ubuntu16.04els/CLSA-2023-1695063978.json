@@ -329,11 +329,19 @@
     "CVE-2023-4733"
   ],
   "published": "2023-09-18T19:06:23Z",
-  "modified": "2023-09-18T19:06:23Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Use-after-free in do_ecmd()\n     - debian/patches/CVE-2023-4733.patch: Verify oldwin pointer after\n       reset_VIsual()\n     - CVE-2023-4733\n   * SECURITY UPDATE: Potential OOB write in do_addsub()\n     - debian/patches/CVE-2023-4735.patch: Don't overflow buf2, check size\n       in for loop()\n     - CVE-2023-4735",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1695063978",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4733",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4735",
       "type": "ADVISORY"
     }
   ]

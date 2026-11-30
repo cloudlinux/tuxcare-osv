@@ -332,11 +332,31 @@
     "CVE-2022-1720"
   ],
   "published": "2022-07-07T08:22:30Z",
-  "modified": "2022-07-07T08:22:30Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Reading past end of line with \"gf\" in Visual block mode\n     - debian/patches/CVE-2022-1720.patch: Do not include the NUL in the length\n     - CVE-2022-1720\n   * SECURITY UPDATE: Searching for quotes may go over the end of the line\n     - debian/patches/CVE-2022-2124.patch: Check for running into the NUL\n     - CVE-2022-2124\n   * SECURITY UPDATE: Lisp indenting my run over the end of the line\n     - debian/patches/CVE-2022-2125.patch: Check for NUL earlier\n     - CVE-2022-2125\n   * SECURITY UPDATE: Using invalid index when looking for spell suggestions\n     - debian/patches/CVE-2022-2126.patch: Do not decrement the index when\n     it is zero\n     - CVE-2022-2126\n   * SECURITY UPDATE: Substitute may overrun destination buffer\n     - debian/patches/CVE-2022-2129.patch: Disallow switching buffers\n     in a substitute expression\n     - CVE-2022-2129",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1657182150",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1720",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2124",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2125",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2126",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2129",
       "type": "ADVISORY"
     }
   ]

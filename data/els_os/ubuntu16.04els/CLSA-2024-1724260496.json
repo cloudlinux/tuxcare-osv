@@ -190,11 +190,19 @@
     "CVE-2022-23181"
   ],
   "published": "2024-08-21T17:14:59Z",
-  "modified": "2024-08-21T17:14:59Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: still vulnerable to CVE-2020-9484 with a\n     configuration edge case\n     - debian/patches/CVE-2021-25329.patch: use java.nio.file.Path for\n       consistent sub-directory checking\n     - CVE-2021-25329\n   * SECURITY UPDATE: time-of-check to time-of-use vulnerability introduced\n     by the CVE-2020-9484 fix\n     - debian/patches/CVE-2022-23181.patch: make calculation of session\n       storage location more robust\n     - CVE-2022-23181\n   * Internal tests:\n     - debian/rules: fail the build if some of the tests have failed\n     - debian/patches/skipping-tests-incompatible-with-firewall.patch:\n       backport from ubuntu18 els\n     - debian/patches/dont-test-unsupported-ciphers.patch: skip testing of\n       unsupported ciphers\n     - debian/patches/skip-tests-error-and-unstable.patch: skip tests that\n       fail with error and unstable ones",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1724260496.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-25329",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23181",
       "type": "ADVISORY"
     }
   ]

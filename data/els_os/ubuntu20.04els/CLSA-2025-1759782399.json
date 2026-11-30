@@ -108,11 +108,15 @@
     "CVE-2025-5372"
   ],
   "published": "2025-10-06T20:26:46Z",
-  "modified": "2025-10-06T20:26:46Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: improper return value handling in key derivation function\n     - debian/patches/CVE-2025-5372.patch: reformat ssh_kdf() to fix formatting\n       issue with EVP_KDF_ctrl calls\n     - debian/patches/CVE-2025-5372-1.patch: simplify error checking and handling\n       of return codes in ssh_kdf\n     - CVE-2025-5372",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2025-1759782399.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5372",
       "type": "ADVISORY"
     }
   ]

@@ -68,11 +68,15 @@
     "CVE-2026-45186"
   ],
   "published": "2026-05-21T10:26:02Z",
-  "modified": "2026-05-21T10:26:02Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Denial of service via quadratic attribute-name\n     collision check in libexpat before 2.8.1\n     - debian/patches/CVE-2026-45186.patch: introduce per-element\n       defaultAttsNames hash table and use it for O(1) attribute\n       collision detection in defineAttribute\n     - CVE-2026-45186",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1779359157.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45186",
       "type": "ADVISORY"
     }
   ]

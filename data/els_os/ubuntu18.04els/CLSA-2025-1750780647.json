@@ -249,11 +249,19 @@
     "CVE-2025-0938"
   ],
   "published": "2025-06-24T15:57:33Z",
-  "modified": "2025-06-24T15:57:33Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Improper validation of bracketed hosts in urllib\n     - debian/patches/CVE-2024-11168.patch: add checks to ensure that bracketed\n       hosts found by urlsplit are of IPv6 or IPvFuture format\n     - CVE-2024-11168\n   * SECURITY UPDATE:Incomplete validation of bracketed hosts in urllib\n     - debian/patches/CVE-2025-0938.patch: disallow square brackets\n       (`[` and `]`) in domain names for parsed URLs\n     - CVE-2025-0938",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1750780647.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11168",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-0938",
       "type": "ADVISORY"
     }
   ]

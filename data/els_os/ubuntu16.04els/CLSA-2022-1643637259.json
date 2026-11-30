@@ -69,11 +69,19 @@
     "CVE-2018-7169"
   ],
   "published": "2022-01-31T13:54:19Z",
-  "modified": "2022-01-31T13:54:19Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Crash or buffer overflow\n     - debian/patches/CVE-2017-12424.patch: fix buffer overflow if\n       NULL line is present in db in lib/commonio.c.\n     - CVE-2017-12424\n   * SECURITY UPDATE: Access to privileged information\n     - debian/patches/CVE-2018-7169.patch: newgidmap:\n       enforce setgroups=deny if self-mapping a group in\n       src/newgidmap.c.\n     - CVE-2018-7169",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1643637259",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-12424",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7169",
       "type": "ADVISORY"
     }
   ]

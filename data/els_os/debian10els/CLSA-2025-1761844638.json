@@ -129,11 +129,19 @@
     "CVE-2023-5824"
   ],
   "published": "2025-10-30T18:04:01Z",
-  "modified": "2025-10-30T18:04:01Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: excessive cached HTTP response header size causing worker\n     process stall or crash\n     - debian/patches/CVE-2023-5824.patch: Refactor serialized HTTP response header\n       handling to prevent cache flow\n     - CVE-2023-5824\n   * SECURITY UPDATE: Use-After-Free in the HTTP Collapsed Forwarding Feature\n     - debian/patches/CVE-2023-5824.patch: Removed Use-After-Free during refactor\n       serialized HTTP response header\n     - CVE-2023-49288",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761844638.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-49288",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5824",
       "type": "ADVISORY"
     }
   ]

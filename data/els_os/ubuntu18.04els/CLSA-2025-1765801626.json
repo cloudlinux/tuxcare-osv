@@ -888,11 +888,19 @@
     "CVE-2025-1182"
   ],
   "published": "2025-12-15T12:27:10Z",
-  "modified": "2025-12-15T12:27:10Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: memory corruption when handling malformed ELF files\n     - debian/patches/CVE-2025-1182.patch: prevent illegal memory access in\n       bfd_elf_reloc_symbol_deleted_p() when processing corrupt ELF input\n     - CVE-2025-1182",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1765801626.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-1182",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-3198",
       "type": "ADVISORY"
     }
   ]

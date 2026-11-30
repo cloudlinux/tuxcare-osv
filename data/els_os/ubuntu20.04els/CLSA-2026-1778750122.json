@@ -348,11 +348,15 @@
     "CVE-2026-27857"
   ],
   "published": "2026-05-14T09:15:27Z",
-  "modified": "2026-05-14T09:15:27Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: imap-login excessive memory usage DoS (ELSCVE-123445)\n     - debian/patches/CVE-2026-27857.patch: limit IMAP parser open list\n       count via new imap_parser_params struct; cap pre-auth\n       IMAP_LOGIN_LIST_COUNT_LIMIT to 1. Squashes upstream commits\n       825bc297, d0f67b52, af1fb4da, 3435e0d44.\n     - CVE-2026-27857",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1778750122.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27857",
       "type": "ADVISORY"
     }
   ]

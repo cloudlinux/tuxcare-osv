@@ -129,11 +129,19 @@
     "CVE-2026-34986"
   ],
   "published": "2026-05-25T11:36:08Z",
-  "modified": "2026-05-25T11:36:08Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- Rebuild with golang 1.22.9-1.el9_2.tuxcare.els9 and patch go-jose to fix\n  CVE-2026-32280, CVE-2026-34986\n- CVE-2026-32280: limit processing of attacker-supplied intermediate\n  certificates during chain building and introduce bound on number of\n  intermediates, preventing uncontrolled work and denial of service\n- CVE-2026-34986: reject too-short ciphertext in vendored go-jose\n  cipher.KeyUnwrap to prevent a denial-of-service panic when decrypting\n  a JWE with an attacker-controlled Encrypted Key",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1779708964.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32280",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34986",
       "type": "ADVISORY"
     }
   ]

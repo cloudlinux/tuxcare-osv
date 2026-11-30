@@ -228,11 +228,15 @@
     "CVE-2023-24329"
   ],
   "published": "2023-07-20T20:44:03Z",
-  "modified": "2023-07-20T20:44:03Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: urllib.parse space handling CVE-2023-24329\n     appears unfixed\n     - debian/patches/CVE-2023-24329-2-v2.7.patch: Start stripping C0 control\n       and space chars in `urlsplit`\n     - debian/patches/CVE-2023-24329-v2.7.patch: Fix test_attributes_bad_scheme\n       to check for non-ascii symbol as first character of url\n     - CVE-2023-24329",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1689885838",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-24329",
       "type": "ADVISORY"
     }
   ]

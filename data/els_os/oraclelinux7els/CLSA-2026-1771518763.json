@@ -49,11 +49,19 @@
     "CVE-2026-0719"
   ],
   "published": "2026-02-19T16:32:47Z",
-  "modified": "2026-02-19T16:32:47Z",
+  "modified": "2026-11-29T18:58:33Z",
   "details": "- CVE-2026-1761: fix stack-based buffer overflow in multipart HTTP response\n  parsing caused by incorrect length calculation in\n  soup_filter_input_stream_read_until()\n- CVE-2026-0719: fix stack-based buffer overflow in NTLM authentication\n  caused by integer overflow in md4sum() with excessively long passwords",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1771518763.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0719",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1761",
       "type": "ADVISORY"
     }
   ]

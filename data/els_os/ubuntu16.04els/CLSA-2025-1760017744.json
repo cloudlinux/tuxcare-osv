@@ -788,11 +788,15 @@
     "CVE-2025-6491"
   ],
   "published": "2025-10-09T13:49:09Z",
-  "modified": "2025-10-09T13:49:09Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: fix NULL pointer dereference in SOAP with huge QName\n     - debian/patches/CVE-2025-6491.patch: Add safeguard in\n       ext/soap/soap.c to handle invalid XML node names produced\n       by libxml2 with extremely large namespace prefixes\n     - CVE-2025-6491",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2025-1760017744.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-6491",
       "type": "ADVISORY"
     }
   ]

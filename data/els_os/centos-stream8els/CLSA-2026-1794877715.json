@@ -50,7 +50,7 @@
     "CVE-2026-53783"
   ],
   "published": "2026-11-17T01:08:47Z",
-  "modified": "2026-11-17T01:08:47Z",
+  "modified": "2026-11-29T18:58:02Z",
   "details": "- CVE-2026-53800: --remove-source-files could delete a file outside the\n  source tree through a parent directory swapped for a symlink\n- CVE-2026-119741: a receiver supplying weak checksums that collide with\n  consecutive rolling windows made the sender compute a strong checksum at\n  every byte offset\n- Fix a signed overflow of the --inplace aligned block index in\n  hash_search() on source files over 2 GiB\n- Refuse a symlinked --link-dest/--compare-dest/--copy-dest basis on a\n  pulling client, allow --read-batch from a FIFO, and let a non-root\n  receiver enter a search-only destination directory\n- Fix rrsync regressions in the CVE-2026-53783 fix: listing the\n  restricted root as /, pushing onto an existing file, and a\n  --delay-updates --partial-dir push",
   "references": [
     {
@@ -75,6 +75,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-70460",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53783",
       "type": "ADVISORY"
     }
   ]

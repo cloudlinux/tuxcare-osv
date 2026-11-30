@@ -331,11 +331,27 @@
     "CVE-2022-0413"
   ],
   "published": "2022-02-21T17:44:35Z",
-  "modified": "2022-02-21T17:44:35Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Stack corruption when looking for spell suggestions\n     - debian/patches/CVE-2022-0408.patch: Prevent the depth increased too\n       much, add a five second time limit to finding suggestions\n     - CVE-2022-0408\n   * SECURITY UPDATE: Using freed memory when substitute with function call\n     - debian/patches/CVE-2022-0413.patch: Make a copy of the substituted\n       text\n     - CVE-2022-0413\n   * SECURITY UPDATE: ':retab 0' may cause illegal memory access\n     - debian/patches/CVE-2022-0417.patch: Limit the value of 'tabstop'\n       to 10000\n     - CVE-2022-0417\n   * SECURITY UPDATE: Using freed memory with ':lopen' and ':bwipe'\n     - debian/patches/CVE-2022-0443.patch: Do not use a wiped out buffer\n     - CVE-2022-0443",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1645465475",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0408",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0413",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0417",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0443",
       "type": "ADVISORY"
     }
   ]

@@ -108,11 +108,15 @@
     "CVE-2026-42534"
   ],
   "published": "2026-05-26T09:53:58Z",
-  "modified": "2026-05-26T09:53:58Z",
+  "modified": "2026-11-29T19:00:57Z",
   "details": "- CVE-2026-42534: fix jostle logic in mesh service so duplicate query\n  retransmits no longer renew the aging timestamp of slow running queries,\n  restoring the intended replacement behavior when num-queries-per-thread\n  is exhausted",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1779789234.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42534",
       "type": "ADVISORY"
     }
   ]

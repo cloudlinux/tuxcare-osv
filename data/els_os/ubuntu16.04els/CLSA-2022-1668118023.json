@@ -128,11 +128,15 @@
     "CVE-2022-35737"
   ],
   "published": "2022-11-10T22:07:03Z",
-  "modified": "2022-11-10T22:07:03Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: array-bounds overflow if billions of bytes are\n     used in a string argument to a C API\n     - debian/patches/CVE-2022-35737.patch: increase the size of loop\n       variables in the printf() implementation to avoid overflow.\n     - CVE-2022-35737",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1668118023",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-35737",
       "type": "ADVISORY"
     }
   ]

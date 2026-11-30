@@ -149,7 +149,7 @@
     "CVE-2025-58364"
   ],
   "published": "2026-08-01T05:23:36Z",
-  "modified": "2026-08-01T05:23:36Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2021-25317: install /var/log/cups as 0700 root:sys instead of 0755 lp:sys\n  so the 'lp' user cannot plant symlinks that cupsd follows on log creation.\n  This matches the mode cupsd itself computes for the log directory\n  (0300|LogFilePerm with --with-log-file-perm=0600).\n- CVE-2025-58364: already addressed by Patch103 (upstream e58cba9d), shipped in\n  1:1.6.3-52.tuxcare.els5; no code change in this release.",
   "references": [
     {

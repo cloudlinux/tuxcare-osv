@@ -51,11 +51,27 @@
     "CVE-2023-31124"
   ],
   "published": "2025-04-15T12:53:19Z",
-  "modified": "2025-04-15T12:53:19Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2024-25629: fix invalid memory read issue in ares__read_line()\n- CVE-2023-31130: fix buffer underflow in ares_inet_net_pton() for certain ipv6\n  addresses\n- CVE-2023-31147: fix issue of using weak random numbers in DNS query ids by\n  replacing rand() with a modern OS-provided CSPRNG like arc4random()\n- CVE-2023-31124: prevent fallback to rand() for entropy generation\n  which could allow an attacker to take advantage of the lack of entropy by not\n  using a CSPRNG.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/almalinux9.2-esu/CLSA-2025-1744721593.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31124",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31130",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31147",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25629",
       "type": "ADVISORY"
     }
   ]

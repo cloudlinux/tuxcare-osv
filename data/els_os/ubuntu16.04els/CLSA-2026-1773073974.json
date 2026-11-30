@@ -408,11 +408,15 @@
     "CVE-2025-10230"
   ],
   "published": "2026-03-09T16:32:59Z",
-  "modified": "2026-03-09T16:32:59Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: command injection via improper NetBIOS name validation in\n     shell hook handling (CVE)\n     - debian/patches/CVE-2025-10230-1.patch: Validate NetBIOS names before\n       passing them to hook shell command, rejecting characters outside\n       alphanumeric, dot, underscore, or hyphen. Prevent command injection caused\n       by untrusted names containing shell metacharacters.\n     - debian/patches/CVE-2025-10230-2.patch: Add selftest verifying WINS hook\n       skip invocation for registered names containing shell metacharacters;\n       issue stem from unsafe name handling allowing hook execution with\n       untrusted, potentially command-injecting name strings.\n     - CVE-2025-10230",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1773073974.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230",
       "type": "ADVISORY"
     }
   ]

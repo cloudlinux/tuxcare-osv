@@ -111,11 +111,51 @@
     "CVE-2025-26603"
   ],
   "published": "2026-05-08T16:58:46Z",
-  "modified": "2026-05-08T16:58:46Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2022-3278: fix crash when using NUL in buffer that uses :source;\n  don't get a next line when skipping over NL in eval_next_non_blank()\n  (eval.c, upstream patch 9.0.0552)\n- CVE-2023-48234: fix overflow when getting count for normal z command;\n  break out of nv_zet() count loop when n > LONG_MAX/10 (normal.c,\n  upstream patch 9.0.2109)\n- CVE-2023-48236: fix overflow in get_number() when using z= with a\n  large count; return 0 when n > INT_MAX/10 (misc1.c, upstream patch\n  9.0.2111)\n- CVE-2025-26603: fix use-after-free in str_to_reg() when redirecting\n  :display to a clipboard register; skip the active redir register\n  including the * and + clipboard fallbacks to register 0 (register.c,\n  upstream patch 9.1.1115)",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1778259521.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3278",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4293",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48231",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48234",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48235",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48236",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-41957",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-43374",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-47814",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26603",
       "type": "ADVISORY"
     }
   ]

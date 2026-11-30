@@ -148,11 +148,15 @@
     "CVE-2020-11724"
   ],
   "published": "2022-04-19T14:05:52Z",
-  "modified": "2022-04-19T14:05:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: HTTP request smuggling in Lua module\n     - debian/modules/nginx-lua: Fix parsing HTTP headers\n       in the ngx.location.capture API (porting an upstream\n       patch 9ab38e8ee35fc08a57636b1b6190dca70b0076fa from\n       https://github.com/openresty/lua-nginx-module)\n     - CVE-2020-11724",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1650377152",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11724",
       "type": "ADVISORY"
     }
   ]

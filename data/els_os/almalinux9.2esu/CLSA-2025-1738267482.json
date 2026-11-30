@@ -188,11 +188,15 @@
     "CVE-2023-51764"
   ],
   "published": "2025-01-30T20:04:49Z",
-  "modified": "2025-01-30T20:04:49Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2023-51764: Improvements for inbound SMTP smuggling defense.\n  Reject or restrict input lines from an SMTP client that end in bare new line.\n  Replace each stray <CR> or <LF> character in message\n  content with a space character, to prevent outbound SMTP smuggling\n  To prevent the SMTP smuggling vulnerability, the option \"smtpd_forbid_bare_newline = reject\" must be set.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/almalinux9.2-esu/CLSA-2025-1738267482.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-51764",
       "type": "ADVISORY"
     }
   ]

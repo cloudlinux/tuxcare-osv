@@ -429,11 +429,19 @@
     "CVE-2020-27760"
   ],
   "published": "2022-06-09T19:19:05Z",
-  "modified": "2022-06-09T19:19:05Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Division by zero\n     - debian/patches/CVE-2020-27760.patch: Fix divisions by zeros in\n       magick/enhance.c\n     - CVE-2020-27760\n   * SECURITY UPDATE: Heap-based buffer overflow\n     - debian/patches/CVE-2022-28463.patch: Fix buffer overflow\n     - CVE-2022-28463\n   * Fix several issues with undefined behavior:\n     - debian/patches/fix-potential-divide-by-zero-in-svg.patch: Fix potential\n       division by zero in coders/svg.c\n     - debian/patches/fix-out-of-range-value-in-txt.patch: Fix undefined\n       behavior in the form of values outside the range of 'unsigned long long'\n       type in coders/text.c\n     - debian/patches/fix-out-of-range-value-in-scale-to-quantum.patch: Fix\n       undefined behavior in the form of values outside the range of\n       'unsigned short' type in magic/quantum-private.h\n     - debian/patches/fix-shift-value-overflow-in-bmp.patch: Fix overflow on\n       value shift in coders/bmp.c",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1654802345",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27760",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28463",
       "type": "ADVISORY"
     }
   ]

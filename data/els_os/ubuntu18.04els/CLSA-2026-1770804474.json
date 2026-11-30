@@ -90,11 +90,27 @@
     "CVE-2026-22796"
   ],
   "published": "2026-02-11T10:07:58Z",
-  "modified": "2026-02-11T10:07:58Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: The trailing 1-15 bytes of a message may be exposed\n     in<br>cleartext on encryption and are not covered by the authentication\n     tag,<br>allowing an attacker to read or tamper with those bytes without\n     detection\n     - debian/patches/CVE-2025-69418.patch: fix OCB AES-NI/HW stream path\n       unauthenticated/unencrypted trailing bytes\n     - CVE-2025-69418\n   * SECURITY UPDATE: Invalid or NULL pointer dereference when processing\n     malformed PKCS#7 data can result in a Denial of Service\n     - debian/patches/CVE-2026-22796.patch: ensure ASN1 types are checked\n       before use.\n     - CVE-2026-22796\n   * SECURITY UPDATE: Processing a malformed PKCS#12 file can trigger a NULL\n     pointer dereference\n     - debian/patches/CVE-2025-69421.patch: Check oct argument for NULL\n     - CVE-2025-69421",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1770804474.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69418",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69419",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69421",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22796",
       "type": "ADVISORY"
     }
   ]

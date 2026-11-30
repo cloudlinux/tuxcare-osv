@@ -248,11 +248,15 @@
     "CVE-2025-12084"
   ],
   "published": "2026-03-11T09:32:36Z",
-  "modified": "2026-03-11T09:32:36Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: quadratic complexity in xml.dom.minidom node ID cache\n     clearing leads to denial of service\n     - debian/patches/CVE-2025-12084.patch: Replace quadratic _in_document()\n       traversal with ownerDocument attribute check in _clear_id_cache(); ensure\n       Element and Attr instances have ownerDocument attribute.\n     - CVE-2025-12084",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1773221551.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-12084",
       "type": "ADVISORY"
     }
   ]

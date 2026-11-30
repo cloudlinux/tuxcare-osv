@@ -329,11 +329,19 @@
     "CVE-2021-4193"
   ],
   "published": "2022-01-13T15:27:02Z",
-  "modified": "2022-01-13T15:27:02Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Using freed memory with /\\%V\n     - debian/patches/CVE-2021-4192.patch: Get the line again\n       after getvvcol()\n     - CVE-2021-4192\n   * SECURITY UPDATE: Going beyond the end of the line with /\\%V\n     - debian/patches/CVE-2021-4193.patch: Check for valid column\n       in getvcol()\n     - CVE-2021-4193",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1642087622",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4192",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-4193",
       "type": "ADVISORY"
     }
   ]

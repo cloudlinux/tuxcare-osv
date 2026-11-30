@@ -128,11 +128,15 @@
     "CVE-2025-9714"
   ],
   "published": "2025-10-09T14:35:01Z",
-  "modified": "2025-10-09T14:35:01Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: uncontrolled recursion causing stack overflow via crafted\n     XPath expressions\n     - debian/patches/CVE-2025-9714-*.patch: Add comprehensive XPath DoS protection\n       including operation limits, recursion depth controls, and proper handling\n       of recursive invocations to prevent stack overflows and resource exhaustion\n     - CVE-2025-9714",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2025-1760020498.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-9714",
       "type": "ADVISORY"
     }
   ]

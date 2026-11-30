@@ -88,11 +88,15 @@
     "CVE-2023-3817"
   ],
   "published": "2023-08-30T18:17:13Z",
-  "modified": "2023-08-30T18:17:13Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Checking excessively long DH keys or parameters may be\n     very slow. Where the key or parameters that are being checked have been\n     obtained from an untrusted source this may lead to a Denial of Service.\n     - debian/patches/CVE-2023-3817.patch: Add a prior check and process only\n       a correct DH keys\n     - CVE-2023-3817",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1693419428",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3817",
       "type": "ADVISORY"
     }
   ]

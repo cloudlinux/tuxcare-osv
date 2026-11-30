@@ -334,11 +334,39 @@
     "CVE-2022-2264"
   ],
   "published": "2022-07-18T19:24:27Z",
-  "modified": "2022-07-18T19:24:27Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Out-of-bound read in function msg_outtrans_attr\n     - debian/patches/CVE-2022-2206.patch: Adjust cmdline_row and\n     msg_row to the value of Rows.\n     - CVE-2022-2206\n   * SECURITY UPDATE: Heap-based buffer overflow in function utfc_ptr2len\n     - debian/patches/CVE-2022-2284.patch: Stop Visual mode when\n     closing a window.\n     - CVE-2022-2284\n   * SECURITY UPDATE: Integer overflow in function del_typebuf\n     - debian/patches/CVE-2022-2285.patch: Put a NUL after the typeahead\n     - CVE-2022-2285\n   * SECURITY UPDATE: Out-of-bounds read in function ins_bytes\n     - debian/patches/CVE-2022-2286.patch: Check the length of the string\n     - CVE-2022-2286\n   * SECURITY UPDATE: Out-of-bound read data in function\n     suggest_trie_walk() abusing array byts\n     - debian/patches/CVE-2022-2287.patch: Disallow adding a word\n     with control characters or a trailing slash.\n     - CVE-2022-2287\n   * SECURITY UPDATE: Heap-based buffer overflow in function inc on\n     put command\n     - debian/patches/CVE-2022-2264.patch: Adjust the end mark position.\n     - CVE-2022-2264\n   * SECURITY UPDATE: Out-of-bound read in function msg_outtrans_special\n     - debian/patches/CVE-2022-2257.patch: check for NUL in str2special\n     - CVE-2022-2257",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1658172267",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2206",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2257",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2264",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2284",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2285",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2286",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2287",
       "type": "ADVISORY"
     }
   ]

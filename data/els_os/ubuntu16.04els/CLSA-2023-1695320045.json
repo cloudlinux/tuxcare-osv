@@ -328,11 +328,27 @@
     "CVE-2023-4736"
   ],
   "published": "2023-09-21T18:14:10Z",
-  "modified": "2023-09-21T18:14:10Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: An executable file with some well-known name like zip,\n      gzip, and so on can be started from a current directory during some\n      plugin is opening apropriate file that has a one of the extensions .zip,\n      .gzip, .rb, and etc. This issue is effective only if the PATH\n      environment variable has a ./ (dot) as one element in the path list\n     - debian/patches/CVE-2023-4736.patch: avoid starting executable from\n       a current directory for some plugins\n     - CVE-2023-4736",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1695320045",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4736",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4751",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4752",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4781",
       "type": "ADVISORY"
     }
   ]

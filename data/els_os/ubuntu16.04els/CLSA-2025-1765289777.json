@@ -489,11 +489,19 @@
     "CVE-2025-11840"
   ],
   "published": "2025-12-09T17:25:41Z",
-  "modified": "2025-12-09T17:25:41Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: remove abort call in debug format printing code\n     - debian/patches/CVE-2025-11839.patch: remove call to abort in the\n       debug format printing code, allowing display of fuzzed input files to\n       complete without triggering an abort\n     - CVE-2025-11839\n   * SECURITY UPDATE: fix SEGV in vfinfo\n     - debian/patches/CVE-2025-11840.patch: prevent segmentation fault by\n       checking for NULL name in reloc howto structure in coff_slurp_reloc_table\n     - CVE-2025-11840",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2025-1765289777.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11839",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11840",
       "type": "ADVISORY"
     }
   ]

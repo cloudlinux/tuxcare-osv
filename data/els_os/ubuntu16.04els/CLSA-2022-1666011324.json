@@ -489,11 +489,19 @@
     "CVE-2017-17122"
   ],
   "published": "2022-10-17T12:55:24Z",
-  "modified": "2022-10-17T12:55:24Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: integer overflow\n     - debian/patches/CVE-2017-17122-pre1.patch: change\n       bfd_get_size/bfd_get_file_size to ufile_ptr.\n     - debian/patches/CVE-2017-17122.patch: stop objdump from attempting to\n       allocate a huge chunk of memory when parsing relocs in a corrupt file.\n     - CVE-2017-17122\n   * SECURITY UPDATE: out-of-bounds read\n     - debian/patches/CVE-2019-1010204.patch: check start parameter before\n       computing number of bytes to read.\n     - CVE-2019-1010204",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1666011324",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-17122",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-1010204",
       "type": "ADVISORY"
     }
   ]

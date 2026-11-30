@@ -388,11 +388,15 @@
     "CVE-2020-10704"
   ],
   "published": "2025-11-26T10:08:39Z",
-  "modified": "2025-11-26T10:08:39Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: stack memory exhaustion vulnerability\n     - debian/patches/CVE-2020-10704.patch: fix vulnerability where a deeply\n       nested filter in an unauthenticated LDAP search can exhaust the LDAP\n       server's attack memory causing a SIGSEGV\n     - CVE-2020-10704",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1764151714.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-10704",
       "type": "ADVISORY"
     }
   ]

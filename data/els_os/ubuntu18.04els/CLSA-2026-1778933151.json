@@ -890,11 +890,23 @@
     "CVE-2025-5245"
   ],
   "published": "2026-05-16T12:05:57Z",
-  "modified": "2026-05-16T12:05:57Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: memory corruption in ld via fuzzed object\n     - debian/patches/CVE-2025-5244.patch: check for empty groups in\n       elf_gc_sweep to prevent NULL pointer dereference\n     - CVE-2025-5244\n   * SECURITY UPDATE: SEGV in objdump function debug_type_samep\n     - debian/patches/CVE-2025-5245.patch: handle NULL u.kenum in\n       debug_write_type and debug_type_samep, and add u.kenum->names\n       NULL check to prevent memory corruption\n     - CVE-2025-5245\n   * SECURITY UPDATE: heap-based buffer overflow in _bfd_elf_parse_eh_frame\n     - debian/patches/CVE-2025-11082.patch: use bounded memchr search for\n       augmentation NUL terminator instead of unbounded strlen\n     - CVE-2025-11082",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1778933151.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11082",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5244",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-5245",
       "type": "ADVISORY"
     }
   ]

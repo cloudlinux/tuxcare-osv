@@ -231,11 +231,27 @@
     "CVE-2022-2849"
   ],
   "published": "2025-10-29T13:36:40Z",
-  "modified": "2025-10-29T13:36:40Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Buffer Over-read because of invalid cursor position\n     after \"0;\" range\n     - debian/patches/CVE-2022-1927.patch: check the cursor position when\n       it was set by \";\" in the range\n     - CVE-2022-1927\n   * SECURITY UPDATE: Use After Free in spell command\n     - debian/patches/CVE-2022-2042.patch: initialize \"attr\", check for\n       empty line early\n     - CVE-2022-2042\n   * SECURITY UPDATE: Out-of-bounds Read when regex pattern starts with\n     illegal byte\n     - debian/patches/CVE-2022-2581.patch: do not match a character with an\n       illegal byte\n     - CVE-2022-2581\n   * SECURITY UPDATE: Heap-based Buffer Overflow with for loop over NULL\n     string\n     - debian/patches/CVE-2022-2849.patch: make sure mb_ptr2len()\n       consistently returns zero for NUL\n     - CVE-2022-2849",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761744996.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1927",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2042",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2581",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2849",
       "type": "ADVISORY"
     }
   ]

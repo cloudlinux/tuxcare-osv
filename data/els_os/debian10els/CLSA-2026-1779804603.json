@@ -508,11 +508,15 @@
     "CVE-2026-9256"
   ],
   "published": "2026-05-26T14:10:17Z",
-  "modified": "2026-05-26T14:10:17Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Heap buffer overflow in ngx_http_rewrite_module via\n     overlapping PCRE captures in replacement strings\n     - debian/patches/CVE-2026-9256.patch: recompute buffer length per\n       capture (including escaping) in ngx_http_script_regex_start_code\n       to prevent buffer overrun when redirect parameter is used or\n       arguments appear in the rewrite replacement string\n     - CVE-2026-9256",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1779804603.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9256",
       "type": "ADVISORY"
     }
   ]

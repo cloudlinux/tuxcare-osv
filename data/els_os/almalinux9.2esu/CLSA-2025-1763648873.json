@@ -33,11 +33,27 @@
     "CVE-2023-28642"
   ],
   "published": "2025-11-20T14:27:57Z",
-  "modified": "2025-11-20T14:27:57Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- upgrade to runc 1.2.8 to fix multiple critical security vulnerabilities:\n- CVE-2024-21626: fix file descriptor leak vulnerability allowing container\n  escape\n- CVE-2025-52565: fix container escape with malicious config due to /dev/console\n  mount races\n- CVE-2025-31133: fix container escape and denial of service due to masked path\n  abuse\n- CVE-2025-52881: fix container escape and denial of service due to procfs\n  write redirects\n- remove obsolete CVE-2023-27561_CVE-2023-28642.patch (fixes included in 1.2.8)\n- add no_openssl build tag to prevent use of vendored crypto libraries\n- add runc_dmz_selinux_nocompat build tag for SELinux DMZ feature support\n- add container-selinux >= 2.224.0 dependency for DMZ SELinux feature",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2025-1763648873.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21626",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-31133",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-52565",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-52881",
       "type": "ADVISORY"
     }
   ]

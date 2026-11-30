@@ -329,11 +329,19 @@
     "CVE-2022-2304"
   ],
   "published": "2022-07-26T17:28:59Z",
-  "modified": "2022-07-26T17:28:59Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Accessing freed memory with diff put\n     - debian/patches/CVE-2022-2289.patch: Bail out when diff pointer\n     is no longer valid\n     - CVE-2022-2289\n   * SECURITY UPDATE: Spell dump may go beyond end of an array\n     - debian/patches/CVE-2022-2304.patch: Limit the word length\n     - CVE-2022-2304",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1658856539",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2289",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2304",
       "type": "ADVISORY"
     }
   ]

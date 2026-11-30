@@ -154,7 +154,7 @@
     "CVE-2026-93516"
   ],
   "published": "2026-11-11T14:45:28Z",
-  "modified": "2026-11-11T14:45:28Z",
+  "modified": "2026-11-29T18:58:33Z",
   "details": "- CVE-2026-93518: fix heap buffer overflow from 16-bit truncation of XKB\n  syms/acts sizes in the bundled xorg-x11-server source\n- CVE-2026-93517: fix heap buffer overflow in GLX RenderLarge from unchecked\n  dataBytes in the bundled xorg-x11-server source\n- CVE-2026-93519: fix heap buffer overflow from unbounded pointer barrier\n  events in the bundled xorg-x11-server source\n- CVE-2026-93523: fix out-of-bounds heap write from unvalidated modifier\n  values in ProcXIPassiveUngrabDevice in the bundled xorg-x11-server source\n- CVE-2026-88812: fix NULL text pointer after free in the XKB doodad error\n  path in the bundled xorg-x11-server source\n- All carried by xorg-x11-server-source >= 1.20.4-99.el7_9.tuxcare.els17,\n  no local patch; tigervnc-server-module now requires\n  xorg-x11-server-Xorg >= 1.20.4-99.el7_9.tuxcare.els17 (XKB struct layout)\n- Built against xorg-x11-server-source 1.20.4-99.el7_9.tuxcare.els19, which\n  also carries the CVE-2026-93521 and CVE-2026-93516 fixes into Xvnc",
   "references": [
     {
@@ -171,6 +171,22 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93519",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88812",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93516",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93521",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93523",
       "type": "ADVISORY"
     }
   ]

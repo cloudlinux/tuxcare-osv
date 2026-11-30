@@ -166,6 +166,26 @@
     {
       "package": {
         "ecosystem": "TuxCare:CentOS:7",
+        "name": "grub2-i386",
+        "purl": "pkg:rpm/tuxcare/grub2-i386?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3:2.02-0.87.0.2.el7.centos.14.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
         "name": "grub2-i386-modules",
         "purl": "pkg:rpm/tuxcare/grub2-i386-modules?distro=centos-7"
       },
@@ -288,11 +308,15 @@
     "CVE-2014-4607"
   ],
   "published": "2025-09-26T13:00:32Z",
-  "modified": "2025-09-26T13:00:32Z",
+  "modified": "2026-11-29T22:52:49Z",
   "details": "- CVE-2014-4607: minilzo: Update to minilzo-2.08 to fix integer overflow",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2025-1758891628.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-4607",
       "type": "ADVISORY"
     }
   ]

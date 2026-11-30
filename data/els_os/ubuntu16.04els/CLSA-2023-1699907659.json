@@ -388,11 +388,15 @@
     "CVE-2023-32360"
   ],
   "published": "2023-11-13T20:34:23Z",
-  "modified": "2023-11-13T20:34:23Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: An unauthenticated user may be able to access\n       recently printed documents. The config file /etc/cups/cupsd.conf\n       should be edited manually in case the cups has been already\n       installed in the system: the <Limit Send-Document> and\n       <Limit CUPS-Get-Document> sections should be changed according\n       to the patch.\n     - debian/patches/CVE-2023-32360.patch: Require authentication for\n       CUPS-Get-Document.\n     - CVE-2023-32360",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1699907659",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32360",
       "type": "ADVISORY"
     }
   ]

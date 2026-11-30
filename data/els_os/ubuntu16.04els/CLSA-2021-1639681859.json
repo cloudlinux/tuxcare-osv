@@ -329,11 +329,19 @@
     "CVE-2021-3928"
   ],
   "published": "2021-12-16T19:10:59Z",
-  "modified": "2021-12-16T19:10:59Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Fix heap-based buffer overflow when reading character\n     past end of line\n     - debian/patches/CVE-2021-3927.patch: Correct the cursor column in\n       src/ex_docmd.c.\n     - CVE-2021-3927\n   * SECURITY UPDATE: Fix stack-based buffer overflow when reading\n     uninitialized memory when giving spell suggestions\n     - debian/patches/CVE-2021-3928.patch: Check that preword is not empty in\n       src/spell.c.\n     - CVE-2021-3928",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1639681859",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3927",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3928",
       "type": "ADVISORY"
     }
   ]

@@ -332,11 +332,31 @@
     "CVE-2022-1619"
   ],
   "published": "2022-05-23T18:03:40Z",
-  "modified": "2022-05-23T18:03:40Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Going before the start of the command line\n     - debian/patches/CVE-2022-1619.patch: Check already being at\n       the start of the command line\n     - CVE-2022-1619\n   * SECURITY UPDATE: NULL pointer access when using invalid pattern\n     - debian/patches/CVE-2022-1620.patch: Check for failed regexp program\n     - CVE-2022-1620\n   * SECURITY UPDATE: Can add invalid bytes with :spellgood\n     - debian/patches/CVE-2022-1621.patch: Check for a valid word string\n     - CVE-2022-1621\n   * SECURITY UPDATE: Trailing backslash may cause reading past end of line\n     - debian/patches/CVE-2022-1629.patch: Check for NUL after backslash\n     - CVE-2022-1629\n   * SECURITY UPDATE: Buffer overflow with invalid command with composing chars\n     - debian/patches/CVE-2022-1616.patch: Check that the whole character fits\n       in the buffer\n     - CVE-2022-1616",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1653329020",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1616",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1619",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1620",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1621",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1629",
       "type": "ADVISORY"
     }
   ]

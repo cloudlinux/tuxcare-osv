@@ -309,11 +309,19 @@
     "CVE-2024-10977"
   ],
   "published": "2025-05-16T21:30:46Z",
-  "modified": "2025-05-16T21:30:46Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: incomplete tracking of row security allows unauthorized\n     access to data\n     - debian/patches/CVE-2024-10976.patch: Ensure cached plans to be correctly\n       marked as dependent on role to fix the issue of neglected marking which\n       could lead to incorrect row visibility.\n     - CVE-2024-10976\n   * SECURITY UPDATE: server error message leakage\n     - debian/patches/CVE-2024-10977.patch: Discard error messages received\n       during SSL and GSS negotiation to prevent arbitrary bytes written to the\n       client's terminal\n     - CVE-2024-10977",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2025-1747431041.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10976",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10977",
       "type": "ADVISORY"
     }
   ]

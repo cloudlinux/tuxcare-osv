@@ -168,11 +168,15 @@
     "CVE-2023-28708"
   ],
   "published": "2024-12-24T18:41:58Z",
-  "modified": "2024-12-24T18:41:58Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: Missing secure attribute in session cookies when using\n     RemoteIpFilter with X-Forwarded-Proto header set to https\n     - debian/patches/CVE-2023-28708.patch: Fix JSessionId secure attribute\n       missing when RemoteIpFilter determines request submitted via secure\n       channel\n     - CVE-2023-28708",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu18-els/CLSA-2024-1735065713.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28708",
       "type": "ADVISORY"
     }
   ]

@@ -748,11 +748,15 @@
     "CVE-2025-14178"
   ],
   "published": "2025-12-24T18:00:20Z",
-  "modified": "2025-12-24T18:00:20Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: Heap buffer overflow in array_merge()\n     - debian/patches/CVE-2025-14178.patch: add validation to check\n       if total element count exceeds HT_MAX_SIZE before allocation.\n     - CVE-2025-14178",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2025-1766599216.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14178",
       "type": "ADVISORY"
     }
   ]

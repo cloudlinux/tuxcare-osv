@@ -388,11 +388,15 @@
     "CVE-2023-4408"
   ],
   "published": "2025-11-07T17:45:24Z",
-  "modified": "2025-11-07T17:45:24Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: The DNS message parsing code in `named` includes a section\n     whose computational complexity is overly high\n     - debian/patches/CVE-2023-4408.patch: refactoring parsing code\n     - debian/patches/CVE-2023-4408-1.patch: fix DNSSEC test suite\n     - debian/libdns1100.symbols: some function declarations were removed\n       according to the CVE-2023-4408.patch\n     - CVE-2023-4408\n   * Add patch for enabling automated testing",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1762537520.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-4408",
       "type": "ADVISORY"
     }
   ]

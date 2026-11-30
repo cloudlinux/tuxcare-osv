@@ -700,11 +700,63 @@
     "CVE-2024-50067"
   ],
   "published": "2024-12-02T12:29:14Z",
-  "modified": "2024-12-02T12:29:14Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * CVE-url: https://ubuntu.com/security/CVE-2023-52614\n     - time: Introduce jiffies64_to_msecs()\n     - PM / devfreq: Modify the indentation of trans_stat sysfs for readability\n     - PM / devfreq: Do not show statistics if it's not ready.\n     - PM / devfreq: Fix buffer overflow in trans_stat_show\n   * Bionic update: upstream stable patchset 2019-12-20 (LP: #1857158) // CVE-\n     url: https://ubuntu.com/security/CVE-2023-52614\n     - PM / devfreq: Lock devfreq in trans_stat_show\n   * CVE-url: https://ubuntu.com/security/CVE-2024-42240\n     - x86/bhi: Avoid warning in #DB handler due to BHI mitigation\n   * CVE-url: https://ubuntu.com/security/CVE-2023-52578\n     - net: bridge: use DEV_STATS_INC()\n   * CVE-url: https://ubuntu.com/security/CVE-2022-48938\n     - CDC-NCM: avoid overflow in sanity checking\n   * CVE-url: https://ubuntu.com/security/CVE-2024-43854\n     - block: initialize integrity buffer to zero before writing it to media\n   * CVE-url: https://ubuntu.com/security/CVE-2024-38596\n     - net: sock: move ->sk_shutdown out of bitfields.\n     - af_unix: Fix data races in unix_release_sock/unix_stream_sendmsg\n   * CVE-url: https://ubuntu.com/security/CVE-2024-35877\n     - mm: introduce page_needs_cow_for_dma() for deciding whether cow\n     - x86/mm/pat: fix VM_PAT handling in COW mappings\n   * CVE-url: https://ubuntu.com/security/CVE-2023-52502\n     - net: nfc: fix races in nfc_llcp_sock_get() and nfc_llcp_sock_get_sn()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-45025\n     - fix bitmap corruption on close_range() with CLOSE_RANGE_UNSHARE\n   * CVE-url: https://ubuntu.com/security/CVE-2024-26668\n     - netfilter: nft_limit: allow to invert matching criteria\n     - netfilter: limit: use per-rule spinlock to improve the scalability\n     - netfilter: nf_tables: Fix nft limit burst handling\n     - netfilter: nft_limit: reject configurations that cause integer overflow\n   * Bionic update: upstream stable patchset 2019-07-23 (LP: #1837664) // CVE-\n     url: https://ubuntu.com/security/CVE-2024-26668\n     - compiler.h: enable builtin overflow checkers and add fallback code\n   * Bionic update: upstream stable patchset 2018-12-12 (LP: #1808185) // CVE-\n     url: https://ubuntu.com/security/CVE-2024-26668\n     - netfilter: nft_limit: fix packet ratelimiting\n   * CVE-url: https://ubuntu.com/security/CVE-2024-27397\n     - netfilter: nf_tables: use timestamp to check for set element timeout\n     - netfilter: nf_tables: annotate data-races around element expiration\n     - netfilter: nf_tables: support timeouts larger than 23 days\n   * CVE-url: https://ubuntu.com/security/CVE-2024-50036\n     - net: do not delay dst_entries_add() in dst_release()\n   * CVE-url: https://ubuntu.com/security/CVE-2024-50067\n     - uprobe: avoid out-of-bounds memory access of fetching args\n   * Miscellaneous Ubuntu changes\n     - [Packaging]: keep only amd64 architecture\n   * Miscellaneous upstream changes\n     - getabis: use ESM version of debian.master/etc/getabis",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1733142550.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-48938",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52502",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52578",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52614",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26668",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27397",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-35877",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38596",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42240",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-43854",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-45025",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-50036",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-50067",
       "type": "ADVISORY"
     }
   ]

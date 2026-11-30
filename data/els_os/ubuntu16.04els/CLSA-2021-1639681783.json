@@ -88,11 +88,15 @@
     "CVE-2021-3712"
   ],
   "published": "2021-12-16T19:09:43Z",
-  "modified": "2021-12-16T19:09:43Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: fix assumption that ASN.1 string is NULL terminated\n   \twhen it exactly doesn't.\n   \t- debian/patches/CVE-2021-3712.patch: backport all found cases where\n   \t  code relayed on assumtion that ASN.1 string is NULL terminated\n   \t- CVE-2021-3712",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1639681783",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3712",
       "type": "ADVISORY"
     }
   ]

@@ -429,11 +429,19 @@
     "CVE-2016-2775"
   ],
   "published": "2022-12-08T16:54:02Z",
-  "modified": "2022-12-08T16:54:02Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: degrade resolver performance and possibly DoS\n     - debian/patches/CVE-2016-2775.patch: fix possible infinite loop in\n       lwresd due to a long query name\n     - CVE-2016-2775\n   * SECURITY UPDATE: improper restriction of zone size limit\n     - debian/patches/CVE-2016-6170.patch: allow the maximum number of\n       records in a zone to be specified\n     - CVE-2016-6170",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2022-1670518442",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-2775",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6170",
       "type": "ADVISORY"
     }
   ]

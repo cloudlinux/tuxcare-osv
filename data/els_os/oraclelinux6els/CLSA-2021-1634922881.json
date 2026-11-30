@@ -91,11 +91,27 @@
     "CVE-2018-0737"
   ],
   "published": "2021-10-22T17:14:41Z",
-  "modified": "2022-05-17T17:28:33Z",
+  "modified": "2026-11-29T18:58:17Z",
   "details": "- fix CVE-2021-3712 - handling ASN.1 string as NULL\n  terminated leads to read buffer overrun\n- Port patches from oracle6els branch, original changelog entry:\n- Oracle bug 28730228: backport CVE-2018-0732\n- Oracle bug 28758493: backport CVE-2018-0737\n- Merge upstream patch to fix CVE-2018-0739 \n- Avoid out-of-bounds read. Fixes CVE 2017-3735. By Rich Salz\n- sha256 is used for the RSA pairwise consistency test instead of sha1",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ol6/CLSA-2021-1634922881.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0732",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0737",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-0739",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3712",
       "type": "ADVISORY"
     }
   ]

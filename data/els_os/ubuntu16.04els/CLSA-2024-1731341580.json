@@ -430,11 +430,19 @@
     "CVE-2020-27759"
   ],
   "published": "2024-11-11T16:13:06Z",
-  "modified": "2024-11-11T16:13:06Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Potential overflow in IntensityCompare() function in\n     quantize.c\n     - debian/patches/CVE-2020-27754.patch: fix pixel intensity comparison in\n       quantize.c to avoid integer overflow\n     - debian/patches/CVE-2020-27759.patch: fix IntensityCompare function to\n       correctly calculate intensity difference\n     - CVE-2020-27754\n     - CVE-2002-27759",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1731341580.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27754",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27759",
       "type": "ADVISORY"
     }
   ]

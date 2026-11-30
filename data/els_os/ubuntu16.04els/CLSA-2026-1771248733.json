@@ -429,11 +429,19 @@
     "CVE-2025-69204"
   ],
   "published": "2026-02-16T13:32:18Z",
-  "modified": "2026-02-16T13:32:18Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Malicious SVG file resulted in a DoS attack\n     - debian/patches/CVE-2025-68618.patch: fix DOS when processing a specially\n       crafted malicious SVG file\n     - CVE-2025-68618\n   * SECURITY UPDATE: WriteSVGImage function, using an int variable to store\n      number_attributes caused an integer overflow and trigger a DoS attack\n     - debian/patches/CVE-2025-69204.patch: fix DOS due to integer overflow\n       during image processing of a specially crafted SVG image\n     - CVE-2025-69204",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1771248733.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-68618",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69204",
       "type": "ADVISORY"
     }
   ]

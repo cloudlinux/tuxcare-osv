@@ -170,11 +170,23 @@
     "CVE-2025-15224"
   ],
   "published": "2026-03-12T11:51:10Z",
-  "modified": "2026-03-12T11:51:10Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: OAuth2 bearer token leak on cross-protocol redirect\n     - debian/patches/CVE-2025-14524.patch: do not use bearer when following\n       redirect unless allow_auth_to_other_hosts is set\n     - CVE-2025-14524\n   * SECURITY UPDATE: libssh global known_hosts override\n     - debian/patches/CVE-2025-15079-CVE-2025-15224.patch: set\n       SSH_OPTIONS_GLOBAL_KNOWNHOSTS to same path as SSH_OPTIONS_KNOWNHOSTS\n     - CVE-2025-15079\n   * SECURITY UPDATE: libssh key passphrase bypass without agent set\n     - debian/patches/CVE-2025-15079-CVE-2025-15224.patch: require private\n       key or CURLSSH_AUTH_AGENT for public key auth\n     - CVE-2025-15224",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1773316266.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14524",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15079",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15224",
       "type": "ADVISORY"
     }
   ]

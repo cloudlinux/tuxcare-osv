@@ -308,11 +308,15 @@
     "CVE-2016-5011"
   ],
   "published": "2023-01-16T21:48:38Z",
-  "modified": "2023-01-16T21:48:38Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Extended partition loop in MBR partition table leads\n     to DoS\n     - debian/patches/CVE-2016-5011-1.patch: ignore MBR extended partition\n       at zero offset\n     - debian/patches/CVE-2016-5011-2.patch: avoid non-empty recursion in EBR\n     - CVE-2016-5011",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2023-1673905718",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-5011",
       "type": "ADVISORY"
     }
   ]

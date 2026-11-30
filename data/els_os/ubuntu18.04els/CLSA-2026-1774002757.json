@@ -648,11 +648,23 @@
     "CVE-2026-25898"
   ],
   "published": "2026-03-20T10:32:43Z",
-  "modified": "2026-03-20T10:32:43Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: global buffer overflow read in UIL and XPM encoders.\n     - debian/patches/CVE-2026-25898.patch: clamp negative pixel index values\n       to zero in WriteUILImage, WritePICONImage, and WriteXPMImage before\n       using them as array subscripts into the Cixel table.\n     - CVE-2026-25898",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1774002757.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25898",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25986",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25987",
       "type": "ADVISORY"
     }
   ]

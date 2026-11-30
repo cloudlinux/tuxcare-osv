@@ -428,11 +428,15 @@
     "CVE-2026-30883"
   ],
   "published": "2026-03-20T17:24:45Z",
-  "modified": "2026-03-20T17:24:45Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: heap overflow in PNG encoder from large profile\n     - debian/patches/CVE-2026-30883.patch: add overflow check in\n       Magick_png_write_raw_profile to reject profiles with length\n       that would overflow allocated_length arithmetic\n     - CVE-2026-30883",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1774027481.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30883",
       "type": "ADVISORY"
     }
   ]

@@ -129,11 +129,23 @@
     "CVE-2026-4786"
   ],
   "published": "2026-05-02T00:58:50Z",
-  "modified": "2026-05-02T00:58:50Z",
+  "modified": "2026-11-29T18:56:20Z",
   "details": "- CVE-2026-4519: reject webbrowser.open() URLs with a leading dash to prevent\n  CLI option injection into the spawned browser process\n- CVE-2026-4786: validate URLs after %action substitution and swap the\n  substitution order in UnixBrowser.open() to close a bypass of the\n  CVE-2026-4519 dash-prefix check",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos6els/CLSA-2026-1777457441.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16056",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4519",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4786",
       "type": "ADVISORY"
     }
   ]

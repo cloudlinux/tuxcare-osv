@@ -428,11 +428,15 @@
     "CVE-2026-25795"
   ],
   "published": "2026-03-13T14:40:04Z",
-  "modified": "2026-03-13T14:40:04Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: nULL pointer dereference and crash during image read when\n     temporary file creation fails\n     - debian/patches/CVE-2026-25795.patch: Destroy read_info after copying\n       filename and avoid NULL pointer dereference in ReadSFWImage; cause:\n       incorrect order of operations when temporary file creation fails.\n     - CVE-2026-25795",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1773412800.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25795",
       "type": "ADVISORY"
     }
   ]

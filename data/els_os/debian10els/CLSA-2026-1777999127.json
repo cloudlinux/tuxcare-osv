@@ -91,11 +91,27 @@
     "CVE-2026-28390"
   ],
   "published": "2026-05-05T16:38:52Z",
-  "modified": "2026-05-05T16:38:52Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: fix UAF/double-free in DANE client by using X509_free() for dane->mcert\n     - debian/patches/CVE-2026-28387.patch: fix UAF/double-free in DANE client by using X509_free() for dane->mcert\n     - CVE-2026-28387\n   * SECURITY UPDATE: NULL check delta->crl_number before ASN1_INTEGER_cmp() in check_delta_base()\n     - debian/patches/CVE-2026-28388.patch: NULL check delta->crl_number before ASN1_INTEGER_cmp() in check_delta_base()\n     - CVE-2026-28388\n   * SECURITY UPDATE: NULL check alg->parameter in [ec]dh_cms_set_shared_info() before deref\n     - debian/patches/CVE-2026-28389.patch: NULL check alg->parameter in [ec]dh_cms_set_shared_info() before deref\n     - CVE-2026-28389\n   * SECURITY UPDATE: NULL check plab->parameter in rsa_cms_decrypt() before deref\n     - debian/patches/CVE-2026-28390.patch: NULL check plab->parameter in rsa_cms_decrypt() before deref\n     - CVE-2026-28390",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1777999127.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28387",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28388",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28389",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28390",
       "type": "ADVISORY"
     }
   ]

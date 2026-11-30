@@ -428,11 +428,15 @@
     "CVE-2026-24484"
   ],
   "published": "2026-03-24T15:39:55Z",
-  "modified": "2026-03-24T15:39:55Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: denial-of-service from nested multi-layer MVG-to-SVG\n     conversions\n     - debian/patches/CVE-2026-24484.patch: Throw VectorGraphicsNestedTooDeeply\n       when vector-graphics nesting reaches MagickMaxRecursionDepth; fix crashes\n       caused by unbounded nesting of graphic-context elements.\n     - debian/patches/CVE-2026-24484-1.patch: Add recursion-depth check and throw\n       exception for excessively nested vector graphics; mitigate crash/resource\n       exhaustion caused by missing bounds check allowing unbounded nesting.\n     - CVE-2026-24484",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1774366791.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24484",
       "type": "ADVISORY"
     }
   ]

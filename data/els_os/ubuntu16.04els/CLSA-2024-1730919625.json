@@ -429,11 +429,19 @@
     "CVE-2020-27775"
   ],
   "published": "2024-11-06T19:00:30Z",
-  "modified": "2024-11-06T19:00:30Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: Integer overflow vulnerability in gem-private.h\n     - debian/patches/CVE-2020-27773.patch: fix gamma calculation to prevent\n       division by zero in ConvertLuvToXYZ function\n     - CVE-2020-27773\n   * SECURITY UPDATE: Undefined behaviour in quantum.h\n     - debian/patches/CVE-2020-27775.patch: fix PowEvaluateOperator to handle\n       negative pixel values correctly\n     - CVE-2020-27775",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2024-1730919625.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27773",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-27775",
       "type": "ADVISORY"
     }
   ]

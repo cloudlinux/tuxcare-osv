@@ -30,11 +30,23 @@
     "CVE-2024-12088"
   ],
   "published": "2025-02-04T01:20:52Z",
-  "modified": "2025-02-04T01:20:52Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: possible information leak via checksum comparison\n     - debian/patches/CVE-2024-12086.patch: fix info leak when connecting\n       to malicious server\n     - CVE-2024-12086\n   * SECURITY UPDATE: arbitraty file write via inproper symlink verification\n     - debian/patches/CVE-2024-12087.patch: fix writing malicious files\n       to arbitrary locations when using '--inc-recursive' option\n     - CVE-2024-12087\n   * SECURITY UPDATE: arbitraty file write when using '--safe-links' option\n     - debian/patches/CVE-2024-12088.patch: properly verify if a symbolic\n       link destination contains another symbolic link within it when using\n       the '--safe-links' option\n     - CVE-2024-12088",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16-els/CLSA-2025-1738632046.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12086",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12087",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12088",
       "type": "ADVISORY"
     }
   ]

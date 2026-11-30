@@ -88,11 +88,15 @@
     "CVE-2026-4878"
   ],
   "published": "2026-05-12T15:28:46Z",
-  "modified": "2026-05-12T15:28:46Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "    * SECURITY UPDATE: TOCTOU race condition in cap_set_file()\n     - debian/patches/CVE-2026-4878.patch: open the target file and operate\n       on /proc/self/fd/N so the inode is locked between the regular-file\n       check and the xattr update\n     - CVE-2026-4878",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1778599722.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4878",
       "type": "ADVISORY"
     }
   ]

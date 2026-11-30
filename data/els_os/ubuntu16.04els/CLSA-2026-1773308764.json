@@ -431,11 +431,27 @@
     "CVE-2026-26066"
   ],
   "published": "2026-03-12T09:46:08Z",
-  "modified": "2026-03-12T09:46:08Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "   * SECURITY UPDATE: denial-of-service via division-by-zero in image loading\n     - debian/patches/CVE-2026-25799.patch: Fix sampling-factor validation by\n       replacing incorrect AND with OR in horizontal/vertical axis checks and\n       prevent acceptance of invalid sampling caused by flawed boolean logic.\n     - CVE-2026-25799\n   * SECURITY UPDATE: Null pointer dereference in ClonePixelCacheRepository\n     resulting in denial-of-service\n     - debian/patches/CVE-2026-25798.patch: Add overflow sanity check in\n       OpenPixelCache and reset cache storage class and length before throwing\n       on allocation failure\n     - CVE-2026-25798\n   * SECURITY UPDATE: memory leak in ReadSTEGANOImage that can be exploited for\n     denial-of-service\n     - debian/patches/CVE-2026-25796.patch: free watermark object on three\n       early-return paths\n     - CVE-2026-25796\n   * SECURITY UPDATE: a crafted profile contain invalid IPTC data may cause an\n     infinite loop when writing it with `IPTCTEXT`\n     - debian/patches/CVE-2026-26066.patch: replace `c=0` with\n       `c=ReadBlobByte(ifile)` in formatIPTC so the loop advances past an\n       unrecognised tag instead of spinning forever\n     - CVE-2026-26066",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1773308764.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25796",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25798",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25799",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-26066",
       "type": "ADVISORY"
     }
   ]

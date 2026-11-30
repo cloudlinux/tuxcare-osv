@@ -328,11 +328,15 @@
     "CVE-2022-39253"
   ],
   "published": "2023-04-10T15:10:14Z",
-  "modified": "2023-04-10T15:10:14Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: When cloning a repository with `--local`, Git relies\n     on either making a hardlink or copy to every file in the \"objects\"\n     directory of the source repository. As a result, malformed repository\n     containing symbolic links pointing at the sensitive information on\n     the victim's machine could be copied\n     - debian/patches/CVE-2022-39253.patch: prevent copying symbolic links\n     - debian/patches/tests-for-CVE-2022-39253.patch: tests\n     - CVE-2022-39253",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1681137249",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-39253",
       "type": "ADVISORY"
     }
   ]

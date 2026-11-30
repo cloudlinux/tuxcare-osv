@@ -168,11 +168,15 @@
     "CVE-2026-5773"
   ],
   "published": "2026-05-21T10:03:16Z",
-  "modified": "2026-05-21T10:03:16Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: libcurl may reuse the wrong connection for SMB(S)\n     transfers, leading to access of an unintended SMB share with the\n     same credentials.\n     - debian/patches/CVE-2026-5773.patch: disable connection reuse for\n       SMB(S) in lib/url.c by returning early from ConnectionExists() when\n       the requested protocol is SMB or SMBS.\n     - CVE-2026-5773",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1779357791.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5773",
       "type": "ADVISORY"
     }
   ]

@@ -348,11 +348,15 @@
     "CVE-2026-29111"
   ],
   "published": "2026-04-29T17:13:22Z",
-  "modified": "2026-04-29T17:13:22Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: stack overwriting via crafted cgroup path\n     - debian/patches/CVE-2026-29111.patch: validate input cgroup path\n       in method_get_unit_by_control_group with path_is_absolute() and\n       path_is_normalized() checks before passing to\n       manager_get_unit_by_cgroup().\n     - CVE-2026-29111",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777482797.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-29111",
       "type": "ADVISORY"
     }
   ]

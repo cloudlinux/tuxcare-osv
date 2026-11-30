@@ -228,11 +228,15 @@
     "CVE-2026-28780"
   ],
   "published": "2026-05-15T16:17:54Z",
-  "modified": "2026-05-15T16:17:54Z",
+  "modified": "2026-11-29T18:59:46Z",
   "details": "- CVE-2026-28780: heap-based buffer overflow in ajp_msg_check_header() in\n  mod_proxy_ajp when proxying to a malicious AJP backend that returns an\n  oversized response, allowing a 4-byte out-of-bounds write past the heap\n  buffer",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1778847162.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28780",
       "type": "ADVISORY"
     }
   ]

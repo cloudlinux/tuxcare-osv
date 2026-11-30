@@ -548,11 +548,15 @@
     "CVE-2026-9256"
   ],
   "published": "2026-05-25T12:31:45Z",
-  "modified": "2026-05-25T12:31:45Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: heap buffer overflow in ngx_http_rewrite_module with\n     overlapping captures\n     - debian/patches/CVE-2026-9256.patch: fix heap buffer overflow in\n       ngx_http_script_regex_start_code() when a rewrite replacement string\n       with no variables has overlapping captures, by moving the per-capture\n       length accumulation and ngx_escape_uri() call inside a single loop\n       over the actual captures buffer.\n     - CVE-2026-9256",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1779712300.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9256",
       "type": "ADVISORY"
     }
   ]

@@ -88,11 +88,15 @@
     "CVE-2019-18276"
   ],
   "published": "2025-10-24T17:16:15Z",
-  "modified": "2025-10-24T17:16:15Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: privilege escalation vulnerability in privileged mode\n     - debian/patches/CVE-2019-18276.patch: fix setuid/setgid handling\n       when bash is running in privileged mode, use setresuid/setresgid\n       over setuid/setgid when available\n     - CVE-2019-18276",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2025-1761326171.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-18276",
       "type": "ADVISORY"
     }
   ]

@@ -168,11 +168,15 @@
     "CVE-2022-27782"
   ],
   "published": "2022-07-04T18:29:29Z",
-  "modified": "2022-07-04T18:29:29Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: libcurl would reuse a previously created connection even\n     when a TLS or SSH related option had been changed that should have\n     prohibited reuse.\n     - debian/patches/CVE-2022-27782-tls.patch: add missing primary checks of\n       tls parameters before connection reuse\n     - CVE-2022-27782",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1656959369",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27782",
       "type": "ADVISORY"
     }
   ]

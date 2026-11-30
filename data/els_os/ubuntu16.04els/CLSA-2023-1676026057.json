@@ -89,11 +89,19 @@
     "CVE-2023-0286"
   ],
   "published": "2023-02-10T10:47:37Z",
-  "modified": "2023-02-10T10:47:37Z",
+  "modified": "2026-11-29T18:55:45Z",
   "details": "\n   * SECURITY UPDATE: Use-after-free following BIO_new_NDEF\n     - debian/patches/CVE-2023-0215.patch: fix a UAF resulting from a bug\n       in BIO_new_NDEF in crypto/asn1/bio_ndef.c\n     - CVE-2023-0215\n   * SECURITY UPDATE: X.400 address type confusion in X.509 GeneralName\n     - debian/patches/CVE-2023-0286.patch: fix GENERAL_NAME_cmp for x400Address\n       in crypto/x509/v3_genn.c\n     - CVE-2023-0286",
   "references": [
     {
       "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1676026057",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0215",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0286",
       "type": "ADVISORY"
     }
   ]

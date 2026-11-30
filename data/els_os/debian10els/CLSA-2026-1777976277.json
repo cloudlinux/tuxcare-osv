@@ -88,11 +88,19 @@
     "CVE-2022-24834"
   ],
   "published": "2026-05-20T10:32:56Z",
-  "modified": "2026-05-20T10:32:56Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: Integer overflow in Lua cmsgpack library\n     - debian/patches/CVE-2022-24834.patch: partial backport hardening\n       deps/lua/src/lua_cmsgpack.c against integer overflows in mp_buf_append\n       and the encode/decode helpers (cmsgpack-only; the cjson half of the\n       upstream fix is dead code under USE_SYSTEM_LUA=yes and is tracked via\n       the lua-cjson source package)\n     - CVE-2022-24834",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1777976277.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-24834",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-32023",
       "type": "ADVISORY"
     }
   ]

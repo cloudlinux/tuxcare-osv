@@ -69,7 +69,7 @@
     "CVE-2022-33065"
   ],
   "published": "2026-11-11T12:50:09Z",
-  "modified": "2026-11-11T12:50:09Z",
+  "modified": "2026-11-29T18:55:54Z",
   "details": "   * SECURITY UPDATE: signed integer overflow computing the IMA ADPCM frame\n     count on the WAV/W64 read path and the write (close) path (ELSCVE-243831)\n     - debian/patches/CVE-2026-37555.patch: pre-cast samplesperblock to\n       sf_count_t in ima_reader_init() and ima_close() in src/ima_adpcm.c.\n       Upstream commit 3d63704f6654e8bc02fd5b97c069e7fd6a44e44c; completes\n       the AIFF-only fix already carried for CVE-2022-33065.\n     - CVE-2026-37555",
   "references": [
     {
@@ -78,6 +78,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-37555",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-33065",
       "type": "ADVISORY"
     }
   ]

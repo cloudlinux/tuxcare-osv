@@ -669,11 +669,19 @@
     "CVE-2026-3442"
   ],
   "published": "2026-04-13T08:40:19Z",
-  "modified": "2026-04-13T08:40:19Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: buffer overflow in xcoff linker\n     - debian/patches/CVE-2026-3441_CVE-2026-3442.patch: properly\n       bounds check XTY_LD x_scnlen index in xcoff_link_add_symbols\n     - CVE-2026-3441\n   * SECURITY UPDATE: out-of-bounds read in xcoff linker\n     - debian/patches/CVE-2026-3441_CVE-2026-3442.patch: sanity check\n       r_symndx before using it to index sym hashes\n     - CVE-2026-3442",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1776069613.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3441",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3442",
       "type": "ADVISORY"
     }
   ]

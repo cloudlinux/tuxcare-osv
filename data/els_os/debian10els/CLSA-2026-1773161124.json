@@ -169,11 +169,15 @@
     "CVE-2025-15079"
   ],
   "published": "2026-03-10T16:45:29Z",
-  "modified": "2026-03-10T16:45:29Z",
+  "modified": "2026-11-29T18:55:29Z",
   "details": "   * SECURITY UPDATE: acceptance of hosts not listed in specified known_hosts\n     file during SSH-based transfers\n     - debian/patches/CVE-2025-15079.patch: Set both knownhosts options to same\n       file and fix surprises caused by libssh exposing separate KNOWNHOSTS and\n       GLOBAL_KNOWNHOSTS options.\n     - CVE-2025-15079\n   * Regenerate Server-localhost-lastSAN-sv test certificate with SHA-256\n     - debian/patches/regenerate-lastSAN-cert-sha256.patch: Fix \"ca md too weak\"\n       error with OpenSSL 1.1.1+ by replacing SHA-1 signed certificate with\n       SHA-256. Also fixes Makefile.am bug for lastSAN target.\n   * Update failed test\n     - debian/patches/26_CVE-2021-22876.patch: Update test to avoid using\n       unsupported commands\n   * Update failed test\n     - debian/patches/fix-test323-errorcode.patch: two valid error codes now\n   * Disable some tests\n     - debian/rules: add option to disable tests marked as flaky, fail the\n       build if any test fails\n     - debian/patches/add-flaky-to-test1592.patch: mark test1592 as flaky\n     - debian/patches/disable-nss-failing-tests.patch: libnsspem.so is not\n       available on Debian 10\n   * Remove unsupported test:\n     - debian/patches/test8-verify-that-ctrl-byte-cookies-are-ignored.patch:\n       no ctrl-byte-cookies are supported",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1773161124.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15079",
       "type": "ADVISORY"
     }
   ]

@@ -168,11 +168,15 @@
     "CVE-2024-38286"
   ],
   "published": "2026-04-27T20:21:07Z",
-  "modified": "2026-04-27T20:21:07Z",
+  "modified": "2026-11-29T18:56:02Z",
   "details": "   * SECURITY UPDATE: Denial of Service caused by unbounded TLS handshake\n     wrap queue in SecureNio2Channel / SecureNioChannel. Backport upstream\n     fix from 9.0.x commit 76c5cce6f0bcef14b0c21c38910371ca7d322d13.\n     - debian/patches/CVE-2024-38286.patch: cap the handshake wrap queue at\n       HANDSHAKE_WRAP_QUEUE_LENGTH_LIMIT (100) and close the connection\n       with a localised error message if the cap is exceeded, covering\n       both Nio2 and Nio connector variants. Also includes upstream\n       follow-up bfa5de95ad (\"Avoid possible lost update\") which converts\n       the SecureNio2Channel counter to AtomicInteger and resets it in\n       reset() to prevent a non-atomic read-modify-write race.\n     - CVE-2024-38286",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1777305243.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38286",
       "type": "ADVISORY"
     }
   ]
