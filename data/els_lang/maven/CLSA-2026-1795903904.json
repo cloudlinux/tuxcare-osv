@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795903904",
+  "modified": "2026-11-30T13:51:43Z",
+  "published": "2026-11-28T23:11:45Z",
+  "summary": "TuxCare security update for org.springframework:spring-messaging (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-messaging to address 1 CVE. Fixed in 5.3.32-tuxcare.9.",
+  "upstream": [
+    "CVE-2026-59392"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-messaging",
+        "purl": "pkg:maven/org.springframework/spring-messaging"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.32"
+            },
+            {
+              "fixed": "5.3.32-tuxcare.9"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.32",
+        "5.3.32-tuxcare.1",
+        "5.3.32-tuxcare.2",
+        "5.3.32-tuxcare.3",
+        "5.3.32-tuxcare.4",
+        "5.3.32-tuxcare.5",
+        "5.3.32-tuxcare.6",
+        "5.3.32-tuxcare.7",
+        "5.3.32-tuxcare.8"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.32",
+          "fixed_version": "5.3.32-tuxcare.9"
+        }
+      }
+    }
+  ]
+}

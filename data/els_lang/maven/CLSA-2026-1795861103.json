@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795861103",
+  "modified": "2026-11-30T13:51:43Z",
+  "published": "2026-11-28T11:18:24Z",
+  "summary": "TuxCare security update for org.hibernate:hibernate-core (1 CVE)",
+  "details": "TuxCare rebuilt org.hibernate:hibernate-core to address 1 CVE. Fixed in 5.3.28.Final-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-0603"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.hibernate:hibernate-core",
+        "purl": "pkg:maven/org.hibernate/hibernate-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.28.Final"
+            },
+            {
+              "fixed": "5.3.28.Final-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.28.Final",
+        "5.3.28.Final-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.28.Final",
+          "fixed_version": "5.3.28.Final-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

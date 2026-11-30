@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795896231",
+  "modified": "2026-11-30T13:51:43Z",
+  "published": "2026-11-28T21:03:51Z",
+  "summary": "TuxCare security update for org.apache.tomcat (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.apache.tomcat packages to address 1 CVE. Fixed in 10.1.49-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-29146"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.49"
+            },
+            {
+              "fixed": "10.1.49-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.1.49",
+        "10.1.49-tuxcare.1",
+        "10.1.49-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.1.49",
+          "fixed_version": "10.1.49-tuxcare.3"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-tribes",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-tribes"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.49"
+            },
+            {
+              "fixed": "10.1.49-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.1.49",
+        "10.1.49-tuxcare.1",
+        "10.1.49-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.1.49",
+          "fixed_version": "10.1.49-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
