@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796061383",
+  "summary": "vsftpd: Fix of CVE-2026-119568",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "vsftpd",
+        "purl": "pkg:rpm/tuxcare/vsftpd?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.5-4.el9_2.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-119568"
+  ],
+  "published": "2026-11-30T17:56:25Z",
+  "modified": "2026-11-30T17:56:25Z",
+  "details": "- CVE-2026-119568: require_ssl_reuse bypass in ssl_accept() via foreign ticket",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1796061383.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119568",
+      "type": "ADVISORY"
+    }
+  ]
+}
