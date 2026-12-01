@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1779959962",
-  "summary": "samba: Fix of 4 CVEs",
+  "summary": "samba: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -271,7 +271,7 @@
     "CVE-2019-3824"
   ],
   "published": "2026-05-28T09:19:27Z",
-  "modified": "2026-11-29T18:58:17Z",
+  "modified": "2026-12-01T14:44:48Z",
   "details": "- CVE-2019-3880: Refuse winreg SaveKey/RestoreKey RPCs to prevent writing\n  registry hive files outside intended share boundaries via symlink races\n- CVE-2019-10218: Reject server-supplied filenames containing path\n  separators in SMB1 directory listings to protect libsmbclient consumers\n  from path traversal attacks\n- CVE-2018-1050: Already fixed - upstream patch 0207 applied since the\n  initial import\n- CVE-2019-3824: Not affected - the vulnerable ldb_tdb / AD DC code lives\n  in source4, which is not built by this spec (samba_source = source3)",
   "references": [
     {

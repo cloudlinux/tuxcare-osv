@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2021-1634922609",
-  "summary": "Fixed CVEs in glibc: CVE-2021-38604, CVE-2021-35942, CVE-2021-33574",
+  "summary": "Fixed CVEs in glibc: Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -145,16 +145,16 @@
     }
   ],
   "upstream": [
-    "CVE-2021-38604",
+    "CVE-2021-33574",
     "CVE-2021-35942",
-    "CVE-2021-33574"
+    "CVE-2021-38604"
   ],
   "published": "2021-10-22T17:10:09Z",
-  "modified": "2026-11-29T18:58:17Z",
+  "modified": "2026-12-01T14:44:48Z",
   "details": "- Adopt pthread_attr_copy functionality, test case is included\n- CVE-2021-33574: avoid use-after-free vulnerability\n- CVE-2021-35942: avoid out-of-bounds read via\n  signed integer overflow in array index\n- CVE-2021-38604: considered. No NULL pointer dereference is possible",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ol6/CLSA-2021-1634922609.html",
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux6els/CLSA-2021-1634922609.html",
       "type": "ADVISORY"
     },
     {

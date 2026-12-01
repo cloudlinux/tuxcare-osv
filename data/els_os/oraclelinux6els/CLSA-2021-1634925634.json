@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2021-1634925634",
-  "summary": "Fixed 9 CVEs in squid34",
+  "summary": "squid34: Fix of 9 CVEs",
   "affected": [
     {
       "package": {
@@ -36,11 +36,11 @@
     "CVE-2021-28651"
   ],
   "published": "2021-10-22T18:00:34Z",
-  "modified": "2026-11-29T18:58:17Z",
+  "modified": "2026-12-01T14:44:48Z",
   "details": "- CVE-2020-15049: fix incorrect validation of Content-Length field leading to\n  Http smuggling and Poisoning attack\n- CVE-2020-14058: fix handling of unknown SSL errors which resulted in denial of\n  service\n- CVE-2020-25097: fix improper input validation allowing HTTP smuggling from\n  trusted client\n- CVE-2020-11945: fix nonce reference counter overflow allowing replay attack\n- CVE-2020-24606: fix handle of EOF in peerDigestHandleReply() leading to Denial\n  of service\n- CVE-2020-8517: fix incorrect input validation allowing writing outside of buffer\n  and leading to denial of service\n- CVE-2020-8449: fix improper HTTP request validation allowing access to \n  resources which are prohibited by security filters\n- CVE-2020-8450: fix incorrect buffer managment leading to buffer overflow\n- CVE-2021-28651: fix memory leak leading to denial of service",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ol6/CLSA-2021-1634925634.html",
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux6els/CLSA-2021-1634925634.html",
       "type": "ADVISORY"
     },
     {

@@ -140,7 +140,7 @@
     "CVE-2018-12896"
   ],
   "published": "2026-11-17T11:43:19Z",
-  "modified": "2026-11-29T18:58:17Z",
+  "modified": "2026-12-01T14:44:48Z",
   "details": "- ext4: fix check to prevent initializing reserved inodes\n- netfilter: nf_tables: do not allow SET_ID to refer to another table {CVE-2022-2586} {CVE-2022-50213}\n- HID: core: zero-initialize the report buffer {CVE-2024-50302}\n- media: uvcvideo: Skip parsing frames of type UVC_VS_UNDEFINED in uvc_parse_format {CVE-2024-53104}\n- ALSA: usb-audio: Fix potential out-of-bound accesses for Extigy and Mbox devices {CVE-2024-53197}\n- posix-cpu-timers: fix race between handle_posix_cpu_timers() and posix_cpu_timer_del() {CVE-2025-38352}\n- crypto: af_alg - Disallow concurrent writes in af_alg_sendmsg {CVE-2025-39964}\n- netfilter: bridge: make ebt_snat ARP rewrite writable {CVE-2026-53266}\n- ALSA: usb-audio: Fix out of bounds reads when finding clock sources {CVE-2024-53150}\n- De-pessimize rds_page_copy_user {CVE-2010-3904}\n- netfilter: x_tables: zero the per-cpu compat blob, not the entries array {CVE-2021-22555}\n- sched/autogroup: Fix autogroup_move_group() to never skip sched_move_task()\n- sched/autogroup: Do not use autogroup->tg in zombie threads\n- packet: Do not call fanout_release from atomic contexts\n- KEYS: fix freeing uninitialized memory in key_update()\n- ipc/shm: fix use-after-free of shm file via remap_file_pages()\n- net/packet: fix overflow in tpacket_rcv {CVE-2020-14386}\n- posix-timers: Sanitize overrun handling {CVE-2018-12896}\n- KEYS: fix writing past end of user-supplied buffer in keyring_read()\n- KEYS: return full count in keyring_read() if buffer is too small\n- ALSA: usb-audio: Fix a DMA to stack memory bug\n- ext4: fix check to prevent false positive report of incorrect used inodes",
   "references": [
     {
@@ -1117,18 +1117,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39964",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2010-3904",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-14386",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53266",
       "type": "ADVISORY"
     }
   ]
