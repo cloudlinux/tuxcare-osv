@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796118573",
+  "modified": "2026-12-01T14:33:26Z",
+  "published": "2026-12-01T10:49:34Z",
+  "summary": "TuxCare security update for org.hibernate:hibernate-validator (1 CVE)",
+  "details": "TuxCare rebuilt org.hibernate:hibernate-validator to address 1 CVE. Fixed in 5.0.0.Final-tuxcare.2.",
+  "upstream": [
+    "CVE-2017-7536"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.hibernate:hibernate-validator",
+        "purl": "pkg:maven/org.hibernate/hibernate-validator"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0.Final"
+            },
+            {
+              "fixed": "5.0.0.Final-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.0.0.Final",
+        "5.0.0.Final-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.0.0.Final",
+          "fixed_version": "5.0.0.Final-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

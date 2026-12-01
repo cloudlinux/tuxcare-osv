@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796119182",
+  "modified": "2026-12-01T14:33:26Z",
+  "published": "2026-12-01T10:59:43Z",
+  "summary": "TuxCare security update for jquery (4 CVEs)",
+  "details": "TuxCare rebuilt jquery to address 4 CVEs. Fixed in 2.1.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2015-9251",
+    "CVE-2019-11358",
+    "CVE-2020-11022",
+    "CVE-2020-11023"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "jquery",
+        "purl": "pkg:npm/jquery"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.4-tuxcare.0"
+            },
+            {
+              "fixed": "2.1.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.4",
+          "fixed_version": "2.1.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

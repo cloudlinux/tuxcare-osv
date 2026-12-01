@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796123857",
+  "modified": "2026-12-01T14:33:26Z",
+  "published": "2026-12-01T12:17:38Z",
+  "summary": "TuxCare security update for swiper (1 CVE)",
+  "details": "TuxCare rebuilt swiper to address 1 CVE. Fixed in 4.5.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-23370"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "swiper",
+        "purl": "pkg:npm/swiper"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5.1-tuxcare.0"
+            },
+            {
+              "fixed": "4.5.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.5.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.5.1",
+          "fixed_version": "4.5.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

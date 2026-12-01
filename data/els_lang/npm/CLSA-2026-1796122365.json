@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796122365",
+  "modified": "2026-12-01T14:33:26Z",
+  "published": "2026-12-01T11:52:46Z",
+  "summary": "TuxCare security update for cross-spawn (1 CVE)",
+  "details": "TuxCare rebuilt cross-spawn to address 1 CVE. Fixed in 3.0.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-137199"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "cross-spawn",
+        "purl": "pkg:npm/cross-spawn"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.1-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.1",
+          "fixed_version": "3.0.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
