@@ -48,7 +48,7 @@
     "CVE-2026-53784"
   ],
   "published": "2026-09-07T21:21:12Z",
-  "modified": "2026-09-07T21:21:12Z",
+  "modified": "2026-12-01T11:09:20Z",
   "details": "- CVE-2026-53784: confine the daemon module-root chdir under \"use chroot = no\"\n  by resolving the path with a new safe_open_no_attacker_symlinks() walk that\n  refuses any symlink component not owned by uid 0 or our euid, so a planted\n  symlink at the module path can no longer redirect the daemon's CWD outside\n  the module root (path traversal)",
   "references": [
     {

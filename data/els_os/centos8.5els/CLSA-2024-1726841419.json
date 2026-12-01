@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2024-1726841419",
-  "summary": "bind: Fix of 2 CVEs",
+  "summary": "bind: Fix of CVE-2024-1737",
   "affected": [
     {
       "package": {
@@ -349,11 +349,11 @@
     "CVE-2023-2828"
   ],
   "published": "2024-09-20T14:10:22Z",
-  "modified": "2026-11-29T18:57:45Z",
+  "modified": "2026-12-01T11:09:20Z",
   "details": "- CVE-2024-1737-1: introduced new configurable limits that prevent\n  the loading (into zones or into cache) of DNS resource records\n  (RRs) that exceed them\n- CVE-2024-1737-2: add environment variable DNS_RDATASET_MAX_RECORDS, DNS_RBTDB_MAX_RTYPES to\n  override hardcoded limits DDNS_RDATASET_MAX_RECORDS and DDNS_RBTDB_MAX_RTYPES.\n  Add masterformat tests for testing RRsets. Fix limits tests\n- CVE-2023-2828-fixup: do not use header_prev in expire_lru_headers",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/centos8.5-els/CLSA-2024-1726841419.html",
+      "url": "https://errata.tuxcare.com/els_os/centos8.5els/CLSA-2024-1726841419.html",
       "type": "ADVISORY"
     },
     {

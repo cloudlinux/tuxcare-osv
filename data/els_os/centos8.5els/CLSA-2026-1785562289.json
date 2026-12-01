@@ -348,15 +348,11 @@
     "CVE-2026-11622"
   ],
   "published": "2026-08-01T05:31:40Z",
-  "modified": "2026-08-01T05:31:40Z",
+  "modified": "2026-12-01T11:09:20Z",
   "details": "- CVE-2026-11622: runaway memory usage in a DNSSEC validating resolver under\n  a random subdomain attack; superseded generations of a cached RRset stayed\n  linked while validation kept the node referenced, so the cache grew far\n  past max-cache-size\n- CVE-2026-11622: also reference-count the DNAME zone cut headers and\n  initialise the counter for headers faulted in from a 'map' file, two gaps\n  the upstream 9.11 fix leaves open",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos8.5els/CLSA-2026-1785562289.html",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11622",
       "type": "ADVISORY"
     }
   ]

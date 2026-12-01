@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2025-1753298320",
-  "summary": "kernel: Fix of 16 CVEs",
+  "summary": "kernel: Fix of 15 CVEs",
   "affected": [
     {
       "package": {
@@ -463,7 +463,7 @@
     "CVE-2024-50282"
   ],
   "published": "2025-07-23T19:18:44Z",
-  "modified": "2026-11-29T18:57:45Z",
+  "modified": "2026-12-01T11:09:20Z",
   "details": "- Bluetooth: Fix use after free in hci_send_acl {CVE-2022-49111}\n- NFSv4/pnfs: Fix a use-after-free bug in open {CVE-2022-50072}\n- NFSv4: Don't hold the layoutget locks across multiple RPC calls {CVE-2022-50072}\n- net: qrtr: start MHI channel after endpoit creation {CVE-2022-50044}\n- tty: n_gsm: add sanity check for gsm->receive in gsm_receive_buf() {CVE-2022-49940}\n- net: atlantic: fix aq_vec index out of range error {CVE-2022-50066}\n- ndisc: use RCU protection in ndisc_alloc_skb() {CVE-2025-21764}\n- udmabuf: fix a buf size overflow issue during udmabuf creation {CVE-2025-37803}\n- mptcp: fix race on unaccepted mptcp sockets {CVE-2022-49669}\n- net: introduce and use lock_sock_fast_nested() {CVE-2022-49669}\n- net: add annotation for sock_{lock,unlock}_fast {CVE-2022-49669}\n- net/mlx5: Always stop health timer during driver removal {CVE-2024-40906}\n- nfsd: prevent panic for nfsv4.0 closed files in nfs4_show_open {CVE-2024-46682}\n- nfsd: fix possible badness in FREE_STATEID {CVE-2024-50043}\n- nfsd: fix race between laundromat and free_stateid {CVE-2024-50106}\n- nfsd: split sc_status out of sc_type {CVE-2024-50106}\n- nfsd: avoid race after unhash_delegation_locked() {CVE-2024-50106}\n- nfsd: remove fault injection code {CVE-2024-50106}\n- nfsd: don't call functions with side-effecting inside WARN_ON() {CVE-2024-50106}\n- ath11k: free peer for station when disconnect from AP for QCA6390/WCN6855 {CVE-2022-49238}\n- cifs: Fix UAF in cifs_demultiplex_thread() {CVE-2023-52572}\n- xfrm: state: fix out-of-bounds read during lookup {CVE-2024-57982}\n- drm/amdgpu: add missing size check in amdgpu_debugfs_gprwave_read() {CVE-2024-50282}",
   "references": [
     {

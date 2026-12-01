@@ -149,7 +149,7 @@
     "CVE-2026-96442"
   ],
   "published": "2026-11-25T15:45:44Z",
-  "modified": "2026-11-29T19:01:11Z",
+  "modified": "2026-12-01T08:55:32Z",
   "details": "- CVE-2026-79992: rebase onto vendor 1:27.2-18.el9_8.3 (carries \"Restrict Tramp user name\"); keep the upstream \"Strengthen Tramp user and host name\" fix on top\n- CVE-2026-96442: the vendor rebase supplies emacs-CVE-2026-96442.patch, which generalizes the trusted-content-p check to all Flymake backends; Flymake now refuses to run any backend in a buffer outside trusted-content, so users of flymake-mode must populate that option\n- CVE-2026-96442: add emacs-CVE-2026-96442-tests.patch, upstream's test companion 7c188d9bf2, keeping the shipped flymake test suite green under the new guard",
   "references": [
     {
@@ -166,10 +166,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96442",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79992",
       "type": "ADVISORY"
     }
   ]
