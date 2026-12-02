@@ -89,7 +89,7 @@
     "CVE-2026-63072"
   ],
   "published": "2026-09-02T08:59:17Z",
-  "modified": "2026-09-02T08:59:17Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-54874: avoid allocating a full read buffer for each buffered DTLS\n  next-epoch record and lower the unprocessed_rcds queue limit; prevents\n  excessive memory use from small bogus next-epoch records\n- CVE-2026-63072: size the CMS key-unwrap output buffer for the worst case\n  written by AES-WRAP-PAD; prevents an 8-byte out-of-bounds heap write in\n  cms_kek_cipher (crypto/cms/cms_kari.c)",
   "references": [
     {

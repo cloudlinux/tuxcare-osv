@@ -48,7 +48,7 @@
     "CVE-2026-29518"
   ],
   "published": "2026-06-03T09:58:34Z",
-  "modified": "2026-06-03T09:58:34Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-29518: fix daemon-no-chroot TOCTOU on parent path components by\n  routing both the sender read-path (sender.c) and the receiver write-path\n  (receiver.c open_tmpfile and recv_files inplace branch) through\n  secure_relative_open() / secure_mkstemp() from the trusted module root,\n  and add regression test (chdir-symlink-race.test case 4)",
   "references": [
     {

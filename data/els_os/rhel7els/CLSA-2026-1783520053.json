@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1783520053",
-  "summary": "gnutls: Fix of CVE-2026-42009",
+  "summary": "gnutls: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -112,7 +112,7 @@
     "CVE-2026-5260"
   ],
   "published": "2026-08-11T20:01:28Z",
-  "modified": "2026-08-11T20:01:28Z",
+  "modified": "2026-12-02T00:32:46Z",
   "details": "- CVE-2026-42009: fix DTLS handshake_compare qsort comparator contract violation (undefined behaviour)\n- CVE-2026-33846: add DTLS reassembly fragment length/bounds checks (heap overwrite)\n- CVE-2026-42012: URI subjectAltName now precludes Common Name fallback in hostname verification\n- CVE-2026-42013: oversized subjectAltName now precludes Common Name fallback in hostname verification\n- CVE-2026-5260: guard PKCS#11 RSA decryption against short-ciphertext heap overread",
   "references": [
     {
@@ -121,6 +121,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42009",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5260",
       "type": "ADVISORY"
     }
   ]

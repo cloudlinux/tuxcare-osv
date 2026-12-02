@@ -328,7 +328,7 @@
     "CVE-2023-6516"
   ],
   "published": "2026-08-12T09:06:50Z",
-  "modified": "2026-08-12T09:06:50Z",
+  "modified": "2026-12-02T00:32:46Z",
   "details": "- CVE-2023-6516: bound the memory used to queue RBTDB tree-pruning events, so\n  that recursive query patterns which continuously trigger cache-database\n  maintenance can no longer exceed max-cache-size and exhaust host memory (DoS)\n- CVE-2023-6516 follow-up: make the tree-pruning queue per-node-lock bucketed\n  and process it in quanta, so that the queue introduced above does not starve\n  cache cleanup under load and let cache memory grow without bound\n- CVE-2023-6516 follow-up: handle a node being re-queued for tree pruning\n  gracefully instead of asserting, and do not append a parent to a pruning\n  list it is already on, avoiding an assertion failure (DoS) and pruning-list\n  corruption reachable through normal cache activity\n- CVE-2023-6516 follow-up: adopt the pruning design upstream settled on in\n  9.16.49 - run tree pruning on a dedicated task with an unlimited quantum\n  instead of sharing the quantum-1 cache database task, clean every eligible\n  ancestor in a single pass, and re-create both tasks when the cache is\n  flushed so that pruning keeps working after \"rndc flush\"",
   "references": [
     {

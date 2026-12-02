@@ -92,7 +92,7 @@
     "CVE-2026-40622"
   ],
   "published": "2026-06-03T09:07:07Z",
-  "modified": "2026-06-03T09:07:07Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-42960: prevent cache poisoning via promiscuous additional-section\n  records by marking glue only for NS RRsets in the authority section\n  [ELSCVE-130594]\n- CVE-2026-42944: fix heap overflow and crash with multiple NSID and PADDING\n  EDNS options by deduplicating options and adding bounds checks in\n  attach_edns_record_max_msg_sz [ELSCVE-130649]\n- CVE-2026-41292: cap parsed EDNS options at MAX_PARSED_EDNS_OPTIONS (100)\n  to prevent DoS via long option lists [ELSCVE-130636]\n- CVE-2026-42959: fix out-of-bounds write in val_fill_reply by indexing the\n  destination array with chase->ns_numrrsets instead of orig->ns_numrrsets\n  [ELSCVE-130615]\n- CVE-2026-40622: prevent ghost-domain TTL extension by clamping newd->ttl\n  to cached->ttl in the higher-trust branch of need_to_update_rrset\n  [ELSCVE-129354]",
   "references": [
     {

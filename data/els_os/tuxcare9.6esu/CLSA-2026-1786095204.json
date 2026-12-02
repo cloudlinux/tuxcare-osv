@@ -49,7 +49,7 @@
     "CVE-2026-5107"
   ],
   "published": "2026-08-07T09:33:34Z",
-  "modified": "2026-08-07T09:33:34Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-37460: fix missing input validation in the rfapiRibBi2Ri()\n  RFP-option parser (bgpd/rfapi/rfapi_rib.c) allowing a bgpd DoS via a\n  crafted BGP UPDATE with a short or zero-length VNC RFPOPTION subTLV.\n  Scoped to the rfapi_rib.c hunk of upstream 7676cad6 to match NVD, which\n  defines this CVE as rfapiRibBi2Ri() only; the same commit's bgp_evpn.c\n  and bgp_evpn_mh.c hunks belong to CVE-2026-5107 and are not included",
   "references": [
     {

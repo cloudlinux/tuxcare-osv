@@ -151,7 +151,7 @@
     "CVE-2026-89158"
   ],
   "published": "2026-09-16T15:42:35Z",
-  "modified": "2026-09-16T15:42:35Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-89161: leak and later invalid free of a copied subject when\n  pcre2_jit_match() reuses a match data block previously used with\n  PCRE2_COPY_MATCHED_SUBJECT (upstream fb466796)\n- CVE-2026-89156: out-of-bounds read in pcre2_match() on invalid UTF subjects\n  when JIT fallback to the interpreter skipped the UTF validation\n  (upstream dfa2ad86)\n- CVE-2026-89157: out-of-bounds heap write in pcre2_pattern_convert() from an\n  overflowed output allocation size with large patterns on 32-bit size_t\n  (upstream 41e7f679)\n- CVE-2026-89158: out-of-bounds heap write in pcre2_compile_32() from integer\n  overflows in the compiled pattern length computation on 32-bit platforms\n  (upstream 3d7dcbfc)",
   "references": [
     {

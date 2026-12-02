@@ -68,7 +68,7 @@
     "CVE-2026-41035"
   ],
   "published": "2026-05-29T14:59:29Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-41035: fix use-after-free in receive_xattr() caused by qsort()\n  being called with a stale local 'count' variable instead of the live\n  temp_xattr.count after the rxa list was rebuilt; victim runs rsync with\n  -X / --xattrs (lifted verbatim from upstream rsync 968d4c0c)",
   "references": [
     {

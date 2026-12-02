@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1777542146",
-  "summary": "vim: Fix of 3 CVEs",
+  "summary": "vim: Fix of 25 CVEs",
   "affected": [
     {
       "package": {
@@ -110,7 +110,7 @@
     "CVE-2023-1264"
   ],
   "published": "2026-04-30T09:42:32Z",
-  "modified": "2026-11-29T18:58:33Z",
+  "modified": "2026-12-02T01:19:11Z",
   "details": "- CVE-2023-1170: at the end of do_put() (ops.c), clamp the cursor column\n  back to the line length (and recompute coladd under virtualedit=all)\n  so a Visual block put past the new NUL no longer leaves the cursor\n  pointing past end-of-line.\n- CVE-2023-1175: in op_yank() (ops.c), when the yank starts inside a\n  multi-cell tab under virtual editing, clamp bd.startspaces to 0\n  before incrementing startcol so a negative width can't drive the\n  later block-yank copy out of bounds.\n- CVE-2023-1264: in vgetorpeek() (getchar.c), guard the dead-character\n  putcmdline()/unputcmdline() paths with cmdline_has_buffer() (new\n  ex_getln.c helper) so a nested :open command with a NULL ccline.cmdbuff\n  no longer dereferences it.",
   "references": [
     {

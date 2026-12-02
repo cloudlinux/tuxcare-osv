@@ -4389,7 +4389,7 @@
     "CVE-2026-6238"
   ],
   "published": "2026-08-13T05:38:20Z",
-  "modified": "2026-08-13T05:38:20Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-5435: out-of-bounds write in ns_sprintrrf() when printing TSIG\n  records; the incomplete ns_t_tsig branch emitted the original id with a bare\n  sprintf() that ignored the caller-supplied buffer length, reachable through\n  the deprecated ns_sprintrr, ns_printrr and fp_nquery entry points [BZ #34033]\n- Add the upstream regression test resolv/tst-ns_sprintrr, which the\n  CVE-2026-6238 backport deferred to this fix",
   "references": [
     {

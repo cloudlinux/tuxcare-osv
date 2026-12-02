@@ -68,7 +68,7 @@
     "CVE-2026-81934"
   ],
   "published": "2026-09-14T09:22:59Z",
-  "modified": "2026-09-14T09:22:59Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-81934: fix use-after-free in tlsProcessPendingData() by detaching\n  each pending TLS connection from the head of pending_list before invoking\n  its event handler, instead of iterating with a listIter whose pre-cached\n  next pointer could dangle when the handler closed another connection",
   "references": [
     {

@@ -508,7 +508,7 @@
     "CVE-2024-8932"
   ],
   "published": "2026-08-13T15:18:46Z",
-  "modified": "2026-08-13T15:18:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2024-8932: fix out-of-bounds write in ldap_escape() by bounding the\n  escaped-length accumulation in php_ldap_do_escape() against ZSTR_MAX_LEN\n  and raising a ValueError instead of overflowing size_t in ext/ldap/ldap.c\n  (GHSA-g665-fm4p-vhff); add regression tests\n  ext/ldap/tests/GHSA-g665-fm4p-vhff-1.phpt and\n  ext/ldap/tests/GHSA-g665-fm4p-vhff-2.phpt",
   "references": [
     {

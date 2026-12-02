@@ -154,7 +154,7 @@
     "CVE-2026-33999"
   ],
   "published": "2026-08-05T08:13:26Z",
-  "modified": "2026-08-05T08:13:26Z",
+  "modified": "2026-12-02T01:19:11Z",
   "details": "- CVE-2026-50256: fix stack buffer overflow in font alias resolution in the\n  bundled xorg-x11-server source by raising XLFDMAXFONTNAMELEN to libXfont2's\n  MAXFONTNAMELEN and rejecting over-long resolved names\n- CVE-2026-50257: fix use-after-free in miSyncDestroyFence() in the bundled\n  xorg-x11-server source\n- CVE-2026-50258: reject XKB key types whose numLevels exceeds\n  XkbMaxShiftLevel in the bundled xorg-x11-server source to prevent a stack\n  buffer overflow in XkbKeyTypesForCoreSymbols()\n- CVE-2026-50259: clamp nMaps to the mapWidths[] buffer size in\n  CheckKeyTypes() in the bundled xorg-x11-server source to prevent a stack\n  buffer overflow from XkbSetMap requests\n- CVE-2026-50260: fix use-after-free in FreeCounter() in the bundled\n  xorg-x11-server source\n- CVE-2026-50261: fix use-after-free in SyncChangeCounter() in the bundled\n  xorg-x11-server source by restarting trigger list iteration after a\n  trigger fires\n- Dropped the local xorg-CVE-2026-33999/34000/34001/34002/34003 patches and\n  require xorg-x11-server-source >= 1.20.4-99.el7_9.tuxcare.els10 instead;\n  those fixes are now carried by the xorg-x11-server source package, and\n  applying them again here failed %prep",
   "references": [
     {

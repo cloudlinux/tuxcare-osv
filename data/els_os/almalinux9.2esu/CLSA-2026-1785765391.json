@@ -369,7 +369,7 @@
     "CVE-2026-34933"
   ],
   "published": "2026-08-03T13:56:44Z",
-  "modified": "2026-08-03T13:56:44Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2025-68276: refuse to create wide-area record browsers when\n  wide-area lookups are disabled; an unprivileged local user could crash\n  avahi-daemon over D-Bus by passing AVAHI_LOOKUP_USE_WIDE_AREA to\n  RecordBrowserNew, reaching an assertion in avahi_wide_area_scan_cache\n- CVE-2026-34933: reject publish flags that set both\n  AVAHI_PUBLISH_USE_WIDE_AREA and AVAHI_PUBLISH_USE_MULTICAST; the\n  conflicting pair tripped an assertion in transport_flags_from_domain\n  and crashed avahi-daemon from any unprivileged local D-Bus caller",
   "references": [
     {

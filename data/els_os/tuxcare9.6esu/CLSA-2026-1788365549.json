@@ -209,7 +209,7 @@
     "CVE-2026-60005"
   ],
   "published": "2026-09-02T16:12:42Z",
-  "modified": "2026-09-02T16:12:42Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-56434: fix use-after-free from duplicate subrequest finalization;\n  ngx_http_post_request() now skips a request that is already posted, and\n  ngx_http_finalize_request() resets r->write_event_handler to a no-op\n  handler during active subrequest finalization\n- CVE-2026-60005: fix uninitialized memory read via stale regex captures in\n  slice/background-update subrequests; ngx_http_regex_exec() now resets\n  r->ncaptures when reallocating the captures array after a failed match",
   "references": [
     {

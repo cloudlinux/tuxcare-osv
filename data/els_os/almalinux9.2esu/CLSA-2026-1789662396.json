@@ -168,7 +168,7 @@
     "CVE-2026-82049"
   ],
   "published": "2026-09-17T16:26:47Z",
-  "modified": "2026-09-17T16:26:47Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-82049: fix tarfile data/tar filter bypass where a hard link to a\n  symlink was extracted as a copy of the symlink at a shallower path, letting\n  its relative target escape the destination directory; makelink_with_filter()\n  now resolves the link target with os.path.realpath() before os.link()\n  (upstream gh-157190, commit b8f23e30)",
   "references": [
     {

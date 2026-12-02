@@ -28,7 +28,7 @@
     "CVE-2026-72694"
   ],
   "published": "2026-09-01T14:30:57Z",
-  "modified": "2026-09-01T14:30:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-72694: refuse a symbolic link at the pid file path, create the\n  file with O_CREAT|O_EXCL and chown the open handle rather than the path.\n  Started as root in daemon mode, mrtg created and chowned the pid file\n  before dropping privileges, so a pre-placed symlink could have root\n  chown an arbitrary file to the daemon user.",
   "references": [
     {

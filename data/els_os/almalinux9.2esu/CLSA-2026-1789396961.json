@@ -149,7 +149,7 @@
     "CVE-2026-73283"
   ],
   "published": "2026-09-14T14:42:54Z",
-  "modified": "2026-09-14T14:42:54Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-73282: ssh(1) use-after-free: a pending remote-forward global confirmation\n  held a raw pointer into options.remote_forwards, which a forwarding added\n  concurrently over the multiplexing socket could realloc away; carry the forwarding\n  index in the callback context and resolve the entry at callback time.\n  Backport upstream commit 9910d5ef.\n- CVE-2026-73283: sshd did not apply the authorized_keys 'restrict' keyword to\n  tunnel-device forwarding; also reject tun forwarding in server_request_tun() when\n  the key is restricted. Backport upstream commit d322f2cc.",
   "references": [
     {

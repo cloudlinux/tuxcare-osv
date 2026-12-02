@@ -118,7 +118,7 @@
     "CVE-2026-55990"
   ],
   "published": "2026-08-05T00:03:56Z",
-  "modified": "2026-08-05T00:03:56Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-46582: mark a wildcard-expanded rrset bogus in the cache when the\n  wildcard proof fails, so a replayed wildcard rrset is not served as secure\n- CVE-2026-40691: bound the DNSCrypt reply length against the destination\n  buffer capacity on the TCP path\n- CVE-2026-42955: clamp the TTL of parent-side A/AAAA glue records to prevent\n  a one-time ghost domain delegation renewal\n- CVE-2026-44621: avoid abrupt termination of libunbound applications\n  configured with unwanted-reply-threshold\n- CVE-2026-44687: correct an off-by-one in harden-below-nxdomain that let a\n  parent NXDOMAIN shadow a stub or forward zone\n- CVE-2026-50046: fix a use-after-free on the error path when a DoT forwarded\n  query is jostled out\n- CVE-2026-50248: reject a DNSSEC bogus configured primary hostname as an XFR\n  endpoint for auth and rpz zones\n- CVE-2026-50251: do not let attacker supplied 0.0.0.0 or :: glue trigger a\n  defensive full cache flush\n- CVE-2026-55708: create view-specific local zone defaults when adding local\n  data to a view that has none\n- CVE-2026-55717: clear the partial reply after a successful response-ip CNAME\n  merge to prevent a crash with serve-expired\n- CVE-2026-55990: fail fast when dnscrypt-provider-cert files have no matching\n  dnscrypt-secret-key",
   "references": [
     {

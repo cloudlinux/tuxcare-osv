@@ -68,7 +68,7 @@
     "CVE-2026-43619"
   ],
   "published": "2026-05-28T09:17:51Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-43619: fix symlink-race TOCTOU on receiver-side path-based\n  syscalls by routing chmod/chown/rename/mkdir/symlink/mknod/link/\n  unlink/rmdir/utimensat/stat/lstat/open through symlink-race-safe\n  do_*_at() wrappers, securing change_dir() chdir-escape and\n  copy_file source/dest opens; harden secure_relative_open() to\n  confine basedir resolution and reject all \"../\" components",
   "references": [
     {

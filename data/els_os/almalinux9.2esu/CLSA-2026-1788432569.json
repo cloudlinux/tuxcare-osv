@@ -26,6 +26,46 @@
     {
       "package": {
         "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64-cdboot",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-cdboot?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
         "name": "grub2-efi-aa64-modules",
         "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-modules?distro=almalinux-9.2"
       },
@@ -268,7 +308,7 @@
     "CVE-2024-56738"
   ],
   "published": "2026-09-03T10:49:39Z",
-  "modified": "2026-09-03T10:49:39Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2024-56738: crypto: Data-dependent conditional in grub_crypto_memcmp()\n  permits a timing side-channel observation",
   "references": [
     {

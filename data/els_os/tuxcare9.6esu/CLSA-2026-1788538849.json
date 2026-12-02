@@ -149,7 +149,7 @@
     "CVE-2026-56848"
   ],
   "published": "2026-09-04T16:21:00Z",
-  "modified": "2026-09-04T16:21:00Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-56846: retain HTTP/2 header-block memory in session accounting for\n  the stream's lifetime instead of releasing it once headers reach JS,\n  preventing a maxSessionMemory accounting bypass via stalled headers\n- CVE-2026-56848: defer RST_STREAM submission while nghttp2 is still\n  dispatching receive callbacks, preventing a re-entrant session send that\n  could crash the process",
   "references": [
     {

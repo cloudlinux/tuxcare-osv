@@ -68,7 +68,7 @@
     "CVE-2026-53799"
   ],
   "published": "2026-09-16T10:31:47Z",
-  "modified": "2026-09-16T10:31:47Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-53799: pin each received entry with a per-component O_NOFOLLOW walk\n  and apply ACLs/xattrs against the held descriptor, so a local user who races\n  the entry or a parent into a symlink cannot redirect an attacker-chosen ACL\n  onto an inode outside the destination tree; a pin that fails where\n  confinement was expected refuses the operation instead of writing by path\n  NOTE: --keep-dirlinks into a destination whose path crosses a directory\n  symlink is now refused (exit 23) rather than applying metadata through it",
   "references": [
     {

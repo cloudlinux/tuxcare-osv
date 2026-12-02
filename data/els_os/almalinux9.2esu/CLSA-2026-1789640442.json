@@ -108,7 +108,7 @@
     "CVE-2026-39821"
   ],
   "published": "2026-09-17T10:20:53Z",
-  "modified": "2026-09-17T10:20:53Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-39821: reject xn-- Punycode labels that decode to an all-ASCII label in the\n  vendored golang.org/x/net/idna, so ToASCII and ToUnicode no longer resolve names such\n  as xn--example-.com to example.com without an error, preventing privilege escalation in\n  programs that perform privilege checks on the ASCII hostname\n- CVE-2026-39821: rebuild against golang >= 1.22.9-1.el9_2.tuxcare.els19 so the copy of\n  golang.org/x/net/idna vendored into the Go standard library, which net/http uses to\n  convert outbound request hosts, carries the same rejection",
   "references": [
     {

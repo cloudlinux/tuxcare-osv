@@ -33,7 +33,7 @@
     "CVE-2026-12297"
   ],
   "published": "2026-07-08T14:24:17Z",
-  "modified": "2026-07-08T14:24:17Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-12290: WebGL2 missing per-stage uniform-block validation could\n  let a malicious shader exceed driver limits; opt into ANGLE's\n  validatePerStageMaxUniformBlocks and wire MaxVertex/Fragment uniform\n  block counts (Bug 2024852, includes ANGLE cherry-pick 05459080c9a3)\n- CVE-2026-12291: use-after-free in HTTP stream listener chain; hold a\n  strong nsCOMPtr<nsIStreamListener> ref across OnStartRequest/\n  OnDataAvailable/OnStopRequest invocations across 45 callsites\n  (Bug 2036929)\n- CVE-2026-12292: ThreadSharedFloatArrayBufferList::Create returned\n  uninitialized memory; switch js_pod_malloc to js_pod_calloc for the\n  Web Audio float buffer (Bug 2038465)\n- CVE-2026-12294: SharedWorker remote-type confusion; simplify\n  SharedWorker remote type handling by sourcing the remote type from\n  the content process instead of recomputing in parent (Bug 2039873)\n- CVE-2026-12295: sandbox escape via srcdoc data on non-about:srcdoc\n  URIs; add MOZ_RELEASE_ASSERT/IPC reject guards in nsDocShell,\n  nsDocShellLoadState, Document and nsViewSourceChannel (Bug 2040160)\n- CVE-2026-12297: nsStandardURL deserialization could over-read past\n  the spec buffer; add authority/path NS_ENSURE_TRUE consistency check\n  in Deserialize() and null-pointer guard in Finalize() (Bug 2041610,\n  includes prereq Bug 2027976 isSubSegment ladder)",
   "references": [
     {

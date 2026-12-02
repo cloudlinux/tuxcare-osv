@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1780068958",
-  "summary": "unbound: Fix of 3 CVEs",
+  "summary": "unbound: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -110,7 +110,7 @@
     "CVE-2026-44608"
   ],
   "published": "2026-05-29T15:36:02Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-41292: cap parsed incoming EDNS options at 100 to prevent\n  per-thread parse stalls under crafted long-option-list queries\n- CVE-2026-42944: de-duplicate NSID/Padding EDNS options at parse time\n  to prevent heap overflow during EDNS encoding in attach_edns_record\n- CVE-2026-44608: hold the auth-zone read lock across nsip/nsdname\n  trigger application in rpz_callback_from_iterator_module to avoid\n  use-after-free under concurrent RPZ XFR reload",
   "references": [
     {

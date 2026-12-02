@@ -708,7 +708,7 @@
     "CVE-2026-68744"
   ],
   "published": "2026-08-31T16:53:28Z",
-  "modified": "2026-08-31T16:53:28Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-68744: heap information disclosure in the NSS responder's\n  sss_nss_protocol_fill_initgr() - the initgroups reply packet is sized for\n  every group in the result set but never shrunk when entries are skipped as\n  non-POSIX, incomplete or negative-cache filtered, so the unwritten tail of\n  the packet leaks uninitialized heap bytes to the client",
   "references": [
     {

@@ -26,6 +26,46 @@
     {
       "package": {
         "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "grub2-efi-aa64",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-104.el9_6.tuxcare.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "grub2-efi-aa64-cdboot",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-cdboot?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-104.el9_6.tuxcare.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
         "name": "grub2-efi-aa64-modules",
         "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-modules?distro=almalinux-9.6"
       },
@@ -266,11 +306,11 @@
   ],
   "upstream": [],
   "published": "2025-07-03T13:59:26Z",
-  "modified": "2025-07-03T13:59:26Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- Improve Xen detection so we don't set GRUB_ENABLE_BLSCFG=false for HVM domU\n  guests\n- Debrand for Cloudlinux",
   "references": [
     {
-      "url": "https://errata.tuxcare.com/els_os/almalinux9.6esu/CLSA-2025-1751551161.html",
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2025-1751551161.html",
       "type": "ADVISORY"
     }
   ]

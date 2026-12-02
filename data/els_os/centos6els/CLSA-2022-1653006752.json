@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1653006752",
-  "summary": "Fixed CVEs in vim: CVE-2022-1620, CVE-2022-1616, CVE-2022-1629, CVE-2022-1621, CVE-2022-1619",
+  "summary": "Fixed CVEs in vim: Fix of 5 CVEs",
   "affected": [
     {
       "package": {
@@ -105,18 +105,18 @@
     }
   ],
   "upstream": [
+    "CVE-2022-1619",
     "CVE-2022-1620",
-    "CVE-2022-1616",
-    "CVE-2022-1629",
     "CVE-2022-1621",
-    "CVE-2022-1619"
+    "CVE-2022-1629",
+    "CVE-2022-1616"
   ],
   "published": "2022-05-20T00:32:32Z",
-  "modified": "2026-11-29T18:56:20Z",
+  "modified": "2026-12-02T04:05:51Z",
   "details": "- CVE-2022-1619: fix going before the command line start with latin1 encoding\n- CVE-2022-1620: fix NULL pointer dereference when using invalig regexp\n- CVE-2022-1621: fix to avoid adding invalid bytes with :spellgood\n- CVE-2022-1629: fix reading past end of line if ended with trailing backslash\n- CVE-2022-1616: fix buffer overflow with invalid command with composing chars",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/els6/CLSA-2022-1653006752.html",
+      "url": "https://errata.tuxcare.com/els_os/centos6els/CLSA-2022-1653006752.html",
       "type": "ADVISORY"
     },
     {

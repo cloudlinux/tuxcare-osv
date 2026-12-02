@@ -88,7 +88,7 @@
     "CVE-2026-2271"
   ],
   "published": "2026-08-07T13:34:49Z",
-  "modified": "2026-08-07T13:34:49Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-2271: validate the Creator-block field length in the PSP\n  loader; read_creator_block() used a 32-bit length straight from the\n  file for allocation, so a length of 0xFFFFFFFF made g_malloc(len+1)\n  wrap to g_malloc(0) and the following read overflowed the heap",
   "references": [
     {

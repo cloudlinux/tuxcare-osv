@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1779579653",
-  "summary": "thunderbird: Fix of 4 CVEs",
+  "summary": "thunderbird: Fix of 8 CVEs",
   "affected": [
     {
       "package": {
@@ -31,7 +31,7 @@
     "CVE-2025-3932"
   ],
   "published": "2026-05-25T07:35:52Z",
-  "modified": "2026-11-29T18:59:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2024-0742: assertion failure in nsPresContext::UserInputEventsAllowed\n  (Document::SetIsInitialDocument sticky-bit)\n- CVE-2025-2830: path traversal via malformed attachment filename in multipart\n  message (directory guard in MimePart._fetchAttachment + mimedrft.cpp)\n- CVE-2025-3909: predictable tempfile path enables JavaScript execution from\n  attachment opened in file:/// context (per-PID tempdir, 0o700)\n- CVE-2025-3932: tracking links in attachments bypass remote-content blocking\n  (scheme allowlist + FeedMsg http(s) carve-out in AttachmentInfo.isEmpty)",
   "references": [
     {

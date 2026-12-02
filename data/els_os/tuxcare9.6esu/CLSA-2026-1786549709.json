@@ -70,7 +70,7 @@
     "CVE-2026-59848"
   ],
   "published": "2026-08-12T15:48:42Z",
-  "modified": "2026-08-12T15:48:42Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-59845: check the fork() return code when starting a ProxyCommand\n  so a failed fork is not stored as pid -1 and later killed as a process group\n- CVE-2026-59843: reject a maximum packet size of 0 in SSH2_MSG_CHANNEL_OPEN and\n  SSH2_MSG_CHANNEL_OPEN_CONFIRMATION and clamp channel writes on remote_maxpacket\n  directly, avoiding the non-progressing loop in channel_write_common()\n- CVE-2026-59848: track outstanding SFTP request IDs and reject responses\n  carrying an unknown ID instead of queueing them indefinitely",
   "references": [
     {

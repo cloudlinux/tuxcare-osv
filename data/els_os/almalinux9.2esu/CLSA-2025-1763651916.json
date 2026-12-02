@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2025-1763651916",
-  "summary": "xorg-x11-server-Xwayland: Fix of 4 CVEs",
+  "summary": "xorg-x11-server-Xwayland: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -51,7 +51,7 @@
     "CVE-2025-26600"
   ],
   "published": "2025-11-20T15:18:39Z",
-  "modified": "2026-11-29T18:59:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2023-1393: fix use-after-free in compositor overlay window by clearing\n  dangling COW pointer\n- CVE-2024-31080: prevent heap over-read in ProcXIGetSelectedEvents() caused\n  by using byte-swapped length values in replies.\n- CVE-2024-31081: fix buffer over-read in ProcXIPassiveGrabDevice by using correct\n  unswapped length for replies\n- CVE-2025-26600: fix use-after-free by clearing pending events when\n  removing a frozen device",
   "references": [
     {

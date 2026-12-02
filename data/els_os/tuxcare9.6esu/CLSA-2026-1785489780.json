@@ -213,7 +213,7 @@
     "CVE-2026-11622"
   ],
   "published": "2026-07-31T09:23:14Z",
-  "modified": "2026-07-31T09:23:14Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-11331: return from RPZ wildcard CNAME expansion when the resulting\n  name is too long instead of continuing with an invalid name\n- CVE-2026-11721: reject RRSIG records whose Labels field is smaller than the\n  signer's label count, and skip out-of-zone nodes in dnssec-signzone\n- CVE-2026-13321: reject NSEC RRsets containing a record whose Next Domain Name\n  points outside the signer's zone\n- CVE-2026-10723: require the NSEC3 signer name to equal the zone apex derived\n  from the NSEC3 owner name\n- CVE-2026-13204: only accept an NSEC/NSEC3 denial record that has a matching\n  RRSIG, and propagate the failure instead of asserting\n- CVE-2026-11622: reference count cache RRset headers so superseded generations\n  are reclaimed without waiting for the owning node to become unreferenced",
   "references": [
     {

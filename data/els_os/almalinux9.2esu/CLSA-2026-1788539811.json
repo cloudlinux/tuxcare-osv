@@ -51,7 +51,7 @@
     "CVE-2026-70463"
   ],
   "published": "2026-09-04T16:37:04Z",
-  "modified": "2026-09-04T16:37:04Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-53784: resolve an absolute daemon path one component at a time\n  with an O_NOFOLLOW dirfd per level so a planted symlink cannot steer the\n  daemon CWD outside the module when \"use chroot = no\"\n- CVE-2026-53791: require the direct peer to match the new \"proxy protocol\n  hosts\" list before a PROXY protocol header is trusted, so a forged source\n  address cannot bypass \"hosts allow\" and \"hosts deny\"\n- CVE-2026-53803: route the log file, batch files, motd, early-input file,\n  daemon lock file and rsyncd.conf through open_no_attacker_symlinks() so a\n  planted symlink cannot redirect an ancillary open\n- CVE-2026-70463: parse \"auth users\" with conf_strtok() so a comma-only entry\n  containing a space keeps its deny rule instead of being split on whitespace\n  and silently discarded",
   "references": [
     {

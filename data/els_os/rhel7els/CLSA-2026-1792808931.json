@@ -113,7 +113,7 @@
     "CVE-2026-111377"
   ],
   "published": "2026-10-29T14:43:33Z",
-  "modified": "2026-11-29T18:58:48Z",
+  "modified": "2026-12-02T00:32:46Z",
   "details": "- CVE-2026-111880: fix heap out-of-bounds write in NTLM MIC computation;\n  validate the MIC offset against the AUTHENTICATE_MESSAGE length\n- CVE-2023-39354: fix out-of-bounds read in nsc_rle_decompress_data;\n  check that the stream holds the declared plane lengths\n- CVE-2026-109244: winpr-makecert: create key and certificate files with\n  owner-only permissions and use a random export password\n- CVE-2026-109257: NSCodec encoder: free plane buffers in one place to\n  avoid a double free\n- CVE-2026-109677: smartcard: validate cbAtr against the rgbAtr size when\n  unpacking LocateCardsByATR and reader states\n- CVE-2026-111377: server: abort static channel reassembly when fragments\n  exceed the declared total size",
   "references": [
     {
@@ -130,18 +130,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111880",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39354",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109244",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109677",
       "type": "ADVISORY"
     }
   ]

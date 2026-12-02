@@ -1,13 +1,53 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2025-1742805183",
-  "summary": "grub2: Fix of 5 CVEs",
+  "summary": "grub2: Fix of 16 CVEs",
   "affected": [
     {
       "package": {
         "ecosystem": "TuxCare:AlmaLinux:9.2",
         "name": "grub2-common",
         "purl": "pkg:rpm/tuxcare/grub2-common?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64-cdboot",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-cdboot?distro=almalinux-9.2"
       },
       "ranges": [
         {
@@ -272,11 +312,11 @@
     "CVE-2025-1125"
   ],
   "published": "2025-03-24T08:33:09Z",
-  "modified": "2026-11-29T18:59:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2025-0624: net: Out-of-bounds write in grub_net_search_config_file()\n- CVE-2025-0690: read: Integer overflow may lead to out-of-bounds write\n- CVE-2025-1118: commands/dump: The dump command is not in lockdown when\n  secure boot is enabled\n- CVE-2025-0678: squash4: Integer overflow may lead to heap based\n  out-of-bounds write when reading data\n- CVE-2025-1125: fs/hfs: Integer overflow may lead to heap based\n  out-of-bounds write",
   "references": [
     {
-      "url": "https://errata.tuxcare.com/almalinux9.2-esu/CLSA-2025-1742805183.html",
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2025-1742805183.html",
       "type": "ADVISORY"
     },
     {

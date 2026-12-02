@@ -48,7 +48,7 @@
     "CVE-2026-33378"
   ],
   "published": "2026-06-03T09:22:41Z",
-  "modified": "2026-06-03T09:22:41Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-33378: fix denial of service (OOM) from a non-positive fill\n  interval reaching the SQL fill/resample loop, which then stepped backwards\n  in time and never terminated, allocating rows until the server ran out of\n  memory. Reject interval <= 0 in the $__timeGroup / $__unixEpochGroup macros\n  of the PostgreSQL, MySQL and MSSQL datasources, and additionally guard the\n  shared resample call site (qm.Interval > 0) so a negative fillInterval\n  supplied directly in the query JSON cannot reach the loop either",
   "references": [
     {

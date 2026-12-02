@@ -148,7 +148,7 @@
     "CVE-2026-73283"
   ],
   "published": "2026-09-08T17:12:36Z",
-  "modified": "2026-09-08T17:12:36Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-73283: make the authorized_keys restrict keyword apply to tunnel\n  forwarding by rejecting tun/tap requests when auth_opts->restricted is set\n  in server_request_tun(); backport upstream d322f2cc verbatim. The new term\n  is inert until sshauthopt_merge() preserves restricted, which upstream does\n  not yet do either -- see the patch header",
   "references": [
     {

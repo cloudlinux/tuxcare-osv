@@ -111,7 +111,7 @@
     "CVE-2026-57456"
   ],
   "published": "2026-06-30T13:41:33Z",
-  "modified": "2026-06-30T13:41:33Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-55693: bound the trie-descent depth counter against the\n  MAXWLEN-element stack arrays in tree_count_words() to prevent an\n  out-of-bounds write when reading a crafted spell file\n  (src/spellfile.c, upstream vim 9.2.0653)\n- CVE-2026-55892: bound the trie-descent depth counter in dump_prefixes()\n  to prevent a stack out-of-bounds write with a crafted .spl spell file\n  (src/spell.c, upstream vim 9.2.0662)\n- CVE-2026-57455: bound the single-byte SOFO result copy in\n  spell_soundfold_sofo() to MAXWLEN-1 to prevent a stack out-of-bounds\n  write when sound-folding long words (src/spell.c, upstream vim 9.2.0698)\n- CVE-2026-57456: use repr() on reconstructed docstrings in the python3\n  omni-completion so a hostile buffer cannot break out of the\n  triple-quoted literal and execute arbitrary Python during completion\n  (runtime/autoload/python3complete.vim, upstream vim 9.2.0699)",
   "references": [
     {

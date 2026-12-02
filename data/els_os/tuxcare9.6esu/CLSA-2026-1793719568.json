@@ -197,7 +197,7 @@
     "CVE-2026-86424"
   ],
   "published": "2026-11-06T10:56:44Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- Rebase to EPEL 9 ImageMagick-6.9.13.58-1.el9\n- CVE-2026-106565: detect end-of-file on bzip2-compressed blobs (fixed in the\n  6.9.13.58 tarball)\n- CVE-2026-106567: reject negative PSD resource block offsets (fixed in the\n  6.9.13.58 tarball)\n- CVE-2026-106568: check both entity delimiters when validating XML internal\n  DOCTYPE entities (fixed in the 6.9.13.58 tarball)\n- CVE-2026-116157: free the interpreted property strings in PerlMagick\n- CVE-2026-116146: free the composite, remap and texture images that the MSL\n  decoder clones from another image with DestroyImage() instead of\n  DestroyImageList(), so a multi-frame source image is not freed twice\n- Drop the vendor soname-revert patch: the 6.9.13.58 tarball already sets\n  MAGICK_LIBRARY_CURRENT=7, matching the libraries shipped so far\n- Drop the TuxCare backports for CVE-2026-34238, CVE-2026-55628,\n  CVE-2026-64685, CVE-2026-86420, CVE-2026-86421, CVE-2026-86423,\n  CVE-2026-86425, CVE-2026-93586, CVE-2026-93587, CVE-2026-93588,\n  CVE-2026-102635, CVE-2026-105081, CVE-2026-105083, CVE-2026-106571,\n  CVE-2026-106572, CVE-2026-106573, CVE-2026-106577, CVE-2026-106578,\n  CVE-2026-106579, CVE-2026-106580, CVE-2026-107208 and CVE-2026-107210: all\n  are fixed in the 6.9.13.58 tarball\n- Keep the CVE-2025-55005 backport: TransformRGBImage() still does not clamp\n  reference-black and reference-white in 6.9.13.58\n- Keep the CVE-2026-106570 backport, rebased: the upstream fix is not in\n  6.9.13.58\n- Keep the CVE-2026-86424 change that initializes the CopyDelegateFile()\n  status, which 6.9.13.58 still leaves uninitialized\n- Keep the MSL empty-image crash fix",
   "references": [
     {
@@ -246,110 +246,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116157",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55005",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102635",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105081",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105083",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106570",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106571",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106572",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106573",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106577",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106578",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106579",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106580",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107208",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107210",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116146",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34238",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55628",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64685",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86420",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86421",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86423",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86424",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86425",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93586",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93587",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93588",
       "type": "ADVISORY"
     }
   ]

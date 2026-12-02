@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1770667352",
-  "summary": "openssl: Fix of 3 CVEs",
+  "summary": "openssl: Fix of 9 CVEs",
   "affected": [
     {
       "package": {
@@ -90,7 +90,7 @@
     "CVE-2025-15468"
   ],
   "published": "2026-02-09T20:02:36Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2025-69418: fix OCB AES-NI/HW stream path leaving trailing bytes\n  unauthenticated/unencrypted by advancing pointers after stream processing\n- CVE-2025-69420: fix missing ASN1_TYPE validation in TS_RESP_verify_response\n  for signing certificate attributes\n- CVE-2025-15468: add a NULL guard before dereferencing SSL_CIPHER to prevent abnormal\n  termination of the running process causing Denial of Service",
   "references": [
     {

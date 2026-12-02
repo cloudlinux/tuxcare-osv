@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1772617597",
-  "summary": "nodejs: Fix of 2 CVEs",
+  "summary": "nodejs: Fix of CVE-2023-39333",
   "affected": [
     {
       "package": {
@@ -145,11 +145,11 @@
     }
   ],
   "upstream": [
-    "CVE-2025-22150",
-    "CVE-2023-39333"
+    "CVE-2023-39333",
+    "CVE-2025-22150"
   ],
   "published": "2026-03-04T09:46:41Z",
-  "modified": "2026-11-29T19:00:57Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2025-22150: fix issue where undici used Math.random() to choose boundary\n  for multipart/form-data request, now uses secure random number generator\n- CVE-2023-39333: fix maliciously crafted export names injection of JavaScript\n  code\n- Run full Node.js tests in %check\n- Fix comment typo in spec",
   "references": [
     {
@@ -158,10 +158,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-39333",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-22150",
       "type": "ADVISORY"
     }
   ]

@@ -208,7 +208,7 @@
     "CVE-2026-56434"
   ],
   "published": "2026-08-28T11:23:56Z",
-  "modified": "2026-08-28T11:23:56Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-56434: fix use-after-free in ngx_http_ssi_filter_module from\n  duplicate subrequest finalization; ngx_http_post_request() now skips\n  posting a request that is already queued, and ngx_http_finalize_request()\n  resets r->write_event_handler to a no-op handler during active subrequest\n  finalization",
   "references": [
     {

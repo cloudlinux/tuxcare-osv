@@ -168,7 +168,7 @@
     "CVE-2026-34990"
   ],
   "published": "2026-08-14T02:42:34Z",
-  "modified": "2026-08-14T02:42:34Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-34990: restrict local certificate authentication to AF_LOCAL\n  domain socket connections instead of any loopback address, limit\n  CUPS-Create-Local-Printer to ipp:/ipps: device URIs, and require FileDevice\n  plus an already existing file (no O_CREAT/O_TRUNC) for file: output;\n  previously a local unprivileged user could coerce cupsd into authenticating\n  to an IPP service on 127.0.0.1, reuse the harvested \"Authorization: Local\"\n  token to drive /admin/ requests, persist a file:/// print queue and thereby\n  overwrite arbitrary files as root",
   "references": [
     {

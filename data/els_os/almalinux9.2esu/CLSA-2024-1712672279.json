@@ -26,6 +26,46 @@
     {
       "package": {
         "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "grub2-efi-aa64-cdboot",
+        "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-cdboot?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:2.06-61.el9_2.1.alma.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
         "name": "grub2-efi-aa64-modules",
         "purl": "pkg:rpm/tuxcare/grub2-efi-aa64-modules?distro=almalinux-9.2"
       },
@@ -268,11 +308,11 @@
     "CVE-2023-4001"
   ],
   "published": "2024-04-09T14:19:08Z",
-  "modified": "2026-11-29T18:59:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- Fix CVE-2023-4001: add --root-dev-only flag to force only search root dev (the grub2\n  configuration file /boot/efi/EFI/almalinux/grub.cfg should be removed manually BEFORE\n  grub2 updating)",
   "references": [
     {
-      "url": "https://errata.tuxcare.com/almalinux9.2-esu/CLSA-2024-1712672279.html",
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2024-1712672279.html",
       "type": "ADVISORY"
     },
     {

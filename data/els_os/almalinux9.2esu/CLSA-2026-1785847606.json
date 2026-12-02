@@ -111,7 +111,7 @@
     "CVE-2026-8924"
   ],
   "published": "2026-08-04T12:47:00Z",
-  "modified": "2026-08-04T12:47:00Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-4873: do not reuse a clear-text STARTTLS connection when the new\n  transfer requires TLS, so an IMAP, SMTP or POP3 request that mandates TLS is\n  not sent over an unencrypted connection\n- CVE-2026-6253: restore the proxy credentials set via options on every\n  redirect so credentials belonging to the first proxy are not disclosed to a\n  second, different proxy\n- CVE-2026-6429: drop credentials that were not set through CURLOPT_USERNAME\n  on redirect so a netrc password established for the first host is not sent to\n  the redirect target over a reused connection or proxy\n- CVE-2026-8924: trim trailing dots from the request and cookie domains before\n  the public suffix list check so a trailing-dot domain cannot set a super\n  cookie scoped to an unrelated site",
   "references": [
     {

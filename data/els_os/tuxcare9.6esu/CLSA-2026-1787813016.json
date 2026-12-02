@@ -308,7 +308,7 @@
     "CVE-2026-13595"
   ],
   "published": "2026-08-27T06:43:46Z",
-  "modified": "2026-08-27T06:43:46Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-13595: libblkid: fix heap use-after-free read in nested partition\n  probing where the BSD, Minix, Solaris x86 and UnixWare probers cached a\n  pointer into the partition array that was invalidated when adding further\n  partitions reallocated it; store partitions as an array of individually\n  allocated pointers so partition pointers stay stable across reallocation",
   "references": [
     {

@@ -149,7 +149,7 @@
     "CVE-2026-42501"
   ],
   "published": "2026-06-08T19:21:50Z",
-  "modified": "2026-06-08T19:21:50Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-42499: replace the quadratic string concatenation in net/mail\n  consumePhrase with a strings.Builder so phrases containing many adjacent\n  RFC 2047 encoded-words are coalesced in linear time, preventing a denial\n  of service from pathological RFC 5322 address inputs\n- CVE-2026-42501: reject a checksum database (sumdb) /lookup/ response that\n  lacks a hash for the requested module in cmd/go checkSumDB instead of\n  silently treating it as verified, preventing a malicious module proxy from\n  bypassing checksum database validation and serving a corrupted module",
   "references": [
     {

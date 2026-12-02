@@ -170,7 +170,7 @@
     "CVE-2026-71227"
   ],
   "published": "2026-08-14T09:31:59Z",
-  "modified": "2026-08-14T09:31:59Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-71225: stop resending ALG_SET_IV for every 64 KiB chunk of a\n  one-shot symmetric cipher operation, which reused the IV in CTR and CBC\n- CVE-2026-71226: reap all submitted AIO requests before returning an error\n  so the kernel cannot write into output buffers the caller has released\n- CVE-2026-71227: report a zero io_getevents() return as -ETIMEDOUT so\n  _kcapi_aio_read_all() cannot spin forever on a reused AIO handle",
   "references": [
     {

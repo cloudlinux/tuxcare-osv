@@ -449,7 +449,7 @@
     "CVE-2026-80213"
   ],
   "published": "2026-09-17T11:25:16Z",
-  "modified": "2026-09-17T11:25:16Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-80212: resolv: stop Resource::Generic.create from permanently\n  registering a generated class for each unknown (type, class) pair as a\n  Generic constant and a ClassHash entry, and compare generic resources and\n  questions by their TypeValue/ClassValue instead of by class identity\n- CVE-2026-80213: resolv: enforce the RFC 1035 label and name size limits when\n  encoding by making the 63-octet label limit an invariant of Label::Str,\n  bounding put_string and put_label, counting the encoded form in get_labels,\n  and raising ResolvError for an oversized name in Name.create",
   "references": [
     {

@@ -449,7 +449,7 @@
     "CVE-2026-80213"
   ],
   "published": "2026-09-14T13:22:44Z",
-  "modified": "2026-09-14T13:22:44Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-80212: fix unbounded memory growth in the DNS resolver by no longer\n  permanently registering an on-demand class for each unknown (type, class)\n  pair as a Generic constant and a ClassHash entry, and by comparing generic\n  resources and questions by their type and class values rather than by class\n  identity\n- CVE-2026-80213: enforce the RFC 1035 DNS label and name size limits when\n  encoding by making the 63-octet label limit an invariant of Label::Str,\n  guarding put_string and put_label, counting the encoded form in get_labels,\n  and raising ResolvError for an oversized name in Name.create",
   "references": [
     {

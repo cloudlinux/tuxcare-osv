@@ -170,7 +170,7 @@
     "CVE-2026-119378"
   ],
   "published": "2026-11-03T08:13:00Z",
-  "modified": "2026-11-29T18:59:46Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-119373: reserve room for negative docids when merging fts5\n  detail=none prefix rowid lists to prevent a heap buffer overflow\n- CVE-2026-119375: zero the page tail when the WAL page size is smaller\n  than the database page size to prevent an uninitialized memory read\n- CVE-2026-119378: reject a zero rowid from the rtree node shadow table\n  in nodeWrite() to prevent a use-after-free",
   "references": [
     {
@@ -183,10 +183,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119378",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119375",
       "type": "ADVISORY"
     }
   ]

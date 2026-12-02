@@ -30,7 +30,7 @@
     "CVE-2026-2764"
   ],
   "published": "2026-07-08T13:28:31Z",
-  "modified": "2026-07-08T13:28:31Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-2770: keep construction depth for custom elements in sync;\n  wrap AutoConstructionDepth in mozilla::Maybe so early throws in\n  HTMLConstructor still tear it down deterministically (Bug 2014585)\n- CVE-2026-2763: use-after-free in SuppressDeletedProperty during\n  property iteration; replace GetPrototype + GetPropertyDescriptor\n  (both CanGC/re-entrant) with staticPrototype() + LookupPropertyPure()\n  + GetPropertyAttributes() in js/src/vm/Iteration.cpp (Bug 2012018)\n- CVE-2026-2764: JIT baseline CacheIR call-scripted stub could observe\n  a not-yet-created `this` if it OOM'd between reservation and\n  construction; create `this` after pushing arguments and thread the\n  argument through pushArguments/CreateThis paths (Bug 2012608)",
   "references": [
     {

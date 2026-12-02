@@ -155,7 +155,7 @@
     "CVE-2026-50263"
   ],
   "published": "2026-06-30T09:48:54Z",
-  "modified": "2026-06-30T09:48:54Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-50256: increase XLFDMAXFONTNAMELEN to 1024 and bound-check resolved\n  font-alias names before copying into the pattern buffers, preventing a\n  stack overflow during alias resolution (bundled xorg-server)\n- CVE-2026-50257, CVE-2026-50260: fix use-after-free when destroying sync\n  fences (miSyncDestroyFence) and counters (FreeCounter) whose trigger list\n  is shared across an Await group (bundled xorg-server)\n- CVE-2026-50258: reject XKB key types whose numLevels exceeds\n  XkbMaxShiftLevel in CheckKeyTypes, preventing a stack overflow in\n  XkbKeyTypesForCoreSymbols (bundled xorg-server)\n- CVE-2026-50259: clamp nMaps to the mapWidths buffer size in CheckKeyTypes\n  so an XkbSetMap resize request cannot overflow the stack buffer\n  (bundled xorg-server)\n- CVE-2026-50261: restart trigger-list iteration in SyncChangeCounter after\n  a trigger fires, preventing a use-after-free of freed trigger nodes\n  (bundled xorg-server)\n- CVE-2026-50262: enforce an exact request size in glx\n  ChangeDrawableAttributes, fixing a reversed length check that allowed an\n  out-of-bounds read/write (bundled xorg-server)\n- CVE-2026-50263: re-fetch the screen-saver screen private after\n  CheckScreenPrivate in CreateSaverWindow, preventing a use-after-free\n  (bundled xorg-server)",
   "references": [
     {

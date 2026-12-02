@@ -308,7 +308,7 @@
     "CVE-2026-14669"
   ],
   "published": "2026-08-25T15:43:54Z",
-  "modified": "2026-08-25T15:43:54Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-14669: reject POSIX timezone abbreviations longer than the\n  to_char() format workspace budget (n->key->len * DCH_MAX_ITEM_SIZ) in\n  DCH_to_char()'s TZ/tz items instead of strcpy()ing them past the end\n  of the palloc'd buffer (heap overflow, CVSS 8.8; security hunk of\n  upstream REL_14_STABLE 5fb3c63, shipped in 14.24)",
   "references": [
     {

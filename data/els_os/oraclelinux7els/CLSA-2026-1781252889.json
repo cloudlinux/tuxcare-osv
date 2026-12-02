@@ -149,7 +149,7 @@
     "CVE-2026-41080"
   ],
   "published": "2026-06-25T08:32:14Z",
-  "modified": "2026-06-25T08:32:14Z",
+  "modified": "2026-12-02T01:19:11Z",
   "details": "- CVE-2026-7210: seed Expat's hash-flooding protection with a full 16 bytes\n  (128 bits) of entropy via XML_SetHashSalt16Bytes() when the loaded libexpat\n  provides it (detected via a weak symbol), instead of the brute-forceable\n  8-byte XML_SetHashSalt(); the pyexpat CAPI gains a SetHashSalt16Bytes\n  pointer appended at the end of the struct (capsule magic unchanged) and\n  _Py_HashSecret_t gains a 16-byte hashsalt16 field. Both call sites fall back\n  to the legacy 8-byte API when the salt is all zeros (hash randomization off,\n  the default) so Expat keeps self-seeding. Paired with the libexpat\n  CVE-2026-41080 backport that exports the symbol; requires\n  expat >= 2.1.0-15.0.7.el7_9.tuxcare.els3, the release shipping it",
   "references": [
     {

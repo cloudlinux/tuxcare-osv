@@ -152,7 +152,7 @@
     "CVE-2026-56858"
   ],
   "published": "2026-08-29T10:26:29Z",
-  "modified": "2026-08-29T10:26:29Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-33818: encoding/asn1 - enforce a maximum recursion depth in\n  parseField and parseSequenceOf, so a deeply nested crafted DER payload can\n  no longer exhaust the stack while unmarshalling\n- CVE-2026-56862: crypto/tls - only treat application data, and handshake\n  records seen before the handshake completes, as state-advancing, so a peer\n  can no longer spam post-handshake KeyUpdate messages to force unbounded key\n  derivation\n- CVE-2026-56860: net/url - resolve reference paths on a byte buffer with\n  index-based backtracking instead of rebuilding a string on every \"..\"\n  segment, removing the quadratic time and allocation cost\n- CVE-2026-56859: encoding/xml - track unmarshal depth on the decoder stack\n  instead of a local counter that DecodeElement reset, so a custom\n  UnmarshalXML implementation can no longer bypass the depth limit and\n  exhaust the stack\n- CVE-2026-56858: html/template - keep the JavaScript regexp/division context\n  up to date across brace transitions, so pathological input can no longer\n  close an unescaped '/' early and inject arbitrary content",
   "references": [
     {

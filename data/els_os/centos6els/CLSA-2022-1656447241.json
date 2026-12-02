@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1656447241",
-  "summary": "Fixed CVEs in httpd: CVE-2022-31813, CVE-2022-28615, CVE-2022-26377",
+  "summary": "Fixed CVEs in httpd: Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -105,16 +105,16 @@
     }
   ],
   "upstream": [
-    "CVE-2022-31813",
+    "CVE-2022-26377",
     "CVE-2022-28615",
-    "CVE-2022-26377"
+    "CVE-2022-31813"
   ],
   "published": "2022-06-28T20:14:01Z",
-  "modified": "2026-11-29T18:56:20Z",
+  "modified": "2026-12-02T04:05:51Z",
   "details": "- CVE-2022-26377: mod_proxy_ajp: fix HTTP request smuggling\n- CVE-2022-28615: fix possible out-of-bounds read in ap_strcmp_match()\n- CVE-2022-31813: mod_proxy: preserve original request headers so an upstream knows what\n  the original request hostname was, and so send X-Forwarded-* headers correctly",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/els6/CLSA-2022-1656447241.html",
+      "url": "https://errata.tuxcare.com/els_os/centos6els/CLSA-2022-1656447241.html",
       "type": "ADVISORY"
     },
     {

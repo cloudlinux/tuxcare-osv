@@ -149,7 +149,7 @@
     "CVE-2026-39826"
   ],
   "published": "2026-06-10T08:41:00Z",
-  "modified": "2026-06-10T08:41:00Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2026-39825: have net/http/httputil.ReverseProxy reencode the\n  forwarded query when a request carries more than urlmaxqueryparams\n  (default 10000) parameters or a non-default GODEBUG=urlmaxqueryparams\n  is set, so query parameters hidden from a Rewrite hook by the parse\n  limit can no longer be smuggled to the backend\n- CVE-2026-39826: treat a <script> tag with an empty or ASCII-whitespace\n  \"type\" attribute as JavaScript in html/template, so data interpolated\n  into such script blocks is contextually auto-escaped instead of being\n  emitted unescaped, closing a cross-site scripting escaper bypass",
   "references": [
     {

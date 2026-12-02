@@ -94,7 +94,7 @@
     "CVE-2026-55708"
   ],
   "published": "2026-08-21T13:02:14Z",
-  "modified": "2026-08-21T13:02:14Z",
+  "modified": "2026-12-02T04:51:59Z",
   "details": "- CVE-2024-33655: add the upstream wait-limit and discard-timeout mechanism\n  so accumulated recursion replies can no longer be released as a pulsing\n  burst (DNSBomb), including every upstream follow-up to that mechanism:\n  discard only UDP replies and never a reply on an open stream connection,\n  clear the HTTP/2 stream back-pointer on the drop paths, account discarded\n  replies in mesh num_reply_addrs, and fix CVE-2026-56444 in the\n  serve-expired discard path\n- CVE-2024-43167: NULL-check the first forward stub name in ub_ctx_set_fwd()\n  to prevent a NULL pointer dereference in libunbound, and reject a\n  forward-zone, stub-zone or view without a name at config parse time so no\n  name-less object reaches the daemon\n- CVE-2026-42955: clamp the cached TTL of parent-side A/AAAA glue as well as\n  NS records so a client query can no longer renew a ghost domain delegation\n- CVE-2026-46582: keep a secure wildcard RRset out of the rrset cache until\n  the NSEC wildcard proof completes, preventing poisoning via the\n  serve-expired reply path\n- CVE-2026-50243: skip the response-ip/RPZ rewrite for BOGUS answers so a\n  spoofed DNSSEC-protected answer is no longer redirected as INSECURE\n- CVE-2026-55708: enter the default-protected local zones when\n  unbound-control view_local_data creates a view-specific local zone tree",
   "references": [
     {

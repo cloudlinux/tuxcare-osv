@@ -89,7 +89,7 @@
     "CVE-2026-82343"
   ],
   "published": "2026-09-11T16:43:20Z",
-  "modified": "2026-09-11T16:43:20Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-80101: size the XWD 1-bit scanline buffers on the number of bytes\n  the decode loops actually read, ceil(width / 8), instead of trusting\n  l_bytes_per_line alone, and zero-fill them; the upstream guard is\n  re-authored because its own arithmetic is inoperative\n- CVE-2026-82343: reject PSD files whose declared channel count is below the\n  minimum required by the color mode, so the merged image is no longer read\n  with more bytes per pixel than were allocated (upstream's channel_idx array\n  enlargement is not applicable: that write path does not exist in 2.99.8)",
   "references": [
     {

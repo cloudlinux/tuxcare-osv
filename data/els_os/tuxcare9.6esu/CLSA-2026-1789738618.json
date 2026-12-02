@@ -91,7 +91,7 @@
     "CVE-2026-63075"
   ],
   "published": "2026-09-18T13:37:12Z",
-  "modified": "2026-09-18T13:37:12Z",
+  "modified": "2026-12-02T02:22:07Z",
   "details": "- CVE-2026-63074: roll cached CMP extraCerts back off ctx->untrusted on both\n  message-rejection paths, so a client that repeatedly sends rejected messages\n  can no longer grow a long-lived OSSL_CMP_CTX without bound\n- CVE-2026-63076: require the CMP protectionAlg parameter to be a\n  V_ASN1_SEQUENCE before it is used as a PBMParameter, so a crafted parameter\n  of another ASN.1 type is no longer dereferenced as a bogus pointer\n- CVE-2026-14457: skip the signature_algorithms_cert restriction when RFC 7250\n  raw public keys are negotiated and reject a key-only slot when they are not,\n  so a peer soliciting raw public keys against a key-only configuration can no\n  longer trigger a NULL pointer dereference in check_cert_usable()\n- CVE-2026-63075: stop recording ACK-only QUIC packets in the TX history while\n  still advancing the history's highest sent packet number, so a peer that\n  withholds acknowledgements can no longer drive unbounded memory growth",
   "references": [
     {
