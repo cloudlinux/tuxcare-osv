@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796215541",
+  "summary": "Fix CVE(s): CVE-2026-89147",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libnetsnmptrapd40",
+        "purl": "pkg:deb/tuxcare/libnetsnmptrapd40?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libsnmp-base",
+        "purl": "pkg:deb/tuxcare/libsnmp-base?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libsnmp-dev",
+        "purl": "pkg:deb/tuxcare/libsnmp-dev?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libsnmp-perl",
+        "purl": "pkg:deb/tuxcare/libsnmp-perl?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libsnmp40",
+        "purl": "pkg:deb/tuxcare/libsnmp40?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "snmp",
+        "purl": "pkg:deb/tuxcare/snmp?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "snmpd",
+        "purl": "pkg:deb/tuxcare/snmpd?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "snmptrapd",
+        "purl": "pkg:deb/tuxcare/snmptrapd?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "tkmib",
+        "purl": "pkg:deb/tuxcare/tkmib?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.9+dfsg-4+deb11u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-89147"
+  ],
+  "published": "2026-12-02T12:45:42Z",
+  "modified": "2026-12-02T12:45:42Z",
+  "details": "* SECURITY UPDATE: denial of service via unauthenticated SMUX connection\n     - debian/patches/CVE-2026-89147.patch: make the SMUX peer handshake\n       non-blocking, drop peers that do not authenticate within 5 seconds,\n       bound unauthenticated connections and clean up the registrations\n       of peers that disconnect after a reload in\n       agent/mibgroup/smux/smux.c and agent/snmpd.c.\n     - CVE-2026-89147",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1796215541.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89147",
+      "type": "ADVISORY"
+    }
+  ]
+}

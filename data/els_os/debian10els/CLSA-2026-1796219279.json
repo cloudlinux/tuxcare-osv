@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796219279",
+  "summary": "Fix CVE(s): CVE-2026-121482, CVE-2026-84786",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "libssl-dev",
+        "purl": "pkg:deb/tuxcare/libssl-dev?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.1n-0+deb10u6+tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "libssl-doc",
+        "purl": "pkg:deb/tuxcare/libssl-doc?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.1n-0+deb10u6+tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "libssl1.1",
+        "purl": "pkg:deb/tuxcare/libssl1.1?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.1n-0+deb10u6+tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "openssl",
+        "purl": "pkg:deb/tuxcare/openssl?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.1n-0+deb10u6+tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-121482",
+    "CVE-2026-84786"
+  ],
+  "published": "2026-12-02T13:48:00Z",
+  "modified": "2026-12-02T13:48:00Z",
+  "details": "* SECURITY UPDATE: NULL pointer dereference in DANE client with a trusted self-signed leaf and a DANE-TA(2) SPKI(1) Full(0) record (crypto/x509/x509_vfy.c)\n     - debian/patches/CVE-2026-84786.patch: NULL pointer dereference in DANE client with a trusted self-signed leaf and a DANE-TA(2) SPKI(1) Full(0) record (crypto/x509/x509_vfy.c)\n     - CVE-2026-84786\n   * SECURITY UPDATE: CPU exhaustion from relative CRL distribution point names rebuilt per candidate CRL (crypto/x509/x509_vfy.c)\n     - debian/patches/CVE-2026-121482.patch: CPU exhaustion from relative CRL distribution point names rebuilt per candidate CRL (crypto/x509/x509_vfy.c)\n     - CVE-2026-121482",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1796219279.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121482",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84786",
+      "type": "ADVISORY"
+    }
+  ]
+}

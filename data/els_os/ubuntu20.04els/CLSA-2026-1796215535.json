@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796215535",
+  "summary": "Fix CVE(s): CVE-2019-13115, CVE-2019-17498",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:20.04",
+        "name": "libssh2-1",
+        "purl": "pkg:deb/tuxcare/libssh2-1?distro=ubuntu-20.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-2.1ubuntu0.1+tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:20.04",
+        "name": "libssh2-1-dev",
+        "purl": "pkg:deb/tuxcare/libssh2-1-dev?distro=ubuntu-20.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-2.1ubuntu0.1+tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2019-13115",
+    "CVE-2019-17498"
+  ],
+  "published": "2026-12-02T12:45:36Z",
+  "modified": "2026-12-02T12:45:36Z",
+  "details": "* SECURITY UPDATE: out-of-bounds read in SSH_MSG_DISCONNECT and\n     SSH_MSG_DEBUG packet handling\n     - debian/patches/CVE-2019-17498.patch: parse the packets through the\n       bounds-checked struct string_buf helpers in src/packet.c, add the\n       helpers to src/misc.c and src/misc.h\n     - CVE-2019-17498\n   * SECURITY UPDATE: integer overflow leading to an out-of-bounds read in\n     the Diffie-Hellman group exchange\n     - debian/patches/CVE-2019-13115.patch: read p and g with bounds\n       checks in kex_method_diffie_hellman_group_exchange_*_key_exchange()\n       in src/kex.c, add _libssh2_get_bignum_bytes() to src/misc.c\n     - CVE-2019-13115",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1796215535.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13115",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-17498",
+      "type": "ADVISORY"
+    }
+  ]
+}
