@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796135195",
+  "modified": "2026-12-02T12:11:57Z",
+  "published": "2026-12-01T15:26:36Z",
+  "summary": "TuxCare security update for yiisoft/yii2 (3 CVEs)",
+  "details": "TuxCare rebuilt yiisoft/yii2 to address 3 CVEs. Fixed in 2.0.38-p1+tuxcare.",
+  "upstream": [
+    "CVE-2024-4990",
+    "CVE-2024-58136",
+    "CVE-2026-39850"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "yiisoft/yii2",
+        "purl": "pkg:composer/yiisoft/yii2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.38"
+            },
+            {
+              "fixed": "2.0.38-p1+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.38"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.38",
+          "fixed_version": "2.0.38-p1+tuxcare"
+        }
+      }
+    }
+  ]
+}

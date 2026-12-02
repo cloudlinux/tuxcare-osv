@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796178266",
+  "modified": "2026-12-02T12:11:57Z",
+  "published": "2026-12-02T03:24:26Z",
+  "summary": "TuxCare security update for org.codehaus.plexus:plexus-archiver (2 CVEs)",
+  "details": "TuxCare rebuilt org.codehaus.plexus:plexus-archiver to address 2 CVEs. Fixed in 3.4-tuxcare.2.",
+  "upstream": [
+    "CVE-2018-1002200",
+    "CVE-2023-37460"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.codehaus.plexus:plexus-archiver",
+        "purl": "pkg:maven/org.codehaus.plexus/plexus-archiver"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.4"
+            },
+            {
+              "fixed": "3.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.4",
+        "3.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.4",
+          "fixed_version": "3.4-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
