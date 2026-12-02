@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1656429967",
-  "summary": "Fixed CVEs in httpd-39.module_el8.4.0+2061+54659116.1.tuxcare.centos8.4-els: CVE-2022-28615, CVE-2022-31813, CVE-2022-30556, CVE-2022-26377, CVE-2022-30522",
+  "summary": "Fixed CVEs in httpd-39.module_el8.4.0+2061+54659116.1.tuxcare.centos8.4-els: Fix of 5 CVEs",
   "affected": [
     {
       "package": {
@@ -225,18 +225,18 @@
     }
   ],
   "upstream": [
-    "CVE-2022-28615",
-    "CVE-2022-31813",
-    "CVE-2022-30556",
+    "CVE-2022-30522",
     "CVE-2022-26377",
-    "CVE-2022-30522"
+    "CVE-2022-28615",
+    "CVE-2022-30556",
+    "CVE-2022-31813"
   ],
   "published": "2022-06-28T15:26:07Z",
-  "modified": "2026-11-29T18:57:12Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- CVE-2022-30522: mod_sed: limit memory usage\n- CVE-2022-26377: mod_proxy_ajp: fix HTTP request smuggling\n- CVE-2022-28615: fix possible out-of-bounds read in ap_strcmp_match()\n- CVE-2022-30556: mod_lua: fix r:wsread() to not return length that point past the end\n  of the storage allocated for the buffer\n- CVE-2022-31813: mod_proxy: preserve original request headers so an upstream knows what\n  the original request hostname was, and so send X-Forwarded-* headers correctly\n",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/centos8.4-els/CLSA-2022-1656429967.html",
+      "url": "https://errata.tuxcare.com/els_os/centos8.4els/CLSA-2022-1656429967.html",
       "type": "ADVISORY"
     },
     {

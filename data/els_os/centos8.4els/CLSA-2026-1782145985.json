@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1782145985",
-  "summary": "kernel: Fix of 62 CVEs",
+  "summary": "kernel: Fix of 60 CVEs",
   "affected": [
     {
       "package": {
@@ -506,7 +506,7 @@
     "CVE-2026-31685"
   ],
   "published": "2026-07-07T11:29:05Z",
-  "modified": "2026-07-07T11:29:05Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- libceph: prevent potential out-of-bounds reads in handle_auth_done() {CVE-2026-22984}\n- drm/i915: Fix NULL ptr deref by checking new_crtc_state {CVE-2023-53833}\n- netfilter: nf_tables: release flowtable after rcu grace period on error {CVE-2026-23392}\n- wifi: brcmfmac: validate bsscfg indices in IF events {CVE-2026-43110}\n- xfrm: hold dev ref until after transport_finish NF_HOOK {CVE-2026-31663}\n- mm: blk-cgroup: fix use-after-free in cgwb_release_workfn() {CVE-2026-31586}\n- scsi: sg: Do not sleep in atomic context {CVE-2025-40259}\n- Bluetooth: L2CAP: Fix use-after-free in l2cap_disconnect_{req,rsp} {CVE-2023-53827}\n- drm/i915/gem: add missing boundary check in vm_access {CVE-2023-28410}\n- ASoC: SOF: debug: Fix potential buffer overflow by snprintf() {CVE-2022-50051}\n- tipc: fix use-after-free Read in tipc_named_reinit {CVE-2022-49696}\n- wifi: mac8021: fix possible oob access in ieee80211_get_rate_duration {CVE-2022-49022}\n- ethtool: do not perform operations on net devices being unregistered {CVE-2021-47517}\n- cxgb4: avoid accessing registers when clearing filters {CVE-2021-47138}\n- bpf: Fix ringbuf helper function compatibility {CVE-2021-34866}\n- HID: wacom: fix out-of-bounds read in wacom_intuos_bt_irq {CVE-2026-43051}\n- Bluetooth: SCO: Fix use-after-free in sco_recv_frame() due to missing sock_hold {CVE-2026-31408}\n- net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check {CVE-2026-23448}\n- nbd: defer config unlock in nbd_genl_connect {CVE-2025-68366}\n- asix: fix uninit-value in asix_mdio_read() {CVE-2021-47101}\n- kyber: fix out of bounds access when preempted {CVE-2021-46984}\n- can: bcm: add locking for bcm_op runtime updates {CVE-2025-38004}\n- tls: separate no-async decryption request handling from async {CVE-2024-58240}\n- ftrace: Also allocate and copy hash for reading of filter files {CVE-2025-39689}\n- Make filldir[64]() verify the directory entry filename is valid {CVE-2019-10220}\n- scsi: qla2xxx: Fix bsg_done() causing double free {CVE-2025-71238}\n- team: fix check for port enabled in team_queue_override_port_prio_changed() {CVE-2025-71091}\n- bonding: limit BOND_MODE_8023AD to Ethernet devices {CVE-2026-23099}\n- Bluetooth: btusb: revert use of devm_kzalloc in btusb {CVE-2025-71082}\n- proc/vmcore: fix clearing user buffer by properly using clear_user() {CVE-2021-47566}\n- nfsd: fix use-after-free due to delegation race {CVE-2021-47506}\n- drm: bridge/panel: Cleanup connector on bridge detach {CVE-2021-47063}\n- usb: class: cdc-wdm: fix reordering issue in read code path {CVE-2026-43427}\n- nfsd: fix heap overflow in NFSv4.0 LOCK replay cache {CVE-2026-31402}\n- ext4: convert inline data to extents when truncate exceeds inline size {CVE-2026-31452}\n- wifi: mac80211: check tdls flag in ieee80211_tdls_oper {CVE-2026-43052}\n- netfilter: nfnetlink_osf: avoid OOB read {CVE-2023-39189}\n- crypto: asymmetric_keys - prevent overflow in asymmetric_key_generate_id {CVE-2025-68724}\n- ALSA: 6fire: fix use-after-free on disconnect {CVE-2026-31581}\n- Bluetooth: btintel: serialize btintel_hw_error() with hci_req_sync_lock {CVE-2026-31500}\n- drm/amdgpu: Fix use-after-free race in VM acquire {CVE-2026-43370}\n- net: use dst_dev_rcu() in sk_setup_caps() {CVE-2025-40170}\n- wifi: brcmfmac: Fix potential stack-out-of-bounds in brcmf_c_preinit_dcmds() {CVE-2022-50258}\n- x86/fpu: Invalidate FPU state after a failed XRSTOR from a user buffer {CVE-2021-47226}\n- kvm: LAPIC: Restore guard to prevent illegal APIC register access {CVE-2021-47255}\n- tunnels: fix kasan splat when generating ipv4 pmtu error {CVE-2023-53600}\n- macvlan: fix error recovery in macvlan_common_newlink() {CVE-2026-23209}\n- ALSA: aloop: Fix racy access at PCM trigger {CVE-2026-23191}\n- RDMA/cxgb4: Do not dma memory off of the stack {CVE-2019-17075}\n- netfilter: nf_conntrack_helper: pass helper to expect cleanup {CVE-2026-43027}\n- KVM: nVMX: unconditionally cancel preemption timer in free_nested (CVE-2019-7221) {CVE-2019-7221}\n- RDMA/umad: Reject negative data_len in ib_umad_write {CVE-2026-23243}\n- netfilter: nf_conntrack_h323: check for zero length in DecodeQ931() {CVE-2026-23455}\n- can: raw: fix ro->uniq use-after-free in raw_rcv() {CVE-2026-31532}\n- can: af_can: export can_sock_destruct()\n- kvm: avoid speculation-based attacks from out-of-range memslot accesses {CVE-2021-47277}\n- Bluetooth: MGMT: validate LTK enc_size on load {CVE-2026-43020}\n- media: dvb-net: fix OOB access in ULE extension header tables {CVE-2026-31405}\n- netfilter: xt_tcpmss: check remaining length before reading optlen {CVE-2026-43190}\n- netfilter: ip6t_eui64: reject invalid MAC header for all packets {CVE-2026-31685}",
   "references": [
     {
@@ -567,10 +567,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-47566",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3640",
       "type": "ADVISORY"
     },
     {
@@ -671,10 +667,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23392",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23397",
       "type": "ADVISORY"
     },
     {

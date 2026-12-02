@@ -350,7 +350,7 @@
     "CVE-2026-80274"
   ],
   "published": "2026-09-21T15:13:49Z",
-  "modified": "2026-09-21T15:13:49Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- CVE-2026-19666: clear the NOQNAME proof alias on the DNS64 filter64 path in\n  query_find(), so query_addnoqnameproof() no longer dereferences the rdataset\n  that query_filter64() had already returned to the message rdataset pool\n- CVE-2026-19667: reject negative cache records that do not fit in a\n  dns_rdata_t; a record filling the 64 KiB assembly buffer exactly was stored\n  with a 16-bit-truncated length of zero and every later reader of it aborted\n- CVE-2026-80274: record the denial type (NSEC or NSEC3) alongside the NOQNAME\n  proof owner so that isc__rdatalist_addnoqname() caches and serves the same\n  denial record the validator accepted",
   "references": [
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1645466518",
-  "summary": "Fix of CVE: CVE-2021-20284, CVE-2021-20197, CVE-2021-42574, CVE-2021-3487, CVE-2020-35448",
+  "summary": "Fix of CVE: Fix of 4 CVEs",
   "affected": [
     {
       "package": {
@@ -45,18 +45,18 @@
     }
   ],
   "upstream": [
-    "CVE-2021-20284",
-    "CVE-2021-20197",
     "CVE-2021-42574",
+    "CVE-2021-20284",
+    "CVE-2020-35448",
     "CVE-2021-3487",
-    "CVE-2020-35448"
+    "CVE-2021-20197"
   ],
   "published": "2022-02-21T18:01:58Z",
-  "modified": "2026-11-29T18:57:12Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- CVE-2021-42574: Developer environment: Unicode's bidirectional (BiDi) override characters can cause trojan source attacks (#2009172)\n- CVE-2021-20284: Heap-based buffer overflow in _bfd_elf_slurp_secondary_reloc_section in elf.c (#1961526)\n- CVE-2020-35448: Heap-based buffer overflow in bfd_getl_signed_32() in libbfd.c (#1953659)\n- CVE-2021-3487: Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read_section() (#1947134)\n- CVE-2021-20197: Race window allows users to own arbitrary files (#1920642)",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/centos8.4-els/CLSA-2022-1645466518.html",
+      "url": "https://errata.tuxcare.com/els_os/centos8.4els/CLSA-2022-1645466518.html",
       "type": "ADVISORY"
     },
     {

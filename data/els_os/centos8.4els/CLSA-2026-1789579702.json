@@ -48,7 +48,7 @@
     "CVE-2026-70456"
   ],
   "published": "2026-09-16T17:28:33Z",
-  "modified": "2026-09-16T17:28:33Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- CVE-2026-70456: heap out-of-bounds write in the daemon read_args() because the\n  post-dot argv growth path (glob_expand()/glob_match()) reserved room only for\n  the entry being added, so a request line landing argc on exactly maxargs made\n  the trailing argv[argc] = NULL an 8-byte write one slot past the allocation;\n  the +1 slot is now ensured before the store",
   "references": [
     {

@@ -114,7 +114,7 @@
     "CVE-2026-42014"
   ],
   "published": "2026-06-02T08:36:15Z",
-  "modified": "2026-06-02T08:36:15Z",
+  "modified": "2026-12-01T22:55:45Z",
   "details": "- CVE-2026-33846: fix heap buffer overflow in DTLS handshake fragment\n  reassembly by validating message-length consistency and bounding the\n  fragment write against the destination buffer capacity\n- CVE-2026-42009: fix undefined behaviour in DTLS packet ordering by making\n  the handshake_compare qsort comparator return 0 for equal sequence numbers\n- CVE-2026-42011: fix name constraints bypass by no longer short-circuiting\n  the intersection of an empty permitted set, so later permitted constraints\n  are still enforced\n- CVE-2026-42012: fix certificate verification bypass by making URI and SRV\n  subjectAltName entries preclude the legacy CN fallback hostname check\n- CVE-2026-42013: fix certificate verification bypass by preventing CN and\n  DN-email fallback when a subjectAltName entry is oversized\n- CVE-2026-5260: fix heap overread in RSA key exchange by rejecting a\n  ciphertext whose size does not match the RSA modulus\n- CVE-2026-42014: fix use-after-free and leak in gnutls_pkcs11_token_set_pin\n  when changing the security officer PIN",
   "references": [
     {

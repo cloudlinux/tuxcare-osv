@@ -110,7 +110,7 @@
     "CVE-2026-82209"
   ],
   "published": "2026-09-20T10:26:40Z",
-  "modified": "2026-09-20T10:26:40Z",
+  "modified": "2026-12-01T22:55:45Z",
   "details": "- CVE-2026-18924: use-after-free in the cleanup of HTTP/2 server push\n  transfers, because a pushed transfer did not inherit the parent handle's\n  share and could therefore outlive a shared connection\n- CVE-2026-80230: public key pinning was not enforced when the server\n  presented no certificate and both peer and host verification were\n  disabled, so an unauthenticated connection succeeded where it should have\n  been rejected\n- CVE-2026-82209: a cookie whose Domain attribute exactly matched a public\n  suffix was stored with wildcard domain scope instead of being coerced to\n  host-only, so it was sent to arbitrary sibling subdomains under that\n  public suffix",
   "references": [
     {

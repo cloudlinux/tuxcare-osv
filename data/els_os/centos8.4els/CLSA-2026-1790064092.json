@@ -68,7 +68,7 @@
     "CVE-2026-66046"
   ],
   "published": "2026-09-22T08:01:44Z",
-  "modified": "2026-09-22T08:01:44Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- CVE-2026-66046: resolve quadratic runtime in storeAtts() by migrating the\n  per-attribute isCdata lookup from a linear scan of elementType->defaultAtts\n  to a hash table lookup in elementType->defaultAttsNames, and carry the index\n  of an attribute's first declaration through dtdCopy() so that parsers created\n  by XML_ExternalEntityParserCreate resolve attributes the same way",
   "references": [
     {

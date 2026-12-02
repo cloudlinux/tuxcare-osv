@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1786435880",
-  "summary": "kernel: Fix of 9 CVEs",
+  "summary": "kernel: Fix of 10 CVEs",
   "affected": [
     {
       "package": {
@@ -457,7 +457,7 @@
     "CVE-2022-49667"
   ],
   "published": "2026-08-11T08:11:39Z",
-  "modified": "2026-11-29T18:57:12Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- KVM: x86: Check for invalid/obsolete root *after* making MMU pages available {CVE-2026-64561}\n- dm cache: fix null-deref with concurrent writes in passthrough mode {CVE-2026-53064}\n- wifi: rtlwifi: pci: fix possible use-after-free caused by unfinished irq_prepare_bcn_tasklet {CVE-2026-53112}\n- RDMA/siw: Fix a use after free in siw_alloc_mr {CVE-2021-47012}\n- ipv6: prevent possible UaF in addrconf_permanent_addr() {CVE-2026-43339}\n- netfilter: nf_conntrack_h323: fix OOB read in decode_choice() {CVE-2026-43233}\n- Bluetooth: SMP: force responder MITM requirements before building the pairing response {CVE-2026-43334}\n- arp: use RCU protection in arp_xmit() {CVE-2025-21762}\n- vsock: fix buffer size clamping order {CVE-2026-46234}\n- net: bonding: fix use-after-free after 802.3ad slave unbind {CVE-2022-49667}",
   "references": [
     {
@@ -470,6 +470,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-49667",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-21762",
       "type": "ADVISORY"
     },
     {
@@ -498,10 +502,6 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64561",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-21762",
       "type": "ADVISORY"
     }
   ]

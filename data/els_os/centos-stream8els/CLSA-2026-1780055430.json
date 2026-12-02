@@ -90,7 +90,7 @@
     "CVE-2026-42959"
   ],
   "published": "2026-05-29T11:50:34Z",
-  "modified": "2026-11-29T18:58:02Z",
+  "modified": "2026-12-01T22:55:45Z",
   "details": "- CVE-2026-42944: fix heap overflow when a query contains multiple NSID\n  or PADDING EDNS options; only emit each option once per query via\n  nsid_seen / padding_seen guards (COOKIE handler does not exist in 1.16.2)\n- CVE-2026-41292: cap parsed incoming EDNS options at 100 per query so\n  a flood of options cannot hold a resolver worker thread\n- CVE-2026-42959: fix DNSSEC-validation crash in val_fill_reply() by\n  using chase->ns_numrrsets instead of the wrong orig->ns_numrrsets\n  when computing the chase rrsets offset",
   "references": [
     {

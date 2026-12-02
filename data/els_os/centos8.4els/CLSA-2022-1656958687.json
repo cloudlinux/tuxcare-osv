@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1656958687",
-  "summary": "Fixed CVE-2022-31813 in httpd-39.module_el8.4.0+2066+54659116.1.tuxcare.els8",
+  "summary": "httpd: Fix of CVE-2020-13950",
   "affected": [
     {
       "package": {
@@ -185,14 +185,15 @@
     }
   ],
   "upstream": [
+    "CVE-2020-13950",
     "CVE-2022-31813"
   ],
   "published": "2022-07-04T18:18:07Z",
-  "modified": "2026-11-29T18:57:12Z",
+  "modified": "2026-12-01T23:35:15Z",
   "details": "- ELS-190: Fix undefined reference to PROXY_SHOULD_PING_100_CONTINUE in\n  ap_proxy_create_hdrbrgd that occured in httpd-2.4.37-CVE-2022-31813.patch.",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/centos8.4-els/CLSA-2022-1656958687.html",
+      "url": "https://errata.tuxcare.com/els_os/centos8.4els/CLSA-2022-1656958687.html",
       "type": "ADVISORY"
     },
     {
