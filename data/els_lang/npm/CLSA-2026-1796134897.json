@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796134897",
+  "modified": "2026-12-02T21:43:34Z",
+  "published": "2026-12-01T15:21:38Z",
+  "summary": "TuxCare security update for mysql2 (1 CVE)",
+  "details": "TuxCare rebuilt mysql2 to address 1 CVE. Fixed in 3.22.3-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-139877"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "mysql2",
+        "purl": "pkg:npm/mysql2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.22.3-tuxcare.0"
+            },
+            {
+              "fixed": "3.22.3-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.22.3",
+        "3.22.3-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.22.3",
+          "fixed_version": "3.22.3-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796185093",
+  "modified": "2026-12-02T21:43:34Z",
+  "published": "2026-12-02T05:18:14Z",
+  "summary": "TuxCare security update for urllib3 (2 CVEs)",
+  "details": "TuxCare rebuilt urllib3 to address 2 CVEs. Fixed in 1.25.11.post9+tuxcare.",
+  "upstream": [
+    "CVE-2026-44432",
+    "CVE-2026-97688"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:PyPI",
+        "name": "urllib3",
+        "purl": "pkg:pypi/urllib3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.25.11.post0"
+            },
+            {
+              "fixed": "1.25.11.post9+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.25.11",
+        "1.25.11.post2+tuxcare",
+        "1.25.11.post3+tuxcare",
+        "1.25.11.post4+tuxcare",
+        "1.25.11.post5+tuxcare",
+        "1.25.11.post6+tuxcare",
+        "1.25.11.post7+tuxcare",
+        "1.25.11.post8+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.25.11",
+          "fixed_version": "1.25.11.post9+tuxcare"
+        }
+      }
+    }
+  ]
+}

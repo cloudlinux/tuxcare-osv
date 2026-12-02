@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796200797",
+  "modified": "2026-12-02T21:43:34Z",
+  "published": "2026-12-02T09:39:58Z",
+  "summary": "TuxCare security update for cakephp/cakephp (1 CVE)",
+  "details": "TuxCare rebuilt cakephp/cakephp to address 1 CVE. Fixed in 5.2.15-p1+tuxcare.",
+  "upstream": [
+    "CVE-2026-119417"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "cakephp/cakephp",
+        "purl": "pkg:composer/cakephp/cakephp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.15"
+            },
+            {
+              "fixed": "5.2.15-p1+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.2.15"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.2.15",
+          "fixed_version": "5.2.15-p1+tuxcare"
+        }
+      }
+    }
+  ]
+}

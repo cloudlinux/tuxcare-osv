@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796203920",
+  "modified": "2026-12-02T21:43:34Z",
+  "published": "2026-12-02T10:32:00Z",
+  "summary": "TuxCare security update for devalue (1 CVE)",
+  "details": "TuxCare rebuilt devalue to address 1 CVE. Fixed in 5.9.1-tuxcare.3.",
+  "upstream": [
+    "GHSA-4q55-j62x-fr9h"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "devalue",
+        "purl": "pkg:npm/devalue"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.9.1-tuxcare.0"
+            },
+            {
+              "fixed": "5.9.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.9.1",
+        "5.9.1-tuxcare.1",
+        "5.9.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.9.1",
+          "fixed_version": "5.9.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
