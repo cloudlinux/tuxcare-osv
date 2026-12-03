@@ -387,9 +387,9 @@
   "upstream": [
     "CVE-2026-107890"
   ],
-  "published": "2026-11-02T14:52:42Z",
-  "modified": "2026-11-02T14:52:42Z",
-  "details": "   * SECURITY UPDATE: cupsd kept unnamed IPP group separators in job creation\n     requests, so later strlen()/strcmp() on their NULL names crashed the\n     scheduler\n     - debian/patches/CVE-2026-107890.patch: Delete unnamed (separator)\n       attributes from job attributes in add_job() and in add_job_subscriptions()\n       cleanup\n     - CVE-2026-107890",
+  "published": "2026-11-02T14:52:34Z",
+  "modified": "2026-11-02T14:53:10Z",
+  "details": "* SECURITY UPDATE: cupsd kept unnamed IPP group separators in job creation\n     requests, so later strlen()/strcmp() on their NULL names crashed the\n     scheduler\n     - debian/patches/CVE-2026-107890.patch: Delete unnamed (separator)\n       attributes from job attributes in add_job() and in add_job_subscriptions()\n       cleanup\n     - CVE-2026-107890",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1793631152.html",

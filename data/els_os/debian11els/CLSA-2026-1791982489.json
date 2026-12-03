@@ -448,9 +448,9 @@
     "CVE-2026-18917",
     "CVE-2026-63622"
   ],
-  "published": "2026-10-14T12:55:01Z",
-  "modified": "2026-10-14T12:55:01Z",
-  "details": "   * SECURITY UPDATE: integer overflow in the virNodeGetFreePages RPC handler\n     - debian/patches/CVE-2026-18917.patch: check for multiplication\n       overflow in remoteDispatchNodeGetFreePages()\n     - CVE-2026-18917\n   * SECURITY UPDATE: virFileChownFiles() follows symlinks\n     - debian/patches/CVE-2026-63622.patch: use lstat() and lchown() in\n       virFileChownFiles() so symlinks are not followed\n     - CVE-2026-63622\n   * debian/patches/tests-virnetsockettest-skip-ssh-as-root.patch: skip\n     virnetsockettest SSH cases when the test suite runs as root",
+  "published": "2026-10-14T12:54:50Z",
+  "modified": "2026-10-14T12:56:37Z",
+  "details": "* SECURITY UPDATE: integer overflow in the virNodeGetFreePages RPC handler\n     - debian/patches/CVE-2026-18917.patch: check for multiplication\n       overflow in remoteDispatchNodeGetFreePages()\n     - CVE-2026-18917\n   * SECURITY UPDATE: virFileChownFiles() follows symlinks\n     - debian/patches/CVE-2026-63622.patch: use lstat() and lchown() in\n       virFileChownFiles() so symlinks are not followed\n     - CVE-2026-63622\n   * debian/patches/tests-virnetsockettest-skip-ssh-as-root.patch: skip\n     virnetsockettest SSH cases when the test suite runs as root",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1791982489.html",

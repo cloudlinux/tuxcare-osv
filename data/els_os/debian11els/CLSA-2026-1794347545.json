@@ -1289,9 +1289,9 @@
     "CVE-2026-45133",
     "CVE-2026-45304"
   ],
-  "published": "2026-11-10T21:52:39Z",
-  "modified": "2026-11-10T21:52:39Z",
-  "details": "   * SECURITY UPDATE: Yaml stack exhaustion via unbounded nesting\n     - debian/patches/CVE-2026-45133.patch: Yaml stack exhaustion via unbounded nesting\n     - CVE-2026-45133\n   * SECURITY UPDATE: Yaml billion laughs via collection alias expansion\n     - debian/patches/CVE-2026-45304.patch: Yaml billion laughs via collection alias expansion\n     - CVE-2026-45304\n   * SECURITY UPDATE: Yaml stack exhaustion in the inline lexer\n     - debian/patches/CVE-2026-109413.patch: Yaml stack exhaustion in the inline lexer\n     - CVE-2026-109413\n   * The YAML parser now rejects documents nested deeper than 128 levels or\n     resolving more than 128 collection aliases; both limits can be raised\n     via new Yaml::parse()/Yaml::parseFile()/Parser::__construct() arguments",
+  "published": "2026-11-10T21:52:27Z",
+  "modified": "2026-11-10T21:54:17Z",
+  "details": "* SECURITY UPDATE: Yaml stack exhaustion via unbounded nesting\n     - debian/patches/CVE-2026-45133.patch: Yaml stack exhaustion via unbounded nesting\n     - CVE-2026-45133\n   * SECURITY UPDATE: Yaml billion laughs via collection alias expansion\n     - debian/patches/CVE-2026-45304.patch: Yaml billion laughs via collection alias expansion\n     - CVE-2026-45304\n   * SECURITY UPDATE: Yaml stack exhaustion in the inline lexer\n     - debian/patches/CVE-2026-109413.patch: Yaml stack exhaustion in the inline lexer\n     - CVE-2026-109413\n   * The YAML parser now rejects documents nested deeper than 128 levels or\n     resolving more than 128 collection aliases; both limits can be raised\n     via new Yaml::parse()/Yaml::parseFile()/Parser::__construct() arguments",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1794347545.html",

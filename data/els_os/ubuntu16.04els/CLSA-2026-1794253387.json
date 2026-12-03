@@ -167,9 +167,9 @@
   "upstream": [
     "CVE-2026-92388"
   ],
-  "published": "2026-11-09T19:43:19Z",
-  "modified": "2026-11-09T19:43:19Z",
-  "details": "   * SECURITY UPDATE: FTP wildcard write callback mixup\n     - debian/patches/CVE-2026-92388.patch: stop overwriting the\n       application's write callback and write data with the internal FTP\n       list parser during a wildcard transfer; route listing data to the\n       parser from Curl_client_chop_write() in lib/sendf.c instead, so a\n       failed wildcard LIST no longer leaves the handle pointing at the\n       parser (lib/ftp.c, lib/ftp.h, lib/ftplistparser.c,\n       lib/ftplistparser.h, lib/sendf.c).\n     - CVE-2026-92388",
+  "published": "2026-11-09T19:43:09Z",
+  "modified": "2026-11-09T19:43:41Z",
+  "details": "* SECURITY UPDATE: FTP wildcard write callback mixup\n     - debian/patches/CVE-2026-92388.patch: stop overwriting the\n       application's write callback and write data with the internal FTP\n       list parser during a wildcard transfer; route listing data to the\n       parser from Curl_client_chop_write() in lib/sendf.c instead, so a\n       failed wildcard LIST no longer leaves the handle pointing at the\n       parser (lib/ftp.c, lib/ftp.h, lib/ftplistparser.c,\n       lib/ftplistparser.h, lib/sendf.c).\n     - CVE-2026-92388",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1794253387.html",

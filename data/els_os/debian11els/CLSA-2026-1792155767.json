@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792155767",
-  "summary": "Fix CVE(s): CVE-2026-19553",
+  "summary": "Fix CVE(s): Fix of CVE-2026-19553",
   "affected": [
     {
       "package": {
@@ -267,8 +267,8 @@
   "upstream": [
     "CVE-2026-19553"
   ],
-  "published": "2026-10-16T13:02:58Z",
-  "modified": "2026-10-16T13:02:58Z",
+  "published": "2026-10-16T13:02:48Z",
+  "modified": "2026-10-16T13:03:55Z",
   "details": "   * SECURITY UPDATE: Hostname verification bypass in SSLContext.wrap_bio()\n     - debian/patches/CVE-2026-19553.patch: validate the server_side,\n       server_hostname and session arguments of SSLContext.wrap_bio() like\n       wrap_socket() does, and emit a DeprecationWarning when check_hostname\n       is enabled but no server_hostname is given, instead of silently\n       skipping certificate hostname verification (backport of the upstream\n       3.10 fix)\n     - CVE-2026-19553\n   * debian/rules: disable PGO on armel; its profile test run exceeds\n     the build time limit",
   "references": [
     {

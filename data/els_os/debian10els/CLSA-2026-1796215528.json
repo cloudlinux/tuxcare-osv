@@ -153,7 +153,7 @@
     "CVE-2026-42009"
   ],
   "published": "2026-12-02T12:45:29Z",
-  "modified": "2026-12-02T12:45:29Z",
+  "modified": "2026-12-02T12:46:22Z",
   "details": "* SECURITY UPDATE: double free exporting SAN otherName\n     - debian/patches/CVE-2025-32988.patch: double free exporting SAN otherName\n     - CVE-2025-32988\n   * SECURITY UPDATE: certtool template heap overrun\n     - debian/patches/CVE-2025-32990.patch: certtool template heap overrun\n     - CVE-2025-32990\n   * SECURITY UPDATE: case-sensitive nameConstraints bypass\n     - debian/patches/CVE-2026-3833.patch: case-sensitive nameConstraints bypass\n     - CVE-2026-3833\n   * SECURITY UPDATE: DTLS fragment reassembly underflow\n     - debian/patches/CVE-2026-33845.patch: DTLS fragment reassembly underflow\n     - CVE-2026-33845\n   * SECURITY UPDATE: DTLS reassembly heap overwrite\n     - debian/patches/CVE-2026-33846.patch: check fragment length\n       consistency in DTLS reassembly\n     - CVE-2026-33846\n   * SECURITY UPDATE: DTLS duplicate sequence reordering\n     - debian/patches/CVE-2026-42009.patch: DTLS duplicate sequence reordering\n     - CVE-2026-42009\n   * debian/patches/Extend-test-cert-to-2049-05-27.patch: fix x509sign-verify\n     test failure caused by an expired test certificate\n     (upstream a27b914a6)\n   * debian/rules: skip the test suite on armel. Buster's armel softhsm2 is\n     built without large file support, so its token directory cannot be read\n     on build nodes whose filesystem returns 64-bit inode numbers, and all\n     PKCS#11 tests fail at token initialisation, with or without these patches",
   "references": [
     {

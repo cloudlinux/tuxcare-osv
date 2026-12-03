@@ -587,9 +587,9 @@
   "upstream": [
     "CVE-2026-15176"
   ],
-  "published": "2026-10-23T15:11:53Z",
-  "modified": "2026-10-23T15:11:53Z",
-  "details": "   * SECURITY UPDATE: buffer overflow in URI to path mapping with alias after\n     a rewrite\n     - debian/patches/CVE-2026-15176.patch: also reject URI to path mapping\n       in ngx_http_map_uri_to_path() when r->uri_changed is set, so a URI\n       rewritten inside an \"alias\" location can no longer be mapped while it\n       is shorter than the location prefix and underflow the computed path\n       length\n     - CVE-2026-15176",
+  "published": "2026-10-23T15:11:43Z",
+  "modified": "2026-10-23T15:13:48Z",
+  "details": "* SECURITY UPDATE: buffer overflow in URI to path mapping with alias after\n     a rewrite\n     - debian/patches/CVE-2026-15176.patch: also reject URI to path mapping\n       in ngx_http_map_uri_to_path() when r->uri_changed is set, so a URI\n       rewritten inside an \"alias\" location can no longer be mapped while it\n       is shorter than the location prefix and underflow the computed path\n       length\n     - CVE-2026-15176",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1792768301.html",

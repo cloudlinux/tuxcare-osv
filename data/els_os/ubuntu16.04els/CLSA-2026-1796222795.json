@@ -248,7 +248,7 @@
     "CVE-2026-1299"
   ],
   "published": "2026-12-02T14:46:35Z",
-  "modified": "2026-12-02T14:46:35Z",
+  "modified": "2026-12-02T14:47:09Z",
   "details": "* SECURITY UPDATE: header injection through email.generator\n     - debian/patches/CVE-2026-1299.patch: verify the folded headers in\n       Generator and BytesGenerator in Lib/email/generator.py and raise the\n       new email.errors.HeaderWriteError (Policy.verify_generated_headers,\n       default True), as upstream. Headers that the 3.5 folder breaks\n       without folding whitespace (long or non-ASCII parameters such as\n       attachment filenames, long words) now raise HeaderWriteError\n       instead of being written corrupt.\n     - CVE-2026-1299",
   "references": [
     {

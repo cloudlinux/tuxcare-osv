@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791459583",
-  "summary": "Fix CVE(s): CVE-2026-56367",
+  "summary": "Fix CVE(s): Fix of CVE-2026-56367",
   "affected": [
     {
       "package": {
@@ -427,8 +427,8 @@
   "upstream": [
     "CVE-2026-56367"
   ],
-  "published": "2026-10-08T11:39:56Z",
-  "modified": "2026-10-08T11:39:56Z",
+  "published": "2026-10-08T11:39:45Z",
+  "modified": "2026-10-08T11:40:43Z",
   "details": "   * SECURITY UPDATE: heap out-of-bounds read in the PSD/PSB decoder\n     - debian/patches/CVE-2026-56367.patch: check image->rows *\n       psd_info->channels for integer overflow with\n       HeapOverflowSanityCheckGetSize() before ReadPSDRLEOffsets() allocates\n       the RLE offsets array in ReadPSDMergedImage() in coders/psd.c, and\n       raise MemoryAllocationFailed when that product wraps\n     - CVE-2026-56367",
   "references": [
     {

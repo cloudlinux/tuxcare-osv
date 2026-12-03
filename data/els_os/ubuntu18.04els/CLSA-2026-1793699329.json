@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793699329",
-  "summary": "Fix of 16 CVEs",
+  "summary": "ruby: Fix of 16 CVEs",
   "affected": [
     {
       "package": {
@@ -87,8 +87,8 @@
   "upstream": [
     "CVE-2024-27281"
   ],
-  "published": "2026-11-03T09:49:08Z",
-  "modified": "2026-11-03T09:49:08Z",
+  "published": "2026-11-03T09:48:51Z",
+  "modified": "2026-11-03T09:49:39Z",
   "details": "   * SECURITY UPDATE: code execution via unsafe deserialization of the\n     .rdoc_options YAML file and the marshaled ri cache\n     - debian/patches/CVE-2024-27281.patch: use YAML.safe_load for\n       .rdoc_options and a Marshal filter for the ri cache in\n       lib/rdoc/rdoc.rb and lib/rdoc/store.rb\n     - CVE-2024-27281",
   "references": [
     {

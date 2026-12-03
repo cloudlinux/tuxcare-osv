@@ -228,9 +228,9 @@
     "CVE-2026-114583",
     "CVE-2026-19552"
   ],
-  "published": "2026-11-24T05:42:30Z",
-  "modified": "2026-11-24T05:42:30Z",
-  "details": "   * SECURITY UPDATE: ssl.get_server_certificate() did not check the\n     certificate hostname when ca_certs was given\n     - debian/patches/CVE-2026-19552.patch: enable check_hostname and pass\n       the host as server_hostname when ca_certs is given in Lib/ssl.py,\n       add regression test\n     - CVE-2026-19552\n   * SECURITY UPDATE: tarfile tar_filter bypass via link members replacing\n     the destination directory\n     - debian/patches/CVE-2026-114583.patch: reject hard and symbolic link\n       members whose name refers to the destination directory in both the\n       tar and data filters in Lib/tarfile.py, add regression test\n     - CVE-2026-114583",
+  "published": "2026-11-24T05:42:19Z",
+  "modified": "2026-11-24T05:43:11Z",
+  "details": "* SECURITY UPDATE: ssl.get_server_certificate() did not check the\n     certificate hostname when ca_certs was given\n     - debian/patches/CVE-2026-19552.patch: enable check_hostname and pass\n       the host as server_hostname when ca_certs is given in Lib/ssl.py,\n       add regression test\n     - CVE-2026-19552\n   * SECURITY UPDATE: tarfile tar_filter bypass via link members replacing\n     the destination directory\n     - debian/patches/CVE-2026-114583.patch: reject hard and symbolic link\n       members whose name refers to the destination directory in both the\n       tar and data filters in Lib/tarfile.py, add regression test\n     - CVE-2026-114583",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1795498937.html",

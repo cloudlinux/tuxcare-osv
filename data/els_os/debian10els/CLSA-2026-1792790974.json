@@ -27,9 +27,9 @@
   "upstream": [
     "CVE-2026-104715"
   ],
-  "published": "2026-10-23T21:29:45Z",
-  "modified": "2026-10-23T21:29:45Z",
-  "details": "   * SECURITY UPDATE: mount option injection via credentials file values\n     - debian/patches/CVE-2026-104715.patch: in mount.cifs.c, reject\n       username= and domain= values from a credentials file, and the USER\n       environment variable or passwd login name, that contain an option\n       delimiter (comma, equals, CR or LF) before they are assembled into\n       the kernel mount option string.\n     - CVE-2026-104715",
+  "published": "2026-10-23T21:29:36Z",
+  "modified": "2026-10-23T21:29:57Z",
+  "details": "* SECURITY UPDATE: mount option injection via credentials file values\n     - debian/patches/CVE-2026-104715.patch: in mount.cifs.c, reject\n       username= and domain= values from a credentials file, and the USER\n       environment variable or passwd login name, that contain an option\n       delimiter (comma, equals, CR or LF) before they are assembled into\n       the kernel mount option string.\n     - CVE-2026-104715",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1792790974.html",

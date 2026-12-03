@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-119371"
   ],
-  "published": "2026-11-03T20:43:44Z",
-  "modified": "2026-11-03T20:43:44Z",
-  "details": "   * SECURITY UPDATE: stack exhaustion via deeply nested CTEs\n     - debian/patches/CVE-2026-119371.patch: count CTE expansions in\n       withExpand() and subquery/VIEW result sets in\n       sqlite3ResultSetOfSelect() against SQLITE_LIMIT_EXPR_DEPTH in\n       src/select.c, so an over-deep chain fails with \"VIEWs and/or\n       subqueries nested too deep\" instead of recursing without bound\n     - CVE-2026-119371",
+  "published": "2026-11-03T20:43:34Z",
+  "modified": "2026-11-03T20:44:08Z",
+  "details": "* SECURITY UPDATE: stack exhaustion via deeply nested CTEs\n     - debian/patches/CVE-2026-119371.patch: count CTE expansions in\n       withExpand() and subquery/VIEW result sets in\n       sqlite3ResultSetOfSelect() against SQLITE_LIMIT_EXPR_DEPTH in\n       src/select.c, so an over-deep chain fails with \"VIEWs and/or\n       subqueries nested too deep\" instead of recursing without bound\n     - CVE-2026-119371",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1793738612.html",

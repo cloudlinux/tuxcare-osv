@@ -29,9 +29,9 @@
     "CVE-2026-70457",
     "CVE-2026-53786"
   ],
-  "published": "2026-09-28T09:01:39Z",
-  "modified": "2026-09-28T09:01:39Z",
-  "details": "   * SECURITY UPDATE: --delete scope expansion by a malicious sender\n     - debian/patches/CVE-2026-53789.patch: downgrade implied-parent\n       directories to FLAG_IMPLIED_DIR on the receiver, covering synthetic and\n       legacy implied parents, so a sender cannot mark a parent as a content\n       dir and have delete_in_dir() sweep pre-existing siblings. The\n       parse_filter_file() module-dir strip that upstream bundled into the\n       same commit is not taken here: it is the CVE-2026-53786 fix per\n       upstream NEWS and ships in debian/patches/CVE-2026-53786.patch\n     - the patch's two regression tests are rewritten against this tree's shell\n       testsuite, as upstream's pytest-based ones need a harness 3.2.3 does not\n       have; debian/control gains python3 <!nocheck> in Build-Depends for them\n     - CVE-2026-53789",
+  "published": "2026-09-25T09:30:02Z",
+  "modified": "2026-09-28T09:01:50Z",
+  "details": "* SECURITY UPDATE: --delete scope expansion by a malicious sender\n     - debian/patches/CVE-2026-53789.patch: downgrade implied-parent\n       directories to FLAG_IMPLIED_DIR on the receiver, covering synthetic and\n       legacy implied parents, so a sender cannot mark a parent as a content\n       dir and have delete_in_dir() sweep pre-existing siblings. The\n       parse_filter_file() module-dir strip that upstream bundled into the\n       same commit is not taken here: it is the CVE-2026-53786 fix per\n       upstream NEWS and ships in debian/patches/CVE-2026-53786.patch\n     - the patch's two regression tests are rewritten against this tree's shell\n       testsuite, as upstream's pytest-based ones need a harness 3.2.3 does not\n       have; debian/control gains python3 <!nocheck> in Build-Depends for them\n     - CVE-2026-53789",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1790328600.html",

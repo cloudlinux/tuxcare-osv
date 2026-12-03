@@ -188,7 +188,7 @@
     "CVE-2026-89147"
   ],
   "published": "2026-12-02T12:45:42Z",
-  "modified": "2026-12-02T12:45:42Z",
+  "modified": "2026-12-02T12:46:32Z",
   "details": "* SECURITY UPDATE: denial of service via unauthenticated SMUX connection\n     - debian/patches/CVE-2026-89147.patch: make the SMUX peer handshake\n       non-blocking, drop peers that do not authenticate within 5 seconds,\n       bound unauthenticated connections and clean up the registrations\n       of peers that disconnect after a reload in\n       agent/mibgroup/smux/smux.c and agent/snmpd.c.\n     - CVE-2026-89147",
   "references": [
     {

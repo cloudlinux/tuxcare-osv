@@ -49,7 +49,7 @@
     "CVE-2019-3860"
   ],
   "published": "2026-12-02T14:50:49Z",
-  "modified": "2026-12-02T14:50:49Z",
+  "modified": "2026-12-02T14:51:25Z",
   "details": "* SECURITY UPDATE: out-of-bounds reads in replies obtained through\n     _libssh2_packet_require() and _libssh2_packet_requirev()\n     - debian/patches/CVE-2019-3859.patch: check reply lengths before parsing\n       them in src/channel.c, src/kex.c, src/session.c and src/userauth.c,\n       including the key exchange reply, the keyboard-interactive request\n       and the server host key and signature in src/hostkey.c\n     - CVE-2019-3859\n   * SECURITY UPDATE: out-of-bounds reads on SFTP packets with an empty or\n     short payload\n     - debian/patches/CVE-2019-3860.patch: make sftp_packet_require() and\n       sftp_packet_requirev() reject packets shorter than the size each\n       caller parses, and bounds-check short SFTP packets, the version\n       extensions and directory listings, in src/sftp.c\n     - CVE-2019-3860",
   "references": [
     {

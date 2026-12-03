@@ -328,9 +328,9 @@
     "CVE-2026-55480",
     "CVE-2026-61702"
   ],
-  "published": "2026-11-11T12:47:27Z",
-  "modified": "2026-11-11T12:47:27Z",
-  "details": "   * SECURITY UPDATE: symlink attack on the temporary PPD file\n     - debian/patches/CVE-2026-55480.patch: open TempDir/<n>.ppd with\n       O_EXCL|O_NOFOLLOW in scheduler/ipp.c copy_model()\n     - CVE-2026-55480\n   * SECURITY UPDATE: path traversal via attributes-natural-language\n     - debian/patches/CVE-2026-61702.patch: reject an invalid\n       attributes-natural-language value in scheduler/ipp.c\n       cupsdProcessIPPRequest() before it is used as a banner directory\n     - CVE-2026-61702",
+  "published": "2026-11-11T12:47:15Z",
+  "modified": "2026-11-11T12:47:58Z",
+  "details": "* SECURITY UPDATE: symlink attack on the temporary PPD file\n     - debian/patches/CVE-2026-55480.patch: open TempDir/<n>.ppd with\n       O_EXCL|O_NOFOLLOW in scheduler/ipp.c copy_model()\n     - CVE-2026-55480\n   * SECURITY UPDATE: path traversal via attributes-natural-language\n     - debian/patches/CVE-2026-61702.patch: reject an invalid\n       attributes-natural-language value in scheduler/ipp.c\n       cupsdProcessIPPRequest() before it is used as a banner directory\n     - CVE-2026-61702",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1794401233.html",

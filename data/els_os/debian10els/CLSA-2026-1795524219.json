@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795524219",
-  "summary": "Fix CVE(s): CVE-2026-19552",
+  "summary": "Fix CVE(s): Fix of CVE-2026-19552",
   "affected": [
     {
       "package": {
@@ -247,8 +247,8 @@
   "upstream": [
     "CVE-2026-19552"
   ],
-  "published": "2026-11-24T12:43:50Z",
-  "modified": "2026-11-24T12:43:50Z",
+  "published": "2026-11-24T12:43:41Z",
+  "modified": "2026-11-24T12:44:40Z",
   "details": "   * SECURITY UPDATE: Missing hostname check in ssl.get_server_certificate()\n     - debian/patches/CVE-2026-19552.patch: in Lib/ssl.py, enable check_hostname\n       and pass server_hostname when ca_certs is given, so the server\n       certificate must match the host. Backport of upstream commit\n       8dde46eaa6baf5f027a7234845b20d50b509624e.\n     - CVE-2026-19552",
   "references": [
     {

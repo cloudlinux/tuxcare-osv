@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791831421",
-  "summary": "Fix CVE(s): CVE-2026-80186, CVE-2026-85218",
+  "summary": "Fix CVE(s): CVE-2023-44431, CVE-2026-80186, CVE-2026-85218",
   "affected": [
     {
       "package": {
@@ -165,15 +165,20 @@
     }
   ],
   "upstream": [
+    "CVE-2023-44431",
     "CVE-2026-80186",
     "CVE-2026-85218"
   ],
-  "published": "2026-10-12T18:57:13Z",
-  "modified": "2026-10-12T18:57:13Z",
-  "details": "   * SECURITY UPDATE: stack buffer overflow parsing a remote EIR name\n     - debian/patches/CVE-2026-80186.patch: clamp the name length to\n       HCI_MAX_NAME_LENGTH in name2utf8() in src/eir.c before copying it\n       into the fixed-size stack buffer.\n     - CVE-2026-80186\n   * SECURITY UPDATE: stack buffer overflow in AVRCP ListPlayerAttributes\n     response handling\n     - debian/patches/CVE-2026-85218.patch: validate the AVRCP header and\n       params_len against the received bytes and clamp the attribute count\n       to AVRCP_ATTRIBUTE_LAST in avrcp_list_player_attributes_rsp() in\n       profiles/audio/avrcp.c.\n     - CVE-2026-85218",
+  "published": "2026-10-12T18:57:02Z",
+  "modified": "2026-12-01T15:42:09Z",
+  "details": "* SECURITY UPDATE: stack buffer overflow parsing a remote EIR name\n     - debian/patches/CVE-2026-80186.patch: clamp the name length to\n       HCI_MAX_NAME_LENGTH in name2utf8() in src/eir.c before copying it\n       into the fixed-size stack buffer.\n     - CVE-2026-80186\n   * SECURITY UPDATE: stack buffer overflow in AVRCP ListPlayerAttributes\n     response handling\n     - debian/patches/CVE-2026-85218.patch: validate the AVRCP header and\n       params_len against the received bytes and clamp the attribute count\n       to AVRCP_ATTRIBUTE_LAST in avrcp_list_player_attributes_rsp() in\n       profiles/audio/avrcp.c.\n     - CVE-2026-85218",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1791831421.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-44431",
       "type": "ADVISORY"
     },
     {

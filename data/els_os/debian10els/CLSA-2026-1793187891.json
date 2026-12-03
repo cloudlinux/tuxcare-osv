@@ -508,9 +508,9 @@
     "CVE-2026-56434",
     "CVE-2026-93479"
   ],
-  "published": "2026-11-03T18:52:52Z",
-  "modified": "2026-11-03T18:52:52Z",
-  "details": "   * SECURITY UPDATE: buffer overflow in ngx_http_script_run() and\n     ngx_stream_script_run() when script output spills into the space the\n     caller reserved\n     - debian/patches/CVE-2026-93479.patch: start the length pass at zero and\n       add the reserved size to both the buffer allocation and the result\n       length, so a copy code that writes into the reserved area can no longer\n       make the recalculated string length exceed the allocated buffer\n     - CVE-2026-93479",
+  "published": "2026-10-28T11:44:53Z",
+  "modified": "2026-11-03T18:54:30Z",
+  "details": "* SECURITY UPDATE: buffer overflow in ngx_http_script_run() and\n     ngx_stream_script_run() when script output spills into the space the\n     caller reserved\n     - debian/patches/CVE-2026-93479.patch: start the length pass at zero and\n       add the reserved size to both the buffer allocation and the result\n       length, so a copy code that writes into the reserved area can no longer\n       make the recalculated string length exceed the allocated buffer\n     - CVE-2026-93479",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1793187891.html",

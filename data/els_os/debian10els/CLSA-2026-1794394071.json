@@ -507,9 +507,9 @@
   "upstream": [
     "CVE-2026-97205"
   ],
-  "published": "2026-11-11T10:48:03Z",
-  "modified": "2026-11-11T10:48:03Z",
-  "details": "   * SECURITY UPDATE: use-after-free when the 8-bit r->main->blocked\n     counter wraps with 256 asynchronous operations pending on a request\n     - debian/patches/CVE-2026-97205.patch: limit pending operations per\n       request to NGX_HTTP_MAX_BLOCKED; perform file reads synchronously\n       or refuse the operation once the limit is reached\n     - CVE-2026-97205",
+  "published": "2026-11-11T10:47:53Z",
+  "modified": "2026-11-11T10:49:46Z",
+  "details": "* SECURITY UPDATE: use-after-free when the 8-bit r->main->blocked\n     counter wraps with 256 asynchronous operations pending on a request\n     - debian/patches/CVE-2026-97205.patch: limit pending operations per\n       request to NGX_HTTP_MAX_BLOCKED; perform file reads synchronously\n       or refuse the operation once the limit is reached\n     - CVE-2026-97205",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1794394071.html",

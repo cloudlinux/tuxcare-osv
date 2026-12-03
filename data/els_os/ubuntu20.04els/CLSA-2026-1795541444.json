@@ -148,9 +148,9 @@
     "CVE-2026-50252",
     "CVE-2026-82717"
   ],
-  "published": "2026-11-24T17:30:56Z",
-  "modified": "2026-11-24T17:30:56Z",
-  "details": "   * SECURITY UPDATE: Heap corruption when copying names from a reply\n     - debian/patches/CVE-2026-82717.patch: bound name and rdata copies by\n       the allocated size and stop on diverging name walks in rdata_copy()\n       in util/data/msgreply.c and the name helpers in util/data/dname.c;\n       hardening, the packet TTL rewrite that triggers the issue upstream is\n       not present in this version\n     - CVE-2026-82717",
+  "published": "2026-11-24T17:30:45Z",
+  "modified": "2026-11-24T17:31:22Z",
+  "details": "* SECURITY UPDATE: Heap corruption when copying names from a reply\n     - debian/patches/CVE-2026-82717.patch: bound name and rdata copies by\n       the allocated size and stop on diverging name walks in rdata_copy()\n       in util/data/msgreply.c and the name helpers in util/data/dname.c;\n       hardening, the packet TTL rewrite that triggers the issue upstream is\n       not present in this version\n     - CVE-2026-82717",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1795541444.html",

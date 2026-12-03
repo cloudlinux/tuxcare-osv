@@ -47,9 +47,9 @@
   "upstream": [
     "CVE-2026-96512"
   ],
-  "published": "2026-11-27T11:01:35Z",
-  "modified": "2026-11-27T11:01:35Z",
-  "details": "   * SECURITY UPDATE: sudoers NOTBEFORE/NOTAFTER time rules evaluated in the\n     caller's TZ\n     - debian/patches/CVE-2026-96512.patch: drop the user-supplied TZ from\n       sudo's own environment before tzset() in src/sudo.c, keeping the\n       original envp for the plugins\n     - CVE-2026-96512",
+  "published": "2026-11-27T11:01:25Z",
+  "modified": "2026-11-27T11:01:48Z",
+  "details": "* SECURITY UPDATE: sudoers NOTBEFORE/NOTAFTER time rules evaluated in the\n     caller's TZ\n     - debian/patches/CVE-2026-96512.patch: drop the user-supplied TZ from\n       sudo's own environment before tzset() in src/sudo.c, keeping the\n       original envp for the plugins\n     - CVE-2026-96512",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1795777284.html",

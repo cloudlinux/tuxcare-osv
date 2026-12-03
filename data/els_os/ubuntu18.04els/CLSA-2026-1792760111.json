@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2021-42380"
   ],
-  "published": "2026-10-23T12:55:23Z",
-  "modified": "2026-10-23T12:55:23Z",
-  "details": "   * SECURITY UPDATE: awk: use-after-realloc in evaluate() when a $N field\n     reference reallocates Fields[] while another operand still points into it\n     - debian/patches/CVE-2021-42380.patch: Read L values before evaluating R,\n       cap fsrealloc size, and rebase L.v when Fields[] moved during evaluation\n       of R\n     - debian/patches/CVE-2021-42380-tests.patch: add regression test\n     - CVE-2021-42380",
+  "published": "2026-10-23T12:55:13Z",
+  "modified": "2026-10-23T12:55:39Z",
+  "details": "* SECURITY UPDATE: awk: use-after-realloc in evaluate() when a $N field\n     reference reallocates Fields[] while another operand still points into it\n     - debian/patches/CVE-2021-42380.patch: Read L values before evaluating R,\n       cap fsrealloc size, and rebase L.v when Fields[] moved during evaluation\n       of R\n     - debian/patches/CVE-2021-42380-tests.patch: add regression test\n     - CVE-2021-42380",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1792760111.html",

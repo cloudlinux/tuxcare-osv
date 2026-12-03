@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792575875",
-  "summary": "Fix CVE(s): CVE-2026-19445",
+  "summary": "Fix CVE(s): Fix of CVE-2026-19445",
   "affected": [
     {
       "package": {
@@ -267,8 +267,8 @@
   "upstream": [
     "CVE-2026-19445"
   ],
-  "published": "2026-10-21T09:44:46Z",
-  "modified": "2026-10-21T09:44:46Z",
+  "published": "2026-10-21T09:44:37Z",
+  "modified": "2026-10-21T09:45:36Z",
   "details": "   * SECURITY UPDATE: Use-after-free in the SSL servername (SNI) callback\n     - debian/patches/CVE-2026-19445.patch: in Modules/_ssl.c, resolve the\n       SSLContext from the connection instead of the borrowed pointer\n       registered with OpenSSL, hold strong references to that context and to\n       the callback while they are in use, and unregister the callback in\n       context_dealloc(), so a client can no longer make the server call\n       through a freed SSLContext after sni_callback switched the connection\n       to another context. Backport of upstream ec44b5a3258c (gh-156293,\n       GH-158504); Py_NewRef() and Py_XNewRef() become Py_INCREF() and\n       Py_XINCREF(), which is what 3.9 provides, and the context_dealloc()\n       unregister is wrapped in this branch's HAVE_SNI guard. Includes the\n       upstream regression tests, which apply unchanged\n     - CVE-2026-19445",
   "references": [
     {

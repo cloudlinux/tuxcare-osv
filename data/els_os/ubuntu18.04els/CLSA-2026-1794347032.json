@@ -27,9 +27,9 @@
   "upstream": [
     "CVE-2025-46836"
   ],
-  "published": "2026-11-10T21:44:04Z",
-  "modified": "2026-11-10T21:44:04Z",
-  "details": "   * SECURITY UPDATE: stack-based buffer overflow in get_name()\n     - debian/patches/CVE-2025-46836.patch: bound the copy of the interface\n       name from /proc/net/dev to IFNAMSIZ-1 bytes and always NUL-terminate\n       it in get_name() in lib/interface.c\n     - CVE-2025-46836",
+  "published": "2026-11-10T21:43:53Z",
+  "modified": "2026-11-10T21:44:17Z",
+  "details": "* SECURITY UPDATE: stack-based buffer overflow in get_name()\n     - debian/patches/CVE-2025-46836.patch: bound the copy of the interface\n       name from /proc/net/dev to IFNAMSIZ-1 bytes and always NUL-terminate\n       it in get_name() in lib/interface.c\n     - CVE-2025-46836",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1794347032.html",

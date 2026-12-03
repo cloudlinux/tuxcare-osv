@@ -89,8 +89,8 @@
     "CVE-2026-107496"
   ],
   "published": "2026-12-01T20:44:04Z",
-  "modified": "2026-12-01T20:44:04Z",
-  "details": "   * SECURITY UPDATE: infinite loop generating an EC key for a group of\n     order 1\n     - debian/patches/CVE-2026-107496.patch: reject a group order <= 1 before\n       the BN_rand_range() loop in EC_KEY_generate_key() in\n       crypto/ec/ec_key.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: use-after-free / double free in PEM_X509_INFO_read_bio()\n     with a caller-supplied stack\n     - debian/patches/CVE-2026-107493.patch: on error free only the entries\n       added by this call, keeping the caller's entries, in\n       crypto/pem/pem_info.c\n     - CVE-2026-107493",
+  "modified": "2026-12-01T20:44:35Z",
+  "details": "* SECURITY UPDATE: infinite loop generating an EC key for a group of\n     order 1\n     - debian/patches/CVE-2026-107496.patch: reject a group order <= 1 before\n       the BN_rand_range() loop in EC_KEY_generate_key() in\n       crypto/ec/ec_key.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: use-after-free / double free in PEM_X509_INFO_read_bio()\n     with a caller-supplied stack\n     - debian/patches/CVE-2026-107493.patch: on error free only the entries\n       added by this call, keeping the caller's entries, in\n       crypto/pem/pem_info.c\n     - CVE-2026-107493",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1796157842.html",

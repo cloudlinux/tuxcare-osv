@@ -69,9 +69,9 @@
     "CVE-2026-6244",
     "CVE-2026-6554"
   ],
-  "published": "2026-11-03T21:45:25Z",
-  "modified": "2026-11-03T21:45:25Z",
-  "details": "   * SECURITY UPDATE: invalid opcode aborts the process in the BPF interpreter\n     - debian/patches/CVE-2026-31911.patch: reject the packet instead of\n       calling abort() on an invalid opcode in bpf/net/bpf_filter.c\n     - CVE-2026-31911\n   * SECURITY UPDATE: division by zero in the BPF interpreter\n     - debian/patches/CVE-2026-6244.patch: reject the packet on a zero\n       immediate divisor in 'div #k' and 'mod #k' in bpf/net/bpf_filter.c\n     - CVE-2026-6244\n   * SECURITY UPDATE: infinite loop on backward jumps in the BPF interpreter\n     - debian/patches/CVE-2026-6554.patch: limit backward 'ja' jumps per\n       packet and reject self-jumps in the validator in bpf/net/bpf_filter.c\n     - CVE-2026-6554",
+  "published": "2026-11-03T21:45:14Z",
+  "modified": "2026-11-03T21:45:41Z",
+  "details": "* SECURITY UPDATE: invalid opcode aborts the process in the BPF interpreter\n     - debian/patches/CVE-2026-31911.patch: reject the packet instead of\n       calling abort() on an invalid opcode in bpf/net/bpf_filter.c\n     - CVE-2026-31911\n   * SECURITY UPDATE: division by zero in the BPF interpreter\n     - debian/patches/CVE-2026-6244.patch: reject the packet on a zero\n       immediate divisor in 'div #k' and 'mod #k' in bpf/net/bpf_filter.c\n     - CVE-2026-6244\n   * SECURITY UPDATE: infinite loop on backward jumps in the BPF interpreter\n     - debian/patches/CVE-2026-6554.patch: limit backward 'ja' jumps per\n       packet and reject self-jumps in the validator in bpf/net/bpf_filter.c\n     - CVE-2026-6554",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1793742313.html",

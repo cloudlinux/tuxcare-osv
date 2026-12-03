@@ -288,9 +288,9 @@
     "CVE-2026-111760",
     "CVE-2026-114466"
   ],
-  "published": "2026-11-12T14:47:29Z",
-  "modified": "2026-11-12T14:47:29Z",
-  "details": "   * SECURITY UPDATE: fast-import export-pack-edges option allows\n     arbitrary file access\n     - debian/patches/CVE-2026-114466.patch: require\n       --allow-unsafe-features for export-pack-edges in the input stream\n     - CVE-2026-114466\n   * SECURITY UPDATE: code execution during recursive clones via\n     over-long tree paths overwriting a submodule gitfile\n     - debian/patches/CVE-2026-111760.patch: use size_t for tree-walk\n       path lengths and reject cache entries whose name length exceeds\n       INT_MAX or index.maxPathLen\n     - CVE-2026-111760",
+  "published": "2026-11-12T14:47:18Z",
+  "modified": "2026-11-12T14:47:59Z",
+  "details": "* SECURITY UPDATE: fast-import export-pack-edges option allows\n     arbitrary file access\n     - debian/patches/CVE-2026-114466.patch: require\n       --allow-unsafe-features for export-pack-edges in the input stream\n     - CVE-2026-114466\n   * SECURITY UPDATE: code execution during recursive clones via\n     over-long tree paths overwriting a submodule gitfile\n     - debian/patches/CVE-2026-111760.patch: use size_t for tree-walk\n       path lengths and reject cache entries whose name length exceeds\n       INT_MAX or index.maxPathLen\n     - CVE-2026-111760",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1794494836.html",

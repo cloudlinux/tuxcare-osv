@@ -128,9 +128,9 @@
     "CVE-2026-63382",
     "CVE-2026-63385"
   ],
-  "published": "2026-10-08T20:56:47Z",
-  "modified": "2026-10-08T20:56:47Z",
-  "details": "   * SECURITY UPDATE: HTTP header injection via obsolete line folding\n     - debian/patches/CVE-2026-63385.patch: reject any header value that\n       contains a CR or LF character in evhttp_header_is_valid_value() in\n       http.c, test/regress_http.c; backported partially: a %00 escape\n       decoded to a NUL byte by evhttp_decode_uri_internal() is still\n       accepted, as in upstream\n     - CVE-2026-63385\n   * SECURITY UPDATE: HTTP request smuggling via Transfer-Encoding handling\n     and bare-LF chunk framing\n     - debian/patches/CVE-2026-63382.patch: require CRLF to terminate chunk\n       size lines, reject requests with both Transfer-Encoding and\n       Content-Length or with duplicate Content-Length headers, and parse\n       every Transfer-Encoding header so that only a list ending in\n       \"chunked\" selects chunked framing in http.c, http-internal.h,\n       test/regress_http.c\n     - CVE-2026-63382",
+  "published": "2026-10-08T20:56:37Z",
+  "modified": "2026-10-08T20:57:16Z",
+  "details": "* SECURITY UPDATE: HTTP header injection via obsolete line folding\n     - debian/patches/CVE-2026-63385.patch: reject any header value that\n       contains a CR or LF character in evhttp_header_is_valid_value() in\n       http.c, test/regress_http.c; backported partially: a %00 escape\n       decoded to a NUL byte by evhttp_decode_uri_internal() is still\n       accepted, as in upstream\n     - CVE-2026-63385\n   * SECURITY UPDATE: HTTP request smuggling via Transfer-Encoding handling\n     and bare-LF chunk framing\n     - debian/patches/CVE-2026-63382.patch: require CRLF to terminate chunk\n       size lines, reject requests with both Transfer-Encoding and\n       Content-Length or with duplicate Content-Length headers, and parse\n       every Transfer-Encoding header so that only a list ending in\n       \"chunked\" selects chunked framing in http.c, http-internal.h,\n       test/regress_http.c\n     - CVE-2026-63382",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1791492996.html",

@@ -228,9 +228,9 @@
     "CVE-2026-19445",
     "CVE-2026-4786"
   ],
-  "published": "2026-10-19T00:59:20Z",
-  "modified": "2026-10-19T00:59:20Z",
-  "details": "   * SECURITY UPDATE: use-after-free in server-side SSL SNI callbacks\n     - debian/patches/CVE-2026-19445.patch: stop using a borrowed SSLContext\n       callback argument, retain the current context and callback during SNI\n       dispatch, and unregister the callback before context teardown; add\n       regression tests for callback exceptions and TLS 1.3 HelloRetryRequest\n       redispatch\n     - CVE-2026-19445",
+  "published": "2026-10-09T18:14:22Z",
+  "modified": "2026-10-19T00:59:52Z",
+  "details": "* SECURITY UPDATE: use-after-free in server-side SSL SNI callbacks\n     - debian/patches/CVE-2026-19445.patch: stop using a borrowed SSLContext\n       callback argument, retain the current context and callback during SNI\n       dispatch, and unregister the callback before context teardown; add\n       regression tests for callback exceptions and TLS 1.3 HelloRetryRequest\n       redispatch\n     - CVE-2026-19445",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1791569661.html",

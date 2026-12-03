@@ -167,9 +167,9 @@
   "upstream": [
     "CVE-2026-68569"
   ],
-  "published": "2026-10-09T10:13:35Z",
-  "modified": "2026-10-09T10:13:35Z",
-  "details": "   * SECURITY UPDATE: DataSourceRealm and JDBCRealm getPrincipal() returned\n     a principal for a user that does not exist or when the database could\n     not be reached, and a failed role lookup did not fail authentication\n     - debian/patches/CVE-2026-68569.patch: validate that the user exists in\n       getPrincipal(), fail authentication and principal lookup when the\n       role query fails, and return an empty role list when no role store\n       is defined\n     - CVE-2026-68569",
+  "published": "2026-10-09T10:13:25Z",
+  "modified": "2026-10-09T10:13:52Z",
+  "details": "* SECURITY UPDATE: DataSourceRealm and JDBCRealm getPrincipal() returned\n     a principal for a user that does not exist or when the database could\n     not be reached, and a failed role lookup did not fail authentication\n     - debian/patches/CVE-2026-68569.patch: validate that the user exists in\n       getPrincipal(), fail authentication and principal lookup when the\n       role query fails, and return an empty role list when no role store\n       is defined\n     - CVE-2026-68569",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1791540804.html",

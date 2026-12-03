@@ -87,9 +87,9 @@
   "upstream": [
     "CVE-2026-110655"
   ],
-  "published": "2026-11-09T11:42:05Z",
-  "modified": "2026-11-09T11:42:05Z",
-  "details": "   * SECURITY UPDATE: one-byte out-of-bounds read when parsing XML\n     - debian/patches/CVE-2026-110655.patch: stop parsing when the buffer ends\n       right after the '=' of an attribute in parseatt(), and check the\n       buffer end before testing for a closing tag after character data in\n       parseelt(), in minixml.c.\n     - CVE-2026-110655",
+  "published": "2026-11-09T11:41:55Z",
+  "modified": "2026-11-09T11:42:22Z",
+  "details": "* SECURITY UPDATE: one-byte out-of-bounds read when parsing XML\n     - debian/patches/CVE-2026-110655.patch: stop parsing when the buffer ends\n       right after the '=' of an attribute in parseatt(), and check the\n       buffer end before testing for a closing tag after character data in\n       parseelt(), in minixml.c.\n     - CVE-2026-110655",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1794224513.html",

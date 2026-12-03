@@ -128,9 +128,9 @@
     "CVE-2026-119372",
     "CVE-2026-119376"
   ],
-  "published": "2026-11-10T18:51:57Z",
-  "modified": "2026-11-10T18:51:57Z",
-  "details": "   * SECURITY UPDATE: use after free in the FTS3 snippet() function when a\n     query combines OR and NEAR\n     - debian/patches/CVE-2026-119372.patch: walk the expression a second time\n       in fts3BestSnippet(), as the first walk can free the cached position\n       lists.\n     - CVE-2026-119372",
+  "published": "2026-11-10T18:51:46Z",
+  "modified": "2026-11-10T18:52:16Z",
+  "details": "* SECURITY UPDATE: use after free in the FTS3 snippet() function when a\n     query combines OR and NEAR\n     - debian/patches/CVE-2026-119372.patch: walk the expression a second time\n       in fts3BestSnippet(), as the first walk can free the cached position\n       lists.\n     - CVE-2026-119372",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1794336705.html",

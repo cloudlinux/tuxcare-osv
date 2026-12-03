@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794937400",
-  "summary": "Fix of 14 CVEs",
+  "summary": "ImageMagick: Fix of 14 CVEs",
   "affected": [
     {
       "package": {
@@ -651,8 +651,8 @@
     "CVE-2026-116147",
     "CVE-2026-116159"
   ],
-  "published": "2026-11-17T17:43:40Z",
-  "modified": "2026-11-17T17:43:40Z",
+  "published": "2026-11-17T17:43:22Z",
+  "modified": "2026-11-17T17:44:43Z",
   "details": "   * SECURITY UPDATE: information disclosure in the JPEG decoder\n     - debian/patches/CVE-2026-109269.patch: only report the sampling factors\n       of the components present in the image in\n       JPEGSetImageSamplingFactor() in coders/jpeg.c\n     - CVE-2026-109269\n   * SECURITY UPDATE: memory leak in the MIFF encoder\n     - debian/patches/CVE-2026-61869.patch: destroy the quantum info when a\n       memory allocation fails in WriteMIFFImage() in coders/miff.c\n     - CVE-2026-61869\n   * SECURITY UPDATE: memory leak in the YUV decoder\n     - debian/patches/CVE-2026-61868.patch: release the chroma image on the\n       error paths in ReadYUVImage() in coders/yuv.c\n     - CVE-2026-61868\n   * SECURITY UPDATE: NULL pointer dereference in the DJVU decoder\n     - debian/patches/CVE-2026-116147.patch: check the result of\n       CloneImageList() in ReadDJVUImage() in coders/djvu.c\n     - CVE-2026-116147\n   * SECURITY UPDATE: memory leak of the -cdl option\n     - debian/patches/CVE-2026-116159.patch: free the color correction\n       collection in MogrifyImage() in wand/mogrify.c\n     - CVE-2026-116159",
   "references": [
     {

@@ -228,9 +228,9 @@
     "CVE-2026-19445",
     "CVE-2026-4786"
   ],
-  "published": "2026-10-19T17:50:23Z",
-  "modified": "2026-10-19T17:50:23Z",
-  "details": "   * SECURITY UPDATE: use-after-free in the ssl servername (SNI) callback\n     (CVE-2026-19445)\n     - debian/patches/CVE-2026-19445.patch: look the SSLContext up from\n       the SSL object instead of the borrowed pointer registered with\n       OpenSSL, hold references to it and to the callback while it runs,\n       and unregister the callback when the SSLContext is deallocated in\n       Modules/_ssl.c, so that a later ClientHello can no longer reach a\n       released SSLContext; add a regression test to Lib/test/test_ssl.py\n       and a note to Doc/library/ssl.rst\n     - CVE-2026-19445",
+  "published": "2026-10-08T21:03:56Z",
+  "modified": "2026-10-19T17:50:43Z",
+  "details": "* SECURITY UPDATE: use-after-free in the ssl servername (SNI) callback\n     (CVE-2026-19445)\n     - debian/patches/CVE-2026-19445.patch: look the SSLContext up from\n       the SSL object instead of the borrowed pointer registered with\n       OpenSSL, hold references to it and to the callback while it runs,\n       and unregister the callback when the SSLContext is deallocated in\n       Modules/_ssl.c, so that a later ClientHello can no longer reach a\n       released SSLContext; add a regression test to Lib/test/test_ssl.py\n       and a note to Doc/library/ssl.rst\n     - CVE-2026-19445",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1791493434.html",

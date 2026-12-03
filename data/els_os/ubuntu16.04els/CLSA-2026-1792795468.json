@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792795468",
-  "summary": "Fix CVE(s): CVE-2026-110264, CVE-2026-93577, CVE-2026-97229",
+  "summary": "Fix CVE(s): Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -109,8 +109,8 @@
     "CVE-2026-93577",
     "CVE-2026-97229"
   ],
-  "published": "2026-10-23T22:44:39Z",
-  "modified": "2026-10-23T22:44:39Z",
+  "published": "2026-10-23T22:44:30Z",
+  "modified": "2026-10-23T22:44:57Z",
   "details": "   * SECURITY UPDATE: out-of-bounds repeat stack access in huge regexps\n     - debian/patches/CVE-2026-110264.patch: reject patterns whose range\n       repeat or null check IDs overflow in regcomp.c, regerror.c.\n     - CVE-2026-110264\n   * SECURITY UPDATE: wrapped jump offsets in the regexp compiler\n     - debian/patches/CVE-2026-93577-CVE-2026-97229.patch: check the\n       quantifier expansion size without int overflow and reject programs\n       too big for their offset type in regcomp.c, regint.h, regerror.c.\n     - CVE-2026-93577\n     - CVE-2026-97229\n   * Fix build-time test failures:\n     - debian/patches/exclude-tests-failing-on-build-system.patch: skip the\n       DTrace probe and permission tests, which fail when the test suite runs\n       as root, the TLS tests whose test certificates expired and the\n       Asia/Singapore tests that do not match the installed tzdata",
   "references": [
     {

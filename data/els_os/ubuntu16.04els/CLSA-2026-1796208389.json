@@ -128,8 +128,8 @@
     "CVE-2026-119586"
   ],
   "published": "2026-12-02T10:46:31Z",
-  "modified": "2026-12-02T10:46:31Z",
-  "details": "   * SECURITY UPDATE: command injection through text stored in the schema\n     table, which .dump, .schema and .fullschema write into their script\n     - debian/patches/CVE-2026-119586.patch: reject text after the CREATE\n       statement of a schema entry when the schema is loaded; in the shell\n       and in sqldiff, write only the first statement of an entry (shell) and\n       close an unfinished comment, string or quoted name before the \";\".\n       Two changes in the shell are visible to users: .dump no longer turns\n       on writable_schema (run PRAGMA writable_schema=ON first to dump a\n       corrupt database), and a line holding only \"go\" or \"/\" no longer ends\n       a statement.\n     - CVE-2026-119586",
+  "modified": "2026-12-02T18:43:41Z",
+  "details": "* SECURITY UPDATE: command injection through text stored in the schema\n     table, which .dump, .schema and .fullschema write into their script\n     - debian/patches/CVE-2026-119586.patch: reject text after the CREATE\n       statement of a schema entry when the schema is loaded; in the shell\n       and in sqldiff, write only the first statement of an entry (shell) and\n       close an unfinished comment, string or quoted name before the \";\".\n       Two changes in the shell are visible to users: .dump no longer turns\n       on writable_schema (run PRAGMA writable_schema=ON first to dump a\n       corrupt database), and a line holding only \"go\" or \"/\" no longer ends\n       a statement.\n     - CVE-2026-119586",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1796208389.html",

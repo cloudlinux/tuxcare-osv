@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-106585"
   ],
-  "published": "2026-10-13T12:05:17Z",
-  "modified": "2026-10-13T12:05:17Z",
-  "details": "   * SECURITY UPDATE: unbounded decompression of compressed packets\n     - debian/patches/CVE-2026-106585.patch: fail uncompress_buffer() in\n       packet.c once the decompressed payload reaches PACKET_MAX_SIZE, so\n       a highly compressed packet cannot inflate past the maximum packet\n       length.\n     - CVE-2026-106585",
+  "published": "2026-10-13T12:05:07Z",
+  "modified": "2026-10-13T12:05:45Z",
+  "details": "* SECURITY UPDATE: unbounded decompression of compressed packets\n     - debian/patches/CVE-2026-106585.patch: fail uncompress_buffer() in\n       packet.c once the decompressed payload reaches PACKET_MAX_SIZE, so\n       a highly compressed packet cannot inflate past the maximum packet\n       length.\n     - CVE-2026-106585",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1791893106.html",

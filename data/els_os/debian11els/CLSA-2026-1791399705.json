@@ -167,9 +167,9 @@
   "upstream": [
     "CVE-2026-18924"
   ],
-  "published": "2026-10-07T19:02:00Z",
-  "modified": "2026-10-07T19:02:00Z",
-  "details": "   * SECURITY UPDATE: use-after-free via HTTP/2 pushed transfer not\n     inheriting the parent share\n     - debian/patches/CVE-2026-18924.patch: make a server-pushed transfer\n       inherit the share of the easy handle it was cloned from in lib/http2.c,\n       so it uses the same connection pool as its parent\n     - CVE-2026-18924",
+  "published": "2026-10-07T19:01:46Z",
+  "modified": "2026-10-07T19:02:37Z",
+  "details": "* SECURITY UPDATE: use-after-free via HTTP/2 pushed transfer not\n     inheriting the parent share\n     - debian/patches/CVE-2026-18924.patch: make a server-pushed transfer\n       inherit the share of the easy handle it was cloned from in lib/http2.c,\n       so it uses the same connection pool as its parent\n     - CVE-2026-18924",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1791399705.html",

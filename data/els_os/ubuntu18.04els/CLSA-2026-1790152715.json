@@ -527,9 +527,9 @@
   "upstream": [
     "CVE-2026-42055"
   ],
-  "published": "2026-09-23T08:38:47Z",
-  "modified": "2026-09-23T08:38:47Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow via oversized HTTP/2 and gRPC upstream request headers\n     - debian/patches/CVE-2026-42055.patch: reject header fields longer than\n       NGX_HTTP_V2_MAX_FIELD in ngx_http_grpc_create_request() before the upstream\n       request buffer length is computed, and in ngx_http_v2_header_filter() for the\n       Content-Type and Location response header values\n     - CVE-2026-42055",
+  "published": "2026-09-23T08:38:37Z",
+  "modified": "2026-09-23T08:39:20Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow via oversized HTTP/2 and gRPC upstream request headers\n     - debian/patches/CVE-2026-42055.patch: reject header fields longer than\n       NGX_HTTP_V2_MAX_FIELD in ngx_http_grpc_create_request() before the upstream\n       request buffer length is computed, and in ngx_http_v2_header_filter() for the\n       Content-Type and Location response header values\n     - CVE-2026-42055",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1790152715.html",

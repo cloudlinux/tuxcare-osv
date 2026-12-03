@@ -187,9 +187,9 @@
   "upstream": [
     "CVE-2026-57941"
   ],
-  "published": "2026-10-09T16:45:46Z",
-  "modified": "2026-10-09T16:45:46Z",
-  "details": "   * SECURITY UPDATE: use-after-free in mod_http2 via shared session->bbtmp\n     - debian/patches/CVE-2026-57941.patch: use a per-call brigade instead\n       of the shared session->bbtmp in on_send_data_cb() and\n       ev_stream_closed(), and skip streams already in cleanup state in\n       rst_unprocessed_stream() and on_stream_close_cb() in\n       modules/http2/h2_session.c.\n     - CVE-2026-57941",
+  "published": "2026-10-09T16:45:36Z",
+  "modified": "2026-10-09T16:46:12Z",
+  "details": "* SECURITY UPDATE: use-after-free in mod_http2 via shared session->bbtmp\n     - debian/patches/CVE-2026-57941.patch: use a per-call brigade instead\n       of the shared session->bbtmp in on_send_data_cb() and\n       ev_stream_closed(), and skip streams already in cleanup state in\n       rst_unprocessed_stream() and on_stream_close_cb() in\n       modules/http2/h2_session.c.\n     - CVE-2026-57941",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1791564334.html",

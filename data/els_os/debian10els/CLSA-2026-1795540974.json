@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795540974",
-  "summary": "Update of mariadb-10.3",
+  "summary": "mariadb: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -505,12 +505,36 @@
     }
   ],
   "upstream": [],
-  "published": "2026-11-29T10:10:41Z",
-  "modified": "2026-11-29T10:10:41Z",
+  "published": "2026-11-24T17:22:56Z",
+  "modified": "2026-12-01T18:44:37Z",
   "details": "   * SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromText\n     - debian/patches/MDEV-40409.patch: check the thread stack before\n       parsing each nested collection\n     - MDEV-40409\n   * SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromWKB\n     - debian/patches/MDEV-40540.patch: check the thread stack before\n       reading each nested collection\n     - MDEV-40540\n   * SECURITY UPDATE: unbounded recursion on nested parentheses in ExtractValue\n     XPath expressions\n     - debian/patches/MDEV-39750.patch: check the thread stack before\n       parsing each parenthesized expression\n     - MDEV-39750\n   * SECURITY UPDATE: galera_recovery ran the server with --wsrep_recover as\n     root at service start\n     - debian/patches/MDEV-40629-galera-recovery-as-mysql.patch: drop\n       PermissionsStartOnly and run galera_recovery inside ExecStart as the\n       mysql user, keep only the run directory and debian-start steps\n       privileged\n     - MDEV-40629",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1795540974.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107815",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107818",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107823",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85746",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86047",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92262",
       "type": "ADVISORY"
     }
   ]

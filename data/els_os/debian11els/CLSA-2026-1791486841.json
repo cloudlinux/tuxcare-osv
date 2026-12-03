@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-103111"
   ],
-  "published": "2026-10-08T19:14:12Z",
-  "modified": "2026-10-08T19:14:12Z",
-  "details": "   * SECURITY UPDATE: Out-of-bounds write in JIT matching with a growable\n     JIT stack, because the stack-resize stub grew the stack by a fixed 8192\n     bytes even when a single frame allocation was larger than that\n     - debian/patches/CVE-2026-103111.patch: grow the JIT stack far enough\n       to cover large single allocations in src/pcre2_jit_compile.c\n     - CVE-2026-103111",
+  "published": "2026-10-08T19:14:02Z",
+  "modified": "2026-10-08T19:14:40Z",
+  "details": "* SECURITY UPDATE: Out-of-bounds write in JIT matching with a growable\n     JIT stack, because the stack-resize stub grew the stack by a fixed 8192\n     bytes even when a single frame allocation was larger than that\n     - debian/patches/CVE-2026-103111.patch: grow the JIT stack far enough\n       to cover large single allocations in src/pcre2_jit_compile.c\n     - CVE-2026-103111",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1791486841.html",

@@ -227,9 +227,9 @@
   "upstream": [
     "CVE-2026-115557"
   ],
-  "published": "2026-11-05T19:47:44Z",
-  "modified": "2026-11-05T19:47:44Z",
-  "details": "   * SECURITY UPDATE: TLS certificate chains signed by compromised eMudhra\n     intermediate CA keys accepted by the ssl module\n     - debian/patches/CVE-2026-115557.patch: reject certificates whose\n       SubjectPublicKeyInfo SHA-256 digest is on a denylist of compromised\n       keys in a verify callback in Modules/_ssl.c, add\n       Modules/_ssl/distrusted_spki.h, add regression test\n     - CVE-2026-115557",
+  "published": "2026-11-05T19:47:33Z",
+  "modified": "2026-11-05T19:48:29Z",
+  "details": "* SECURITY UPDATE: TLS certificate chains signed by compromised eMudhra\n     intermediate CA keys accepted by the ssl module\n     - debian/patches/CVE-2026-115557.patch: reject certificates whose\n       SubjectPublicKeyInfo SHA-256 digest is on a denylist of compromised\n       keys in a verify callback in Modules/_ssl.c, add\n       Modules/_ssl/distrusted_spki.h, add regression test\n     - CVE-2026-115557",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1793908049.html",

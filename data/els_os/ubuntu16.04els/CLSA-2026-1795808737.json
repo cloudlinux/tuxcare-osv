@@ -227,9 +227,9 @@
   "upstream": [
     "CVE-2026-19552"
   ],
-  "published": "2026-11-27T19:45:53Z",
-  "modified": "2026-11-27T19:45:53Z",
-  "details": "   * SECURITY UPDATE: ssl.get_server_certificate() did not check that the\n     certificate matches the host name when ca_certs was given (CVE-2026-19552)\n     - debian/patches/CVE-2026-19552.patch: pass the host as server_hostname\n       and enable check_hostname when ca_certs is given in Lib/ssl.py, so a\n       certificate for another host raises ssl.CertificateError; add a\n       regression test to Lib/test/test_ssl.py and a note to Doc/library/ssl.rst\n     - CVE-2026-19552",
+  "published": "2026-11-27T19:45:38Z",
+  "modified": "2026-11-27T19:46:15Z",
+  "details": "* SECURITY UPDATE: ssl.get_server_certificate() did not check that the\n     certificate matches the host name when ca_certs was given (CVE-2026-19552)\n     - debian/patches/CVE-2026-19552.patch: pass the host as server_hostname\n       and enable check_hostname when ca_certs is given in Lib/ssl.py, so a\n       certificate for another host raises ssl.CertificateError; add a\n       regression test to Lib/test/test_ssl.py and a note to Doc/library/ssl.rst\n     - CVE-2026-19552",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1795808737.html",

@@ -147,9 +147,9 @@
   "upstream": [
     "CVE-2026-15176"
   ],
-  "published": "2026-10-19T16:12:09Z",
-  "modified": "2026-10-19T16:12:09Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow via alias with rewrite and $request_filename\n     - debian/patches/CVE-2026-15176-pre.patch: clear r->valid_location on\n       a standalone \"break\" after the URI was rewritten\n     - debian/patches/CVE-2026-15176.patch: reject URI to path mapping in\n       ngx_http_map_uri_to_path() for an \"alias\" location once rewrite has\n       changed the URI\n     - CVE-2026-15176",
+  "published": "2026-10-19T16:12:00Z",
+  "modified": "2026-10-19T16:12:26Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow via alias with rewrite and $request_filename\n     - debian/patches/CVE-2026-15176-pre.patch: clear r->valid_location on\n       a standalone \"break\" after the URI was rewritten\n     - debian/patches/CVE-2026-15176.patch: reject URI to path mapping in\n       ngx_http_map_uri_to_path() for an \"alias\" location once rewrite has\n       changed the URI\n     - CVE-2026-15176",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1792426319.html",

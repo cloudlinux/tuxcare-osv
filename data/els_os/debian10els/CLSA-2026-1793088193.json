@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793088193",
-  "summary": "Fix of 9 CVEs",
+  "summary": "ImageMagick: Fix of 9 CVEs",
   "affected": [
     {
       "package": {
@@ -655,8 +655,8 @@
     "CVE-2026-109275",
     "CVE-2026-109278"
   ],
-  "published": "2026-10-27T08:03:32Z",
-  "modified": "2026-10-27T08:03:32Z",
+  "published": "2026-10-27T08:03:15Z",
+  "modified": "2026-10-27T08:05:28Z",
   "details": "   * SECURITY UPDATE: infinite loop in XML entity validation via a crafted\n     XMP profile\n     - debian/patches/CVE-2026-106568.patch: add a delimiter parameter to\n       ValidateEntities() and validate both '%' and '&' entity references\n       in ParseInternalDoctype() in magick/xml-tree.c\n     - CVE-2026-106568\n   * SECURITY UPDATE: resource exhaustion via MVG macro expansion\n     - debian/patches/CVE-2026-106573.patch: limit the number of 'use' macro\n       expansions per DrawImage() call in RenderMVGContent() in magick/draw.c\n     - CVE-2026-106573\n   * SECURITY UPDATE: invalid memory free in the MVG decoder\n     - debian/patches/CVE-2026-106578.patch: pad the CheckPrimitiveExtent()\n       call with coordinates+1 in RenderMVGContent() in magick/draw.c\n     - CVE-2026-106578\n   * SECURITY UPDATE: coder security policy bypass\n     - debian/patches/CVE-2026-106579.patch: check the coder policy against\n       the coder actually used (magick_info->name) in ReadImage() and\n       WriteImage() in magick/constitute.c\n     - CVE-2026-106579\n   * SECURITY UPDATE: path policy bypass via CUT palette files\n     - debian/patches/CVE-2026-106580.patch: check the path policy before\n       opening a palette file in ReadCUTImage() in coders/cut.c\n     - CVE-2026-106580\n   * SECURITY UPDATE: memory leak in the YUV encoder\n     - debian/patches/CVE-2026-109263.patch: destroy yuv_image when the\n       chroma resize fails and destroy chroma_image after the adjoin loop in\n       WriteYUVImage() in coders/yuv.c\n     - CVE-2026-109263\n   * SECURITY UPDATE: uncontrolled recursion in nested image reads\n     - debian/patches/CVE-2026-109264.patch: add a coder_depth counter to\n       ImageInfo in magick/image.c and limit nested image reads to 250 in\n       DrawPrimitive() in magick/draw.c and SVGEndElement() in coders/svg.c\n     - CVE-2026-109264\n   * SECURITY UPDATE: PostScript code injection via a crafted font name\n     - debian/patches/CVE-2026-109275.patch: add IsValidPostscriptFontname()\n       and use it in RenderPostscript() in magick/annotate.c\n     - CVE-2026-109275\n   * SECURITY UPDATE: memory leak in wavelet denoise on allocation failure\n     - debian/patches/CVE-2026-109278.patch: destroy noise_image before\n       throwing in WaveletDenoiseImage() in magick/fx.c\n     - CVE-2026-109278",
   "references": [
     {

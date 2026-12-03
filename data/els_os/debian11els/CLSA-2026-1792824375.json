@@ -87,9 +87,9 @@
   "upstream": [
     "CVE-2026-111497"
   ],
-  "published": "2026-10-24T06:46:25Z",
-  "modified": "2026-10-24T06:46:25Z",
-  "details": "   * SECURITY UPDATE: Out-of-bounds write via invalid block switch in the decoder\n     - debian/patches/CVE-2026-111497.patch: return\n       BROTLI_DECODER_ERROR_FORMAT_BLOCK_SWITCH from DecodeBlockTypeAndLength\n       and propagate it through the literal, command and distance block-switch\n       wrappers in c/dec/decode.c, so a crafted stream aborts decoding instead\n       of continuing with inconsistent block state\n     - CVE-2026-111497",
+  "published": "2026-10-24T06:46:16Z",
+  "modified": "2026-10-24T06:46:55Z",
+  "details": "* SECURITY UPDATE: Out-of-bounds write via invalid block switch in the decoder\n     - debian/patches/CVE-2026-111497.patch: return\n       BROTLI_DECODER_ERROR_FORMAT_BLOCK_SWITCH from DecodeBlockTypeAndLength\n       and propagate it through the literal, command and distance block-switch\n       wrappers in c/dec/decode.c, so a crafted stream aborts decoding instead\n       of continuing with inconsistent block state\n     - CVE-2026-111497",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1792824375.html",

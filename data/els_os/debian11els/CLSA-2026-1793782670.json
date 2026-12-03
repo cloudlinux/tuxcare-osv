@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793782670",
-  "summary": "Fix of 6 CVEs",
+  "summary": "mariadb: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -492,8 +492,8 @@
     "CVE-2026-92262",
     "CVE-2026-85746"
   ],
-  "published": "2026-11-04T08:58:04Z",
-  "modified": "2026-11-04T08:58:04Z",
+  "published": "2026-11-04T08:57:52Z",
+  "modified": "2026-11-04T08:59:28Z",
   "details": "   * SECURITY UPDATE: view frm parsing ambiguity with newline in user name\n     - debian/patches/CVE-2026-107823.patch: view frm parsing ambiguity with newline in user name\n     - CVE-2026-107823\n   * SECURITY UPDATE: CONNECT DOS table one-byte stack overflow\n     - debian/patches/CVE-2026-107815.patch: CONNECT DOS table one-byte stack overflow\n     - CVE-2026-107815\n   * SECURITY UPDATE: GRANT PROXY with empty password checks wrong privileges\n     - debian/patches/CVE-2026-97380.patch: GRANT PROXY with empty password checks wrong privileges\n     - CVE-2026-97380\n   * SECURITY UPDATE: unquoted identifiers and values in SHOW CREATE and client tools\n     - debian/patches/CVE-2026-86047.patch: unquoted identifiers and values in SHOW CREATE and client tools\n     - CVE-2026-86047\n   * SECURITY UPDATE: #mysql50# prefix bypasses table-name filesystem encoding\n     - debian/patches/CVE-2026-92262.patch: #mysql50# prefix bypasses table-name filesystem encoding\n     - CVE-2026-92262\n   * SECURITY UPDATE: ST_AsText buffer overflow on nested GeometryCollections\n     - debian/patches/CVE-2026-85746.patch: ST_AsText buffer overflow on nested GeometryCollections\n     - CVE-2026-85746\n   * debian/rules, debian/unstable-tests.tuxcare, debian/unstable-tests.armel:\n     skip main.flush_logs_not_windows (build runs as root) and, on armel,\n     main.large_pages, which fail on the build hosts",
   "references": [
     {

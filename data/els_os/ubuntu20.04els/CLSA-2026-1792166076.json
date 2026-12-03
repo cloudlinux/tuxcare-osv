@@ -267,9 +267,9 @@
   "upstream": [
     "CVE-2026-107890"
   ],
-  "published": "2026-10-16T15:54:48Z",
-  "modified": "2026-10-16T15:54:48Z",
-  "details": "   * SECURITY UPDATE: denial of service via repeated IPP group tags\n     - debian/patches/CVE-2026-107890.patch: drop unnamed group separator\n       attributes from job creation requests in scheduler/ipp.c add_job()\n       and add_job_subscriptions() so cupsd does not dereference a NULL\n       attribute name when starting the job; based on upstream commit\n       f3fb41912e4e29dbbbe7c4afd4fe48508af21bc0\n     - CVE-2026-107890",
+  "published": "2026-10-16T15:54:38Z",
+  "modified": "2026-10-16T15:55:27Z",
+  "details": "* SECURITY UPDATE: denial of service via repeated IPP group tags\n     - debian/patches/CVE-2026-107890.patch: drop unnamed group separator\n       attributes from job creation requests in scheduler/ipp.c add_job()\n       and add_job_subscriptions() so cupsd does not dereference a NULL\n       attribute name when starting the job; based on upstream commit\n       f3fb41912e4e29dbbbe7c4afd4fe48508af21bc0\n     - CVE-2026-107890",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1792166076.html",

@@ -147,9 +147,9 @@
   "upstream": [
     "CVE-2026-82717"
   ],
-  "published": "2026-11-24T11:43:32Z",
-  "modified": "2026-11-24T11:43:32Z",
-  "details": "   * SECURITY UPDATE: hardening of compressed name copying in replies\n     - debian/patches/CVE-2026-82717.patch: restore the buffer position\n       when a compressed name fails to parse in util/data/dname.c; reject\n       malformed or diverging name walks and copies larger than the space\n       allocated for the RR in rdata_copy() in util/data/msgreply.c; add\n       testdata/dname_pkt_alter.rpl.\n     - CVE-2026-82717",
+  "published": "2026-11-24T11:43:17Z",
+  "modified": "2026-11-24T11:44:02Z",
+  "details": "* SECURITY UPDATE: hardening of compressed name copying in replies\n     - debian/patches/CVE-2026-82717.patch: restore the buffer position\n       when a compressed name fails to parse in util/data/dname.c; reject\n       malformed or diverging name walks and copies larger than the space\n       allocated for the RR in rdata_copy() in util/data/msgreply.c; add\n       testdata/dname_pkt_alter.rpl.\n     - CVE-2026-82717",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1795520595.html",

@@ -167,9 +167,9 @@
   "upstream": [
     "CVE-2026-94300"
   ],
-  "published": "2026-11-25T14:48:29Z",
-  "modified": "2026-11-25T14:48:29Z",
-  "details": "   * SECURITY UPDATE: memory corruption from concurrent GSS-TSIG messages\n     - debian/patches/CVE-2026-94300.patch: serialize access to the shared\n       GSS-TSIG security context by holding the key mutex around\n       gss_get_mic(), gss_verify_mic() and gss_export_sec_context() in\n       lib/dns/gssapi_link.c.\n     - CVE-2026-94300",
+  "published": "2026-11-25T14:48:19Z",
+  "modified": "2026-11-25T14:48:52Z",
+  "details": "* SECURITY UPDATE: memory corruption from concurrent GSS-TSIG messages\n     - debian/patches/CVE-2026-94300.patch: serialize access to the shared\n       GSS-TSIG security context by holding the key mutex around\n       gss_get_mic(), gss_verify_mic() and gss_export_sec_context() in\n       lib/dns/gssapi_link.c.\n     - CVE-2026-94300",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1795618098.html",

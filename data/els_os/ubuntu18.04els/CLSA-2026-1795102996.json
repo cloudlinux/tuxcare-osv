@@ -25,9 +25,9 @@
     }
   ],
   "upstream": [],
-  "published": "2026-11-19T15:43:56Z",
-  "modified": "2026-11-19T15:43:56Z",
-  "details": "   * Remove the certificates dropped from the bundle from the Java keystore\n     after each certificate update: the removal events never reached\n     ca-certificates-java, so roots such as \"emSign ECC Root CA - G3\"\n     stayed trusted by Java in /etc/ssl/certs/java/cacerts. Only \"debian:\"\n     aliases that no longer exist in /etc/ssl/certs are removed. No change\n     to the certificates.",
+  "published": "2026-11-19T15:43:19Z",
+  "modified": "2026-11-19T15:44:02Z",
+  "details": "* Remove the certificates dropped from the bundle from the Java keystore\n     after each certificate update: the removal events never reached\n     ca-certificates-java, so roots such as \"emSign ECC Root CA - G3\"\n     stayed trusted by Java in /etc/ssl/certs/java/cacerts. Only \"debian:\"\n     aliases that no longer exist in /etc/ssl/certs are removed. No change\n     to the certificates.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1795102996.html",

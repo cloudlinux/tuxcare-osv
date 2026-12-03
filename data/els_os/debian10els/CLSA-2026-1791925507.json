@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791925507",
-  "summary": "Fix CVE(s): CVE-2026-86421",
+  "summary": "Fix CVE(s): Fix of CVE-2026-86421",
   "affected": [
     {
       "package": {
@@ -647,8 +647,8 @@
   "upstream": [
     "CVE-2026-86421"
   ],
-  "published": "2026-10-13T21:05:19Z",
-  "modified": "2026-10-13T21:05:19Z",
+  "published": "2026-10-13T21:05:09Z",
+  "modified": "2026-10-13T21:06:49Z",
   "details": "   * SECURITY UPDATE: memory leak in the MSL decoder, one DrawInfo per\n     <group> element, leading to denial of service\n     - debian/patches/CVE-2026-86421.patch: destroy the per-group draw_info\n       clone when popping a <group> in MSLEndElement() in coders/msl.c\n     - CVE-2026-86421",
   "references": [
     {

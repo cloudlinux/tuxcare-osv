@@ -130,9 +130,9 @@
     "CVE-2026-86144",
     "CVE-2021-3541"
   ],
-  "published": "2026-09-24T07:01:14Z",
-  "modified": "2026-09-24T07:01:14Z",
-  "details": "   * SECURITY UPDATE: use-after-free in the DTD parser reachable through\n     parameter-entity references\n     - debian/patches/CVE-2026-6653.patch: drop the post-inputPush\n       XML_PARSER_EOF early return from xmlPushInput() in parser.c.  It\n       reported an already-halted parser as a push failure after ownership\n       of the input had been transferred, so xmlParsePEReference() freed the\n       input still installed as ctxt->input and xmlParseInternalSubset()\n       read through the dangling pointer.  The flaw is introduced by the\n       CVE-2021-3541 backport, not by the shipped version.\n     - CVE-2026-6653",
+  "published": "2026-09-12T08:38:01Z",
+  "modified": "2026-09-24T07:01:42Z",
+  "details": "* SECURITY UPDATE: use-after-free in the DTD parser reachable through\n     parameter-entity references\n     - debian/patches/CVE-2026-6653.patch: drop the post-inputPush\n       XML_PARSER_EOF early return from xmlPushInput() in parser.c.  It\n       reported an already-halted parser as a push failure after ownership\n       of the input had been transferred, so xmlParsePEReference() freed the\n       input still installed as ctxt->input and xmlParseInternalSubset()\n       read through the dangling pointer.  The flaw is introduced by the\n       CVE-2021-3541 backport, not by the shipped version.\n     - CVE-2026-6653",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1789202279.html",

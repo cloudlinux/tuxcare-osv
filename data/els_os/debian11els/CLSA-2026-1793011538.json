@@ -587,9 +587,9 @@
   "upstream": [
     "CVE-2026-93479"
   ],
-  "published": "2026-10-26T10:45:49Z",
-  "modified": "2026-10-26T10:45:49Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow in the script engine via the\n     reserved memory area\n     - debian/patches/CVE-2026-93479.patch: stop counting the caller's\n       reserved bytes into the script length accumulator in\n       ngx_http_script_run() and ngx_stream_script_run(), so the engine's\n       buffer end no longer covers the reserved area and the recalculated\n       result length can no longer exceed the allocated buffer when\n       evaluating a document root or an access log format\n     - CVE-2026-93479",
+  "published": "2026-10-26T10:45:40Z",
+  "modified": "2026-10-26T10:47:50Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow in the script engine via the\n     reserved memory area\n     - debian/patches/CVE-2026-93479.patch: stop counting the caller's\n       reserved bytes into the script length accumulator in\n       ngx_http_script_run() and ngx_stream_script_run(), so the engine's\n       buffer end no longer covers the reserved area and the recalculated\n       result length can no longer exceed the allocated buffer when\n       evaluating a document root or an access log format\n     - CVE-2026-93479",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1793011538.html",

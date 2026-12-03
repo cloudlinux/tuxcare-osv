@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-74860"
   ],
-  "published": "2026-10-08T21:00:26Z",
-  "modified": "2026-10-08T21:00:26Z",
-  "details": "   * SECURITY UPDATE: double free in the Python bindings' SAX attributeDecl\n     callback\n     - debian/patches/CVE-2026-74860.patch: do not Py_DECREF() the attribute\n       name string after PyList_SetItem() has stolen its reference in\n       pythonAttributeDecl() in python/libxml.c\n     - CVE-2026-74860",
+  "published": "2026-10-08T21:00:18Z",
+  "modified": "2026-10-08T21:00:41Z",
+  "details": "* SECURITY UPDATE: double free in the Python bindings' SAX attributeDecl\n     callback\n     - debian/patches/CVE-2026-74860.patch: do not Py_DECREF() the attribute\n       name string after PyList_SetItem() has stolen its reference in\n       pythonAttributeDecl() in python/libxml.c\n     - CVE-2026-74860",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1791493216.html",

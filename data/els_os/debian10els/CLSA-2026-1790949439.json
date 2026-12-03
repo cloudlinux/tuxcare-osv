@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1790949439",
-  "summary": "Fix CVE(s): CVE-2026-93586, CVE-2026-93587, CVE-2026-93588",
+  "summary": "Fix CVE(s): Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -649,8 +649,8 @@
     "CVE-2026-93587",
     "CVE-2026-93588"
   ],
-  "published": "2026-10-02T13:57:37Z",
-  "modified": "2026-10-02T13:57:37Z",
+  "published": "2026-10-02T13:57:23Z",
+  "modified": "2026-10-02T13:59:56Z",
   "details": "   * SECURITY UPDATE: use-after-free in ImagesToBlob() when writing a\n     multi-image list to an in-memory blob\n     - debian/patches/CVE-2026-93586.patch: add SyncBlobStream() and call it\n       after WriteImage()/WriteImages() so the owner image and image info\n       track the live blob buffer, in magick/blob.c, magick/blob-private.h\n       and magick/constitute.c\n     - CVE-2026-93586\n   * SECURITY UPDATE: resource policy bypass in the PCD and HALD coders\n     - debian/patches/CVE-2026-93587.patch: check the list-length resource\n       limit before cloning image_info->scene frames, in coders/pcd.c and\n       coders/hald.c\n     - CVE-2026-93587\n   * SECURITY UPDATE: NULL pointer dereference in the PNM coder\n     - debian/patches/CVE-2026-93588.patch: check the comment buffer for NULL\n       before using it, in PNMComment() and ReadPNMImage() in coders/pnm.c\n     - CVE-2026-93588",
   "references": [
     {

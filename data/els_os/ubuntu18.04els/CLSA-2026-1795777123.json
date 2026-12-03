@@ -89,9 +89,9 @@
     "CVE-2026-107496",
     "CVE-2026-84786"
   ],
-  "published": "2026-11-27T10:58:56Z",
-  "modified": "2026-11-27T10:58:56Z",
-  "details": "   * SECURITY UPDATE: infinite loop in EC key generation with group order 1\n     - debian/patches/CVE-2026-107496.patch: reject an invalid group order\n       in ec_key_simple_generate_key() in crypto/ec/ec_key.c, add a\n       regression test to test/ectest.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: PEM_X509_INFO_read_bio() failure with a caller-supplied\n     stack\n     - debian/patches/CVE-2026-107493.patch: do not free entries the caller\n       owns on error in crypto/pem/pem_info.c, add a regression test to\n       test/x509_check_cert_pkey_test.c\n     - CVE-2026-107493\n   * SECURITY UPDATE: NULL pointer dereference in DANE \"2 1 0\" TLSA checks\n     - debian/patches/CVE-2026-84786.patch: avoid the NULL dereference in\n       check_dane_pkeys() in crypto/x509/x509_vfy.c, add a regression test to\n       test/danetest.c\n     - CVE-2026-84786",
+  "published": "2026-11-27T10:58:44Z",
+  "modified": "2026-11-27T10:59:15Z",
+  "details": "* SECURITY UPDATE: infinite loop in EC key generation with group order 1\n     - debian/patches/CVE-2026-107496.patch: reject an invalid group order\n       in ec_key_simple_generate_key() in crypto/ec/ec_key.c, add a\n       regression test to test/ectest.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: PEM_X509_INFO_read_bio() failure with a caller-supplied\n     stack\n     - debian/patches/CVE-2026-107493.patch: do not free entries the caller\n       owns on error in crypto/pem/pem_info.c, add a regression test to\n       test/x509_check_cert_pkey_test.c\n     - CVE-2026-107493\n   * SECURITY UPDATE: NULL pointer dereference in DANE \"2 1 0\" TLSA checks\n     - debian/patches/CVE-2026-84786.patch: avoid the NULL dereference in\n       check_dane_pkeys() in crypto/x509/x509_vfy.c, add a regression test to\n       test/danetest.c\n     - CVE-2026-84786",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1795777123.html",

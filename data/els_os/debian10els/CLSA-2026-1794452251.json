@@ -307,9 +307,9 @@
   "upstream": [
     "CVE-2026-6464"
   ],
-  "published": "2026-11-12T02:57:44Z",
-  "modified": "2026-11-12T02:57:44Z",
-  "details": "   * SECURITY UPDATE: psql did not skip in-line COPY ... FROM STDIN data\n     after a COPY that failed before the data phase, so it executed that\n     data as SQL commands (SQL injection via script data)\n     - debian/patches/CVE-2026-6464.patch: count COPY ... FROM STDIN\n       commands in the psql lexer and have SendQuery() discard the data of\n       any that did not reach the COPY-in state; treat an unsolicited\n       COPY_IN result as fatal (upstream commits 5c51ae4556 and\n       f1204c1a79).  Such data must now be terminated by \"\\.\" even when\n       the COPY fails\n     - CVE-2026-6464",
+  "published": "2026-11-12T02:57:33Z",
+  "modified": "2026-11-12T02:58:47Z",
+  "details": "* SECURITY UPDATE: psql did not skip in-line COPY ... FROM STDIN data\n     after a COPY that failed before the data phase, so it executed that\n     data as SQL commands (SQL injection via script data)\n     - debian/patches/CVE-2026-6464.patch: count COPY ... FROM STDIN\n       commands in the psql lexer and have SendQuery() discard the data of\n       any that did not reach the COPY-in state; treat an unsolicited\n       COPY_IN result as fatal (upstream commits 5c51ae4556 and\n       f1204c1a79).  Such data must now be terminated by \"\\.\" even when\n       the COPY fails\n     - CVE-2026-6464",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1794452251.html",

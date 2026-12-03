@@ -27,9 +27,9 @@
   "upstream": [
     "CVE-2026-104715"
   ],
-  "published": "2026-10-28T05:59:07Z",
-  "modified": "2026-10-28T05:59:07Z",
-  "details": "   * SECURITY UPDATE: local privilege escalation via mount option injection\n     in mount.cifs\n     - debian/patches/CVE-2026-104715.patch: in mount.cifs.c, reject\n       username and domain values containing \",\", \"=\", CR or LF when they\n       come from a credentials file, the USER environment variable or the\n       passwd database, and guard against getusername() returning NULL.\n     - CVE-2026-104715",
+  "published": "2026-10-28T05:58:58Z",
+  "modified": "2026-10-28T05:59:20Z",
+  "details": "* SECURITY UPDATE: local privilege escalation via mount option injection\n     in mount.cifs\n     - debian/patches/CVE-2026-104715.patch: in mount.cifs.c, reject\n       username and domain values containing \",\", \"=\", CR or LF when they\n       come from a credentials file, the USER environment variable or the\n       passwd database, and guard against getusername() returning NULL.\n     - CVE-2026-104715",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1793167137.html",

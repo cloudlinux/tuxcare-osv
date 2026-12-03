@@ -248,9 +248,9 @@
     "CVE-2026-19445",
     "CVE-2026-4786"
   ],
-  "published": "2026-10-19T20:55:08Z",
-  "modified": "2026-10-19T20:55:08Z",
-  "details": "   * SECURITY UPDATE: use-after-free in the ssl module when a servername\n     callback switches the connection to another SSLContext\n     - debian/patches/CVE-2026-19445.patch: look the SSLContext up from the\n       SSL object instead of the borrowed servername-callback argument and\n       hold references to it and to the callback while they are used, and\n       unregister the callback when the context is deallocated, in\n       Modules/_ssl.c, so a TLS client can no longer make the server call\n       through a freed SSLContext; adds the upstream regression tests to\n       Lib/test/test_ssl.py.\n     - CVE-2026-19445",
+  "published": "2026-10-12T15:54:49Z",
+  "modified": "2026-10-19T20:55:33Z",
+  "details": "* SECURITY UPDATE: use-after-free in the ssl module when a servername\n     callback switches the connection to another SSLContext\n     - debian/patches/CVE-2026-19445.patch: look the SSLContext up from the\n       SSL object instead of the borrowed servername-callback argument and\n       hold references to it and to the callback while they are used, and\n       unregister the callback when the context is deallocated, in\n       Modules/_ssl.c, so a TLS client can no longer make the server call\n       through a freed SSLContext; adds the upstream regression tests to\n       Lib/test/test_ssl.py.\n     - CVE-2026-19445",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1791820487.html",

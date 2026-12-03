@@ -147,9 +147,9 @@
   "upstream": [
     "CVE-2026-94054"
   ],
-  "published": "2026-10-01T11:06:23Z",
-  "modified": "2026-10-01T11:06:23Z",
-  "details": "   * SECURITY UPDATE: heap out-of-bounds read and NUL write in Proxy\n     Protocol v1 header parsing\n     - debian/patches/CVE-2026-94054.patch: size the heap copy of the\n       received PROXY v1 line by its string length instead of by the\n       number of bytes read, so the search for the terminating CR and the\n       NUL written there stay inside the copy\n     - CVE-2026-94054",
+  "published": "2026-10-01T11:06:10Z",
+  "modified": "2026-10-01T11:07:05Z",
+  "details": "* SECURITY UPDATE: heap out-of-bounds read and NUL write in Proxy\n     Protocol v1 header parsing\n     - debian/patches/CVE-2026-94054.patch: size the heap copy of the\n       received PROXY v1 line by its string length instead of by the\n       number of bytes read, so the search for the terminating CR and the\n       NUL written there stay inside the copy\n     - CVE-2026-94054",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1790852768.html",

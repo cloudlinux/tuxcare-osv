@@ -167,9 +167,9 @@
   "upstream": [
     "CVE-2026-46729"
   ],
-  "published": "2026-10-09T13:26:30Z",
-  "modified": "2026-10-09T13:26:30Z",
-  "details": "   * SECURITY UPDATE: NULL pointer dereference in mod_heartmonitor\n     - debian/patches/CVE-2026-46729.patch: reject a heartbeat POST body\n       that lacks the busy or ready parameter with HTTP 400 instead of\n       passing a NULL pointer to atoi() in hm_handler() in\n       modules/cluster/mod_heartmonitor.c.\n     - CVE-2026-46729",
+  "published": "2026-10-09T13:26:21Z",
+  "modified": "2026-10-09T13:26:45Z",
+  "details": "* SECURITY UPDATE: NULL pointer dereference in mod_heartmonitor\n     - debian/patches/CVE-2026-46729.patch: reject a heartbeat POST body\n       that lacks the busy or ready parameter with HTTP 400 instead of\n       passing a NULL pointer to atoi() in hm_handler() in\n       modules/cluster/mod_heartmonitor.c.\n     - CVE-2026-46729",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1791552379.html",

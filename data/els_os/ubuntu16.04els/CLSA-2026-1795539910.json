@@ -69,9 +69,9 @@
     "CVE-2022-27406",
     "CVE-2025-27363"
   ],
-  "published": "2026-11-24T17:05:22Z",
-  "modified": "2026-11-24T17:05:22Z",
-  "details": "   * SECURITY UPDATE: segmentation violation in FNT_Size_Request\n     - debian/patches-freetype/CVE-2022-27405.patch: properly guard\n       face_index in FT_Open_Face in src/base/ftobjs.c.\n     - CVE-2022-27405\n   * SECURITY UPDATE: segmentation violation in FT_Request_Size\n     - debian/patches-freetype/CVE-2022-27406.patch: guard face->size in\n       FT_Request_Size in src/base/ftobjs.c.\n     - CVE-2022-27406\n   * SECURITY UPDATE: out-of-bounds write when parsing composite subglyphs\n     of TrueType GX / variable fonts\n     - debian/patches-freetype/CVE-2025-27363.patch: reject a subglyph count\n       that truncates to a negative short in load_truetype_glyph before it\n       is used to size the outline arrays in src/truetype/ttgload.c.\n     - CVE-2025-27363",
+  "published": "2026-11-24T17:05:11Z",
+  "modified": "2026-11-24T17:05:36Z",
+  "details": "* SECURITY UPDATE: segmentation violation in FNT_Size_Request\n     - debian/patches-freetype/CVE-2022-27405.patch: properly guard\n       face_index in FT_Open_Face in src/base/ftobjs.c.\n     - CVE-2022-27405\n   * SECURITY UPDATE: segmentation violation in FT_Request_Size\n     - debian/patches-freetype/CVE-2022-27406.patch: guard face->size in\n       FT_Request_Size in src/base/ftobjs.c.\n     - CVE-2022-27406\n   * SECURITY UPDATE: out-of-bounds write when parsing composite subglyphs\n     of TrueType GX / variable fonts\n     - debian/patches-freetype/CVE-2025-27363.patch: reject a subglyph count\n       that truncates to a negative short in load_truetype_glyph before it\n       is used to size the outline arrays in src/truetype/ttgload.c.\n     - CVE-2025-27363",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1795539910.html",

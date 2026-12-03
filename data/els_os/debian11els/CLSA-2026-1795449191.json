@@ -47,9 +47,9 @@
   "upstream": [
     "CVE-2026-109908"
   ],
-  "published": "2026-11-23T15:53:21Z",
-  "modified": "2026-11-23T15:53:21Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow when parsing font encoding files\n     - debian/patches/CVE-2026-109908.patch: bound the destination index\n       in setCode() and check the column of \"from\" instead of the\n       global value1 in src/encparse.c.\n     - CVE-2026-109908\n   * debian/source/format: switch to 3.0 (quilt) so that debian/patches\n     is applied when the source package is unpacked.",
+  "published": "2026-11-23T15:53:12Z",
+  "modified": "2026-11-23T15:53:38Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow when parsing font encoding files\n     - debian/patches/CVE-2026-109908.patch: bound the destination index\n       in setCode() and check the column of \"from\" instead of the\n       global value1 in src/encparse.c.\n     - CVE-2026-109908\n   * debian/source/format: switch to 3.0 (quilt) so that debian/patches\n     is applied when the source package is unpacked.",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1795449191.html",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795708170",
-  "summary": "Fix CVE(s): CVE-2021-31799",
+  "summary": "Fix CVE(s): Fix of CVE-2021-31799",
   "affected": [
     {
       "package": {
@@ -87,8 +87,8 @@
   "upstream": [
     "CVE-2021-31799"
   ],
-  "published": "2026-11-26T15:49:43Z",
-  "modified": "2026-11-26T15:49:43Z",
+  "published": "2026-11-26T15:49:32Z",
+  "modified": "2026-11-26T15:49:59Z",
   "details": "   * SECURITY UPDATE: command injection in RDoc through the name of a file\n     or directory of the documented tree\n     - debian/patches/CVE-2021-31799-followups.patch: open files with\n       File.open instead of Kernel#open and File.read in lib/rdoc, which\n       run a command for a name that starts with \"|\" on Ruby 2.5\n     - CVE-2021-31799",
   "references": [
     {

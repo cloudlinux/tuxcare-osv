@@ -88,9 +88,9 @@
     "CVE-2026-35189",
     "CVE-2026-84782"
   ],
-  "published": "2026-10-05T19:51:01Z",
-  "modified": "2026-10-05T19:51:01Z",
-  "details": "   * SECURITY UPDATE: excessive memory use with relative CRL distribution\n     point names\n     - debian/patches/CVE-2026-35189.patch: build the full name of a\n       nameRelativeToCRLIssuer distribution point only while matching a\n       CRL instead of for every parsed certificate in\n       crypto/x509v3/v3_purp.c and crypto/x509/x509_vfy.c\n     - CVE-2026-35189\n   * SECURITY UPDATE: DTLS retransmission corrupts a suspended write\n     - debian/patches/CVE-2026-84782.patch: reset init_off before\n       retransmitting a message in ssl/d1_both.c and skip the\n       retransmission while a handshake write is unfinished in\n       ssl/d1_lib.c\n     - CVE-2026-84782",
+  "published": "2026-10-05T19:50:48Z",
+  "modified": "2026-10-05T19:51:17Z",
+  "details": "* SECURITY UPDATE: excessive memory use with relative CRL distribution\n     point names\n     - debian/patches/CVE-2026-35189.patch: build the full name of a\n       nameRelativeToCRLIssuer distribution point only while matching a\n       CRL instead of for every parsed certificate in\n       crypto/x509v3/v3_purp.c and crypto/x509/x509_vfy.c\n     - CVE-2026-35189\n   * SECURITY UPDATE: DTLS retransmission corrupts a suspended write\n     - debian/patches/CVE-2026-84782.patch: reset init_off before\n       retransmitting a message in ssl/d1_both.c and skip the\n       retransmission while a handshake write is unfinished in\n       ssl/d1_lib.c\n     - CVE-2026-84782",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1791229846.html",

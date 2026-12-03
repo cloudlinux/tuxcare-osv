@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791887798",
-  "summary": "Fix of 7 CVEs",
+  "summary": "ImageMagick: Fix of 7 CVEs",
   "affected": [
     {
       "package": {
@@ -429,8 +429,8 @@
     "CVE-2026-106579",
     "CVE-2026-106577"
   ],
-  "published": "2026-10-13T10:36:51Z",
-  "modified": "2026-10-13T10:36:51Z",
+  "published": "2026-10-13T10:36:39Z",
+  "modified": "2026-10-13T10:37:27Z",
   "details": "   * SECURITY UPDATE: integer overflow in the pixel cache staging buffer size\n     - debian/patches/CVE-2026-106571.patch: use overflow-checked\n       multiplications for the staging buffer size in\n       SetPixelCacheNexusPixels() in magick/cache.c\n     - CVE-2026-106571\n   * SECURITY UPDATE: coder security policy bypass\n     - debian/patches/CVE-2026-106579.patch: check the coder name against the\n       coder policy at all four decoder and encoder calls, including the\n       WriteImage() fallback, in magick/constitute.c, and make the piddle\n       Magick++ demo tolerate the MVG write that the policy now denies in\n       Magick++/demo/piddle.cpp\n     - CVE-2026-106579\n   * SECURITY UPDATE: PostScript code injection through image labels\n     - debian/patches/CVE-2026-106577.patch: add coders/ghostscript-private.h\n       with a shared EscapeParenthesis() that also escapes backslashes and\n       trims the label, and use it for the PS, PS2, PS3 and PDF labels, the PDF\n       title and producer, and the RenderPostscript() text in magick/annotate.c\n     - CVE-2026-106577",
   "references": [
     {

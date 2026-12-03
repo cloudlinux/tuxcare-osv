@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794879933",
-  "summary": "Fix CVE(s): CVE-2026-116140",
+  "summary": "Fix CVE(s): Fix of CVE-2026-116140",
   "affected": [
     {
       "package": {
@@ -647,8 +647,8 @@
   "upstream": [
     "CVE-2026-116140"
   ],
-  "published": "2026-11-17T01:45:43Z",
-  "modified": "2026-11-17T01:45:43Z",
+  "published": "2026-11-17T01:45:35Z",
+  "modified": "2026-11-17T01:47:03Z",
   "details": "   * SECURITY UPDATE: fix delegate policy bypass via shell operators\n     - debian/patches/CVE-2026-116140.patch: split shell operators into\n       separate tokens in StringToArgv() so ExternalDelegateCommand()\n       checks the real program name against the policy, and treat\n       backticks as delimiters and handle quotes and backslash escapes\n       consistently while tokenizing; also policy-check every executable\n       token in ExternalDelegateCommand(), not only the first one\n       (prerequisite upstream fix)\n     - CVE-2026-116140",
   "references": [
     {

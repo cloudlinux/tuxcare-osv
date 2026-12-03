@@ -328,8 +328,8 @@
     "CVE-2026-55895"
   ],
   "published": "2026-11-30T14:46:17Z",
-  "modified": "2026-11-30T14:46:17Z",
-  "details": "   * SECURITY UPDATE: Ex command injection through a crafted remote file\n     name: when a remote file was opened again from a netrw listing, its\n     buffer name was passed unescaped to :execute, so a \"|\" in the name ran\n     arbitrary Ex commands.\n     - debian/patches/CVE-2026-55895.patch: escape the buffer name with\n       fnameescape() in s:NetrwBrowse().\n     - CVE-2026-55895",
+  "modified": "2026-11-30T14:46:57Z",
+  "details": "* SECURITY UPDATE: Ex command injection through a crafted remote file\n     name: when a remote file was opened again from a netrw listing, its\n     buffer name was passed unescaped to :execute, so a \"|\" in the name ran\n     arbitrary Ex commands.\n     - debian/patches/CVE-2026-55895.patch: escape the buffer name with\n       fnameescape() in s:NetrwBrowse().\n     - CVE-2026-55895",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1796049975.html",

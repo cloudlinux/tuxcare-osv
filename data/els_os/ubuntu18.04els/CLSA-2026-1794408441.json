@@ -528,9 +528,9 @@
     "CVE-2026-93479",
     "CVE-2026-97205"
   ],
-  "published": "2026-11-11T14:47:33Z",
-  "modified": "2026-11-11T14:47:33Z",
-  "details": "   * SECURITY UPDATE: ngx_http_script_run()/ngx_stream_script_run() could spill\n     into the reserved area, so the recomputed length exceeded the buffer,\n     causing a heap overflow\n     - debian/patches/CVE-2026-93479.patch: Compute the script length separately\n       from the reserved length, so output writes are bounded to the formatted\n       part of the buffer\n     - CVE-2026-93479\n   * SECURITY UPDATE: 8-bit r->main->blocked counter could wrap with 256 pending\n     async ops, freeing the request while operations still used its pool\n     (use-after-free)\n     - debian/patches/CVE-2026-97205.patch: Add NGX_HTTP_MAX_BLOCKED (250); past\n       it, file reads in copy filter and file cache go synchronous, and cache\n       lock waits and upstream thread tasks are refused\n     - CVE-2026-97205",
+  "published": "2026-11-11T14:47:23Z",
+  "modified": "2026-11-11T14:48:15Z",
+  "details": "* SECURITY UPDATE: ngx_http_script_run()/ngx_stream_script_run() could spill\n     into the reserved area, so the recomputed length exceeded the buffer,\n     causing a heap overflow\n     - debian/patches/CVE-2026-93479.patch: Compute the script length separately\n       from the reserved length, so output writes are bounded to the formatted\n       part of the buffer\n     - CVE-2026-93479\n   * SECURITY UPDATE: 8-bit r->main->blocked counter could wrap with 256 pending\n     async ops, freeing the request while operations still used its pool\n     (use-after-free)\n     - debian/patches/CVE-2026-97205.patch: Add NGX_HTTP_MAX_BLOCKED (250); past\n       it, file reads in copy filter and file cache go synchronous, and cache\n       lock waits and upstream thread tasks are refused\n     - CVE-2026-97205",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1794408441.html",

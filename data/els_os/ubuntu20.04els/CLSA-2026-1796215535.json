@@ -49,7 +49,7 @@
     "CVE-2019-17498"
   ],
   "published": "2026-12-02T12:45:36Z",
-  "modified": "2026-12-02T12:45:36Z",
+  "modified": "2026-12-02T12:46:04Z",
   "details": "* SECURITY UPDATE: out-of-bounds read in SSH_MSG_DISCONNECT and\n     SSH_MSG_DEBUG packet handling\n     - debian/patches/CVE-2019-17498.patch: parse the packets through the\n       bounds-checked struct string_buf helpers in src/packet.c, add the\n       helpers to src/misc.c and src/misc.h\n     - CVE-2019-17498\n   * SECURITY UPDATE: integer overflow leading to an out-of-bounds read in\n     the Diffie-Hellman group exchange\n     - debian/patches/CVE-2019-13115.patch: read p and g with bounds\n       checks in kex_method_diffie_hellman_group_exchange_*_key_exchange()\n       in src/kex.c, add _libssh2_get_bignum_bytes() to src/misc.c\n     - CVE-2019-13115",
   "references": [
     {

@@ -27,9 +27,9 @@
   "upstream": [
     "CVE-2026-84732"
   ],
-  "published": "2026-10-27T09:45:51Z",
-  "modified": "2026-10-27T09:45:51Z",
-  "details": "   * SECURITY UPDATE: Remote denial of service via TLS retransmit timeout\n     integer overflow\n     - debian/patches/CVE-2026-84732.patch: cap the exponential backoff of\n       the reliable layer retransmit timeout, limit --tls-timeout and ignore\n       ACKs for packet IDs outside the send window in src/openvpn/options.c,\n       src/openvpn/reliable.c, src/openvpn/reliable.h\n     - CVE-2026-84732",
+  "published": "2026-10-27T09:45:41Z",
+  "modified": "2026-10-27T09:46:05Z",
+  "details": "* SECURITY UPDATE: Remote denial of service via TLS retransmit timeout\n     integer overflow\n     - debian/patches/CVE-2026-84732.patch: cap the exponential backoff of\n       the reliable layer retransmit timeout, limit --tls-timeout and ignore\n       ACKs for packet IDs outside the send window in src/openvpn/options.c,\n       src/openvpn/reliable.c, src/openvpn/reliable.h\n     - CVE-2026-84732",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1793094340.html",

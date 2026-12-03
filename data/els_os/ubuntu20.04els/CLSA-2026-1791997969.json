@@ -247,9 +247,9 @@
   "upstream": [
     "CVE-2026-61915"
   ],
-  "published": "2026-10-14T17:13:00Z",
-  "modified": "2026-10-14T17:13:00Z",
-  "details": "   * SECURITY UPDATE: Double free in CalDAV VPATCH BYPARAM handling\n     - debian/patches/CVE-2026-61915-pre.patch: do not free the PATCH-ACTION\n       parameter already freed by icalproperty_remove_parameter_by_ref()\n     - debian/patches/CVE-2026-61915.patch: free the BYPARAM selector once\n       after the property loop in apply_property_updates()\n     - CVE-2026-61915",
+  "published": "2026-10-14T17:12:50Z",
+  "modified": "2026-10-14T17:13:35Z",
+  "details": "* SECURITY UPDATE: Double free in CalDAV VPATCH BYPARAM handling\n     - debian/patches/CVE-2026-61915-pre.patch: do not free the PATCH-ACTION\n       parameter already freed by icalproperty_remove_parameter_by_ref()\n     - debian/patches/CVE-2026-61915.patch: free the BYPARAM selector once\n       after the property loop in apply_property_updates()\n     - CVE-2026-61915",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1791997969.html",

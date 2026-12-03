@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791888827",
-  "summary": "Fix of 7 CVEs",
+  "summary": "ImageMagick: Fix of 7 CVEs",
   "affected": [
     {
       "package": {
@@ -649,8 +649,8 @@
     "CVE-2026-106579",
     "CVE-2026-106577"
   ],
-  "published": "2026-10-13T10:54:01Z",
-  "modified": "2026-10-13T10:54:01Z",
+  "published": "2026-10-13T10:53:49Z",
+  "modified": "2026-10-13T10:54:46Z",
   "details": "   * SECURITY UPDATE: integer overflow in the pixel cache staging buffer size\n     - debian/patches/CVE-2026-106571.patch: use overflow-checked\n       multiplications for the staging buffer size in\n       SetPixelCacheNexusPixels() in magick/cache.c\n     - CVE-2026-106571\n   * SECURITY UPDATE: coder security policy bypass\n     - debian/patches/CVE-2026-106579.patch: check the coder name against the\n       coder policy at all four decoder and encoder calls, including the\n       WriteImage() fallback, in magick/constitute.c\n     - CVE-2026-106579\n   * SECURITY UPDATE: PostScript code injection through image labels\n     - debian/patches/CVE-2026-106577.patch: escape parentheses and backslashes\n       in, and trim, the labels written by the PS, PS2, PS3 and PDF coders in\n       coders/ps.c, coders/ps2.c, coders/ps3.c and coders/pdf.c\n     - CVE-2026-106577",
   "references": [
     {

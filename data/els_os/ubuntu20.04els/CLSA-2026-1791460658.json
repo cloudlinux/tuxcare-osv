@@ -547,9 +547,9 @@
   "upstream": [
     "CVE-2026-42055"
   ],
-  "published": "2026-10-08T11:57:52Z",
-  "modified": "2026-10-08T11:57:52Z",
-  "details": "   * SECURITY UPDATE: buffer overflow in the gRPC upstream request builder via\n     overlong HTTP/2 header fields\n     - debian/patches/CVE-2026-42055.patch: reject a method name, URI, host,\n       configured header name or value, or forwarded client header name or\n       value longer than NGX_HTTP_V2_MAX_FIELD in\n       ngx_http_grpc_create_request(), so an oversized field can no longer\n       overflow the HPACK integer encoding the request buffer was sized for\n     - CVE-2026-42055",
+  "published": "2026-10-08T11:57:40Z",
+  "modified": "2026-10-08T11:59:19Z",
+  "details": "* SECURITY UPDATE: buffer overflow in the gRPC upstream request builder via\n     overlong HTTP/2 header fields\n     - debian/patches/CVE-2026-42055.patch: reject a method name, URI, host,\n       configured header name or value, or forwarded client header name or\n       value longer than NGX_HTTP_V2_MAX_FIELD in\n       ngx_http_grpc_create_request(), so an oversized field can no longer\n       overflow the HPACK integer encoding the request buffer was sized for\n     - CVE-2026-42055",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1791460658.html",

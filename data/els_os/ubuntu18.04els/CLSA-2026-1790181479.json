@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1790181479",
-  "summary": "Fix CVE(s): CVE-2026-93586",
+  "summary": "Fix CVE(s): Fix of CVE-2026-93586",
   "affected": [
     {
       "package": {
@@ -647,8 +647,8 @@
   "upstream": [
     "CVE-2026-93586"
   ],
-  "published": "2026-09-23T16:38:11Z",
-  "modified": "2026-09-23T16:38:11Z",
+  "published": "2026-09-23T16:38:01Z",
+  "modified": "2026-09-23T16:39:07Z",
   "details": "   * SECURITY UPDATE: use-after-free in ImagesToBlob() on multi-image writes\n     - debian/patches/CVE-2026-93586.patch: add SyncBlobStream() to\n       magick/blob.c and call it after each WriteImage() in\n       magick/constitute.c and after the write in ImageToBlob() and\n       ImagesToBlob(), so the image list and image_info stop referencing\n       the buffer a previous frame's SetBlobExtent() reallocated\n     - CVE-2026-93586",
   "references": [
     {

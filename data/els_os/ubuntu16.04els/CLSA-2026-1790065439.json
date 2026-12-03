@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1790065439",
-  "summary": "Fix CVE(s): CVE-2026-56378",
+  "summary": "Fix CVE(s): Fix of CVE-2026-56378",
   "affected": [
     {
       "package": {
@@ -427,8 +427,8 @@
   "upstream": [
     "CVE-2026-56378"
   ],
-  "published": "2026-09-22T08:24:12Z",
-  "modified": "2026-09-22T08:24:12Z",
+  "published": "2026-09-22T08:24:02Z",
+  "modified": "2026-09-22T08:24:48Z",
   "details": "   * SECURITY UPDATE: heap out-of-bounds read in the PCD decoder\n     - debian/patches/CVE-2026-56378.patch: bound q against the end of the luma,\n       chroma1 or chroma2 plane it currently points into before the delta is\n       read in DecodeImage() in coders/pcd.c, and raise CorruptImage when that\n       bound was reached\n     - CVE-2026-56378",
   "references": [
     {

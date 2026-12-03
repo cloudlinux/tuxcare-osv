@@ -147,9 +147,9 @@
   "upstream": [
     "CVE-2024-0553"
   ],
-  "published": "2026-10-27T21:42:18Z",
-  "modified": "2026-10-27T21:42:18Z",
-  "details": "   * SECURITY UPDATE: timing side-channel in RSA-PSK key exchange\n     - debian/patches/CVE-2024-0553.patch: look up the PSK and lay out\n       the premaster secret before the RSA decryption, so no branching\n       follows it in _gnutls_proc_rsa_psk_client_kx(), in\n       lib/auth/rsa_psk.c.\n     - CVE-2024-0553",
+  "published": "2026-10-27T21:42:08Z",
+  "modified": "2026-10-27T21:42:37Z",
+  "details": "* SECURITY UPDATE: timing side-channel in RSA-PSK key exchange\n     - debian/patches/CVE-2024-0553.patch: look up the PSK and lay out\n       the premaster secret before the RSA decryption, so no branching\n       follows it in _gnutls_proc_rsa_psk_client_kx(), in\n       lib/auth/rsa_psk.c.\n     - CVE-2024-0553",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1793137326.html",

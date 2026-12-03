@@ -89,9 +89,9 @@
     "CVE-2026-107496",
     "CVE-2026-84786"
   ],
-  "published": "2026-11-26T11:56:00Z",
-  "modified": "2026-11-26T11:56:00Z",
-  "details": "   * SECURITY UPDATE: Infinite loop in EC key generation with a group order of 1\n     - debian/patches/CVE-2026-107496.patch: reject a group order of 1 or less\n       in ec_key_simple_generate_key() in crypto/ec/ec_key.c, add a regression\n       test to test/ectest.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: Use-after-free in PEM_X509_INFO_read_bio() with a\n     caller-supplied stack\n     - debian/patches/CVE-2026-107493.patch: on failure pop and free only the\n       entries added by this call in crypto/pem/pem_info.c, add regression\n       tests to test/x509_check_cert_pkey_test.c\n     - CVE-2026-107493\n   * SECURITY UPDATE: NULL pointer dereference in DANE TLSA checks\n     - debian/patches/CVE-2026-84786.patch: check the trust store copy of a\n       self-signed leaf against DANE-TA(2) SPKI(1) Full(0) keys instead of\n       dereferencing a NULL chain entry in check_dane_pkeys() in\n       crypto/x509/x509_vfy.c, add a regression test to test/danetest.c\n     - CVE-2026-84786",
+  "published": "2026-11-26T11:55:48Z",
+  "modified": "2026-11-26T11:56:20Z",
+  "details": "* SECURITY UPDATE: Infinite loop in EC key generation with a group order of 1\n     - debian/patches/CVE-2026-107496.patch: reject a group order of 1 or less\n       in ec_key_simple_generate_key() in crypto/ec/ec_key.c, add a regression\n       test to test/ectest.c\n     - CVE-2026-107496\n   * SECURITY UPDATE: Use-after-free in PEM_X509_INFO_read_bio() with a\n     caller-supplied stack\n     - debian/patches/CVE-2026-107493.patch: on failure pop and free only the\n       entries added by this call in crypto/pem/pem_info.c, add regression\n       tests to test/x509_check_cert_pkey_test.c\n     - CVE-2026-107493\n   * SECURITY UPDATE: NULL pointer dereference in DANE TLSA checks\n     - debian/patches/CVE-2026-84786.patch: check the trust store copy of a\n       self-signed leaf against DANE-TA(2) SPKI(1) Full(0) keys instead of\n       dereferencing a NULL chain entry in check_dane_pkeys() in\n       crypto/x509/x509_vfy.c, add a regression test to test/danetest.c\n     - CVE-2026-84786",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1795694146.html",

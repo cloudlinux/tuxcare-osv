@@ -48,9 +48,9 @@
     "CVE-2025-15661",
     "CVE-2026-7598"
   ],
-  "published": "2026-10-19T15:58:53Z",
-  "modified": "2026-10-19T15:58:53Z",
-  "details": "   * SECURITY UPDATE: out-of-bounds heap read in SFTP symlink handling\n     - debian/patches/CVE-2025-15661.patch: validate that the link length\n       in a SSH_FXP_NAME response fits within the received packet before\n       copying it in sftp_symlink() in src/sftp.c\n     - CVE-2025-15661",
+  "published": "2026-10-12T16:45:42Z",
+  "modified": "2026-10-19T15:59:06Z",
+  "details": "* SECURITY UPDATE: out-of-bounds heap read in SFTP symlink handling\n     - debian/patches/CVE-2025-15661.patch: validate that the link length\n       in a SSH_FXP_NAME response fits within the received packet before\n       copying it in sftp_symlink() in src/sftp.c\n     - CVE-2025-15661",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1791823540.html",

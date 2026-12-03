@@ -69,9 +69,9 @@
     "CVE-2026-118370",
     "CVE-2026-76641"
   ],
-  "published": "2026-11-09T07:40:31Z",
-  "modified": "2026-11-09T07:40:31Z",
-  "details": "   * SECURITY UPDATE: invalid pointer call on an initial empty\n     non-final parse of an external entity subparser\n     - debian/patches/CVE-2026-117610.patch: handle XML_TOK_NONE in\n       externalEntityInitProcessor2\n     - CVE-2026-117610\n   * SECURITY UPDATE: signed integer overflow of attIndex/nPrefixes in\n     storeAtts with more than 2^30 attributes\n     - debian/patches/CVE-2026-118370.patch: migrate attIndex, nPrefixes\n       and the loop index to size_t, reject counts above INT_MAX and\n       make the hash table index unsigned\n     - CVE-2026-118370",
+  "published": "2026-11-06T09:50:41Z",
+  "modified": "2026-11-09T07:40:46Z",
+  "details": "* SECURITY UPDATE: invalid pointer call on an initial empty\n     non-final parse of an external entity subparser\n     - debian/patches/CVE-2026-117610.patch: handle XML_TOK_NONE in\n       externalEntityInitProcessor2\n     - CVE-2026-117610\n   * SECURITY UPDATE: signed integer overflow of attIndex/nPrefixes in\n     storeAtts with more than 2^30 attributes\n     - debian/patches/CVE-2026-118370.patch: migrate attIndex, nPrefixes\n       and the loop index to size_t, reject counts above INT_MAX and\n       make the hash table index unsigned\n     - CVE-2026-118370",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1793958639.html",

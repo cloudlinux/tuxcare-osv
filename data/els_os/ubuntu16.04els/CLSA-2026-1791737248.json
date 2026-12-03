@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791737248",
-  "summary": "Fix of 10 CVEs",
+  "summary": "php: Fix of 10 CVEs",
   "affected": [
     {
       "package": {
@@ -788,8 +788,8 @@
     "CVE-2025-1218",
     "CVE-2024-8929"
   ],
-  "published": "2026-10-11T16:47:44Z",
-  "modified": "2026-10-11T16:47:44Z",
+  "published": "2026-10-11T16:47:30Z",
+  "modified": "2026-10-11T16:48:41Z",
   "details": "   * SECURITY UPDATE: packet over-reads in the mysqlnd wire protocol parser\n     - debian/patches/CVE-2025-1218.patch: bound every packet reader and the\n       text and binary row decoders in ext/mysqlnd/mysqlnd_wireprotocol.c and\n       ext/mysqlnd/mysqlnd_ps_codec.c, including the CVE-2024-8929 checks they\n       build on. Not carried: upstream's caching_sha2 and MariaDB hunks (code\n       absent in 7.0) and its regression tests (PHP 8 test harness).\n     - CVE-2025-1218",
   "references": [
     {

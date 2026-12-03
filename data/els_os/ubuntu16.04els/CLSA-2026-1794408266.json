@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-61642"
   ],
-  "published": "2026-11-11T14:44:36Z",
-  "modified": "2026-11-11T14:44:36Z",
-  "details": "   * SECURITY UPDATE: Squid accepted a bare 'Transfer-Encoding: identity' header,\n     which HTTP/1.1 forbids, allowing message framing confusion and request\n     smuggling\n     - debian/patches/CVE-2026-61642.patch: Remove the identity special case in\n       HttpHeader::parse so a bare Transfer-Encoding: identity is treated as\n       unsupported and rejected\n     - CVE-2026-61642",
+  "published": "2026-11-11T14:44:27Z",
+  "modified": "2026-11-11T14:44:52Z",
+  "details": "* SECURITY UPDATE: Squid accepted a bare 'Transfer-Encoding: identity' header,\n     which HTTP/1.1 forbids, allowing message framing confusion and request\n     smuggling\n     - debian/patches/CVE-2026-61642.patch: Remove the identity special case in\n       HttpHeader::parse so a bare Transfer-Encoding: identity is treated as\n       unsupported and rejected\n     - CVE-2026-61642",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1794408266.html",

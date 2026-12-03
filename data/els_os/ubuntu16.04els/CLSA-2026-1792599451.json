@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792599451",
-  "summary": "Fix CVE(s): CVE-2026-109618, CVE-2026-109619",
+  "summary": "Fix CVE(s): Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -788,8 +788,8 @@
     "CVE-2026-109618",
     "CVE-2026-109619"
   ],
-  "published": "2026-10-21T16:34:17Z",
-  "modified": "2026-10-21T16:34:17Z",
+  "published": "2026-10-21T16:17:34Z",
+  "modified": "2026-10-23T08:17:51Z",
   "details": "   * SECURITY UPDATE: code execution via state corruption after an\n     out-of-memory error and via stale global state\n     - debian/patches/CVE-2026-109618.patch: terminate the process on memory\n       limit and allocation overflow errors instead of unwinding, clear\n       request globals at shutdown, disable session upload progress, keep\n       only the Content-Disposition and Content-Type multipart part headers\n       and start request variable arrays with one slot. Also fix\n       array_merge_recursive() duplicating integer keys (bug #76505): for\n       hash sub-arrays it now appends after the largest integer key, as\n       PHP 7.1.20 and later do.\n     - CVE-2026-109618\n     - CVE-2026-109619",
   "references": [
     {

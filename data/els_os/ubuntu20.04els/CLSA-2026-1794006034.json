@@ -28,9 +28,9 @@
     "CVE-2026-119741",
     "CVE-2026-70452"
   ],
-  "published": "2026-11-06T23:00:47Z",
-  "modified": "2026-11-06T23:00:47Z",
-  "details": "   * SECURITY UPDATE: hosts deny fails open on an unresolvable hostname\n     - debian/patches/CVE-2026-70452.patch: treat a \"hosts deny\" hostname\n       token that cannot be forward-resolved as a match in access.c, so the\n       connection is refused (fail closed)\n     - CVE-2026-70452\n   * SECURITY UPDATE: unbounded hash_search() collision work\n     - debian/patches/CVE-2026-119741.patch: unlink duplicate chain entries\n       and skip a block after repeated colliding offsets in match.c, so a\n       crafted basis cannot drive excessive CPU use in the delta matcher\n     - CVE-2026-119741",
+  "published": "2026-11-06T23:00:36Z",
+  "modified": "2026-11-06T23:01:01Z",
+  "details": "* SECURITY UPDATE: hosts deny fails open on an unresolvable hostname\n     - debian/patches/CVE-2026-70452.patch: treat a \"hosts deny\" hostname\n       token that cannot be forward-resolved as a match in access.c, so the\n       connection is refused (fail closed)\n     - CVE-2026-70452\n   * SECURITY UPDATE: unbounded hash_search() collision work\n     - debian/patches/CVE-2026-119741.patch: unlink duplicate chain entries\n       and skip a block after repeated colliding offsets in match.c, so a\n       crafted basis cannot drive excessive CPU use in the delta matcher\n     - CVE-2026-119741",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1794006034.html",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792168745",
-  "summary": "Fix of 14 CVEs",
+  "summary": "ImageMagick: Fix of 14 CVEs",
   "affected": [
     {
       "package": {
@@ -650,8 +650,8 @@
     "CVE-2026-107210",
     "CVE-2026-109262"
   ],
-  "published": "2026-10-16T16:39:25Z",
-  "modified": "2026-10-16T16:39:25Z",
+  "published": "2026-10-16T16:39:07Z",
+  "modified": "2026-10-16T16:41:18Z",
   "details": "   * SECURITY UPDATE: path policy bypass via a dangling or looping symlink\n     - debian/patches/CVE-2026-105081.patch: deny a path policy request for\n       a symbolic link that does not resolve in IsRightsAuthorized() in\n       magick/policy.c and add is_symlink_utf8() to magick/utility-private.h\n     - CVE-2026-105081\n   * SECURITY UPDATE: resource exhaustion via MVG macro expansion\n     - debian/patches/CVE-2026-106573.patch: limit the number of 'use' macro\n       expansions per DrawImage() call in RenderMVGContent() in magick/draw.c\n     - CVE-2026-106573\n   * SECURITY UPDATE: policy bypass via unbounded MAT decompression\n     - debian/patches/CVE-2026-107210.patch: cap the decompressed size and\n       expansion ratio and check fwrite() in decompress_block() in\n       coders/mat.c\n     - CVE-2026-107210\n   * SECURITY UPDATE: memory leak in the SVG encoder on graphic-context errors\n     - debian/patches/CVE-2026-109262.patch: free token and primitive_info\n       before throwing in WriteSVGImage() in coders/svg.c\n     - CVE-2026-109262",
   "references": [
     {

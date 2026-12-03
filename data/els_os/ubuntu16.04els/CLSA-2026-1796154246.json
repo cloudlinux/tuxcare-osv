@@ -129,8 +129,8 @@
     "CVE-2022-3970"
   ],
   "published": "2026-12-01T19:44:08Z",
-  "modified": "2026-12-01T19:44:08Z",
-  "details": "   * SECURITY UPDATE: integer overflow in TIFFReadRGBATile()\n     - debian/patches/CVE-2022-3970.patch: use size_t in the raster offset\n       computation in libtiff/tif_getimage.c (tiles > 2 GB).\n     - CVE-2022-3970\n   * SECURITY UPDATE: heap buffer overflow in tiffcrop\n     - debian/patches/CVE-2022-0891.patch: fix extractImageSection() in\n       tools/tiffcrop.c.\n     - CVE-2022-0891",
+  "modified": "2026-12-01T19:44:41Z",
+  "details": "* SECURITY UPDATE: integer overflow in TIFFReadRGBATile()\n     - debian/patches/CVE-2022-3970.patch: use size_t in the raster offset\n       computation in libtiff/tif_getimage.c (tiles > 2 GB).\n     - CVE-2022-3970\n   * SECURITY UPDATE: heap buffer overflow in tiffcrop\n     - debian/patches/CVE-2022-0891.patch: fix extractImageSection() in\n       tools/tiffcrop.c.\n     - CVE-2022-0891",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1796154246.html",

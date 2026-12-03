@@ -148,8 +148,8 @@
     "CVE-2026-9538"
   ],
   "published": "2026-12-01T21:44:05Z",
-  "modified": "2026-12-01T21:44:05Z",
-  "details": "   * SECURITY UPDATE: memory exhaustion reading a tar entry with a huge\n     declared size in Archive::Tar\n     - debian/patches/CVE-2026-9538.patch: refuse entries whose declared size\n       exceeds the new $Archive::Tar::MAX_FILE_SIZE (1 GiB, 0 disables) before\n       allocating in _read_tar() in cpan/Archive-Tar/lib/Archive/Tar.pm\n     - CVE-2026-9538",
+  "modified": "2026-12-01T21:44:36Z",
+  "details": "* SECURITY UPDATE: memory exhaustion reading a tar entry with a huge\n     declared size in Archive::Tar\n     - debian/patches/CVE-2026-9538.patch: refuse entries whose declared size\n       exceeds the new $Archive::Tar::MAX_FILE_SIZE (1 GiB, 0 disables) before\n       allocating in _read_tar() in cpan/Archive-Tar/lib/Archive/Tar.pm\n     - CVE-2026-9538",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796161443.html",

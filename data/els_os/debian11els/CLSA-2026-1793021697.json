@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793021697",
-  "summary": "Fix CVE(s): CVE-2025-15366, CVE-2025-15367",
+  "summary": "Fix CVE(s): Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -268,8 +268,8 @@
     "CVE-2025-15366",
     "CVE-2025-15367"
   ],
-  "published": "2026-10-26T13:36:12Z",
-  "modified": "2026-10-26T13:36:12Z",
+  "published": "2026-10-26T13:35:06Z",
+  "modified": "2026-10-26T13:37:52Z",
   "details": "   * SECURITY UPDATE: Command injection in imaplib\n     - debian/patches/CVE-2025-15366.patch: in Lib/imaplib.py, reject NUL,\n       CR and LF in IMAP command arguments with ValueError. Backport of\n       upstream 6262704b134d (gh-143921) combined with its narrowing\n       d0921efb665a (GH-153067), as in the upstream 3.13 backport: only\n       those three characters are rejected, so other control characters\n       that may occur in server-returned mailbox names keep working, which\n       avoids the regression that made Debian revert the original fix in\n       3.9.2-1+deb11u6\n     - CVE-2025-15366\n   * SECURITY UPDATE: Command injection in poplib\n     - debian/patches/CVE-2025-15367.patch: in Lib/poplib.py, reject C0\n       control characters and DEL in POP3 commands with ValueError.\n       Backport of upstream b234a2b67539 (gh-143923)\n     - CVE-2025-15367",
   "references": [
     {

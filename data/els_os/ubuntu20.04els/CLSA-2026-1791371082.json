@@ -247,9 +247,9 @@
   "upstream": [
     "CVE-2026-78002"
   ],
-  "published": "2026-10-07T11:04:56Z",
-  "modified": "2026-10-07T11:04:56Z",
-  "details": "   * SECURITY UPDATE: Heap buffer overflow in RainerScript replace()\n     - debian/patches/CVE-2026-78002.patch: rewind the sizing pass by the\n       full failed partial-match length in doFuncReplace() in\n       grammar/rainerscript.c, so the allocated result matches what the\n       copy pass writes\n     - debian/patches/CVE-2026-78002-tests.patch: add regression test\n       tests/rscript_replace-overlap.sh covering replace() with an\n       overlapping partial match (the overflow trigger)\n     - CVE-2026-78002",
+  "published": "2026-10-07T11:04:44Z",
+  "modified": "2026-10-07T11:05:54Z",
+  "details": "* SECURITY UPDATE: Heap buffer overflow in RainerScript replace()\n     - debian/patches/CVE-2026-78002.patch: rewind the sizing pass by the\n       full failed partial-match length in doFuncReplace() in\n       grammar/rainerscript.c, so the allocated result matches what the\n       copy pass writes\n     - debian/patches/CVE-2026-78002-tests.patch: add regression test\n       tests/rscript_replace-overlap.sh covering replace() with an\n       overlapping partial match (the overflow trigger)\n     - CVE-2026-78002",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1791371082.html",

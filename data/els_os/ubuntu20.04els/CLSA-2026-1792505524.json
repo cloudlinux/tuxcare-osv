@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792505524",
-  "summary": "Fix of 6 CVEs",
+  "summary": "ImageMagick: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -648,8 +648,8 @@
     "CVE-2026-109964",
     "CVE-2026-56379"
   ],
-  "published": "2026-10-20T14:12:25Z",
-  "modified": "2026-10-20T14:12:25Z",
+  "published": "2026-10-20T14:12:06Z",
+  "modified": "2026-10-20T14:13:57Z",
   "details": "   * SECURITY UPDATE: heap buffer underwrite in the PICT decoder\n     - debian/patches/CVE-2026-109964.patch: stop decoding when the row\n       pointer wraps below the pixel buffer in DecodeImage() in\n       coders/pict.c\n     - CVE-2026-109964\n   * SECURITY UPDATE: MVG command injection via the SVG decoder\n     - debian/patches/CVE-2026-56379.patch: add SVGEscapeString() and escape\n       attribute and style values before writing them to the MVG stream in\n       SVGProcessStyleElement() and SVGStartElement() in coders/svg.c\n     - CVE-2026-56379",
   "references": [
     {

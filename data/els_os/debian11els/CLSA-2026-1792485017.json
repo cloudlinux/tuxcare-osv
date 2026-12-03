@@ -107,9 +107,9 @@
   "upstream": [
     "CVE-2025-68431"
   ],
-  "published": "2026-10-20T08:30:27Z",
-  "modified": "2026-10-20T08:30:27Z",
-  "details": "   * SECURITY UPDATE: heap buffer over-read in HeifPixelImage::overlay()\n     - debian/patches/CVE-2025-68431.patch: backport upstream 85e21ad\n       (clip right/bottom border with int64 before left/top) and b8c12a7\n       (fix copy width for overlays placed past the left border) in\n       heif_image.cc and heif_context.cc\n     - CVE-2025-68431",
+  "published": "2026-10-20T08:30:18Z",
+  "modified": "2026-10-20T08:30:57Z",
+  "details": "* SECURITY UPDATE: heap buffer over-read in HeifPixelImage::overlay()\n     - debian/patches/CVE-2025-68431.patch: backport upstream 85e21ad\n       (clip right/bottom border with int64 before left/top) and b8c12a7\n       (fix copy width for overlays placed past the left border) in\n       heif_image.cc and heif_context.cc\n     - CVE-2025-68431",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1792485017.html",
