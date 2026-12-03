@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796135763",
+  "modified": "2026-12-03T07:46:23Z",
+  "published": "2026-12-01T15:36:05Z",
+  "summary": "TuxCare security update for twig/twig (4 CVEs)",
+  "details": "TuxCare rebuilt twig/twig to address 4 CVEs. Fixed in v3.19.0-p3+tuxcare.",
+  "upstream": [
+    "CVE-2026-133764",
+    "CVE-2026-133767",
+    "CVE-2026-133771",
+    "CVE-2026-133772"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "twig/twig",
+        "purl": "pkg:composer/twig/twig"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "v3.19.0"
+            },
+            {
+              "fixed": "v3.19.0-p3+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "v3.19.0",
+        "v3.19.0-p1+tuxcare",
+        "v3.19.0-p2+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "v3.19.0",
+          "fixed_version": "v3.19.0-p3+tuxcare"
+        }
+      }
+    }
+  ]
+}
