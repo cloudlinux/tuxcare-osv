@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796320781",
+  "summary": "jackson-core: Fix of 5 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "pki-jackson-core",
+        "purl": "pkg:rpm/tuxcare/pki-jackson-core?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.19.1-1.el9_6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-18401",
+    "CVE-2026-68494",
+    "CVE-2026-68498",
+    "CVE-2026-89425",
+    "CVE-2026-89407"
+  ],
+  "published": "2026-12-03T17:59:42Z",
+  "modified": "2026-12-03T18:00:08Z",
+  "details": "- CVE-2026-18401: enforce maxNumberLength in the non-blocking (async) parser\n- CVE-2026-68494: check the integer length when async input ends mid-number\n- CVE-2026-68498: enforce maxNameLength while parsing names in\n  ReaderBasedJsonParser\n- CVE-2026-89425: honour maxErrorTokenLength in UTF8DataInputJsonParser\n- CVE-2026-89407: replace the backtracking regex in\n  NumberInput.looksLikeValidNumber()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1796320781.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18401",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68494",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68498",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89407",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89425",
+      "type": "ADVISORY"
+    }
+  ]
+}
