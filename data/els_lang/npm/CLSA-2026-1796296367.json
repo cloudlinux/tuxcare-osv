@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796296367",
+  "modified": "2026-12-03T13:19:39Z",
+  "published": "2026-12-03T12:12:48Z",
+  "summary": "TuxCare security update for minimatch (1 CVE)",
+  "details": "TuxCare rebuilt minimatch to address 1 CVE. Fixed in 10.2.2-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-140006"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "minimatch",
+        "purl": "pkg:npm/minimatch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "10.2.2-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.2.2",
+        "10.2.2-tuxcare.1",
+        "10.2.2-tuxcare.2",
+        "10.2.2-tuxcare.3",
+        "10.2.2-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.2.2",
+          "fixed_version": "10.2.2-tuxcare.5"
+        }
+      }
+    }
+  ]
+}
