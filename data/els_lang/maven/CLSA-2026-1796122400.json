@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796122400",
+  "modified": "2026-12-03T01:54:03Z",
+  "published": "2026-12-01T11:53:21Z",
+  "summary": "TuxCare security update for org.springframework.ai:spring-ai-bedrock-converse (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.ai:spring-ai-bedrock-converse to address 1 CVE. Fixed in 1.1.8-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-59336"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ai:spring-ai-bedrock-converse",
+        "purl": "pkg:maven/org.springframework.ai/spring-ai-bedrock-converse"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.8"
+            },
+            {
+              "fixed": "1.1.8-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.8",
+        "1.1.8-tuxcare.1",
+        "1.1.8-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.8",
+          "fixed_version": "1.1.8-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
