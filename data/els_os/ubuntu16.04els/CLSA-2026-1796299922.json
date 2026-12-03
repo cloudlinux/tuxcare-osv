@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796299922",
+  "summary": "Update of ghostscript",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "ghostscript",
+        "purl": "pkg:deb/tuxcare/ghostscript?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "ghostscript-doc",
+        "purl": "pkg:deb/tuxcare/ghostscript-doc?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "ghostscript-x",
+        "purl": "pkg:deb/tuxcare/ghostscript-x?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libgs-dev",
+        "purl": "pkg:deb/tuxcare/libgs-dev?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libgs9",
+        "purl": "pkg:deb/tuxcare/libgs9?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libgs9-common",
+        "purl": "pkg:deb/tuxcare/libgs9-common?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.26~dfsg+0-0ubuntu0.16.04.14+tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-03T12:12:04Z",
+  "modified": "2026-12-03T12:12:22Z",
+  "details": "* SECURITY UPDATE: -dSAFER bypass through the EndPage procedure\n     - debian/patches/safer-endpage-device-lock.patch: while SAFER has set\n       LockFilePermissions, put device parameters as if the device were\n       locked and refuse to switch devices, in psi/zdevice.c.",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1796299922.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

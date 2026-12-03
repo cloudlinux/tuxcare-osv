@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794001299",
-  "summary": "Fix of 5 CVEs",
+  "summary": "Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -92,7 +92,7 @@
     "CVE-2026-61555"
   ],
   "published": "2026-11-06T21:41:41Z",
-  "modified": "2026-11-06T21:42:13Z",
+  "modified": "2026-12-03T10:44:54Z",
   "details": "* SECURITY UPDATE: Infinite loop in SampleCountChannel roundListSizeUp()\n     - debian/patches/CVE-2026-55373.patch: reject sample counts above\n       0x80000000 in IlmImfUtil/ImfSampleCountChannel.cpp.\n     - CVE-2026-55373\n   * SECURITY UPDATE: Out-of-bounds pointer from OpenEXRUtil row() accessors\n     - debian/patches/CVE-2026-59184-CVE-2026-59189-CVE-2026-59981.patch:\n       index the backing arrays instead of the data-window-offset base\n       pointer in IlmImfUtil/ImfFlatImageChannel.h,\n       IlmImfUtil/ImfDeepImageChannel.h and IlmImfUtil/ImfSampleCountChannel.h.\n     - CVE-2026-59184\n     - CVE-2026-59189\n     - CVE-2026-59981\n   * SECURITY UPDATE: Out-of-bounds read on empty multiView attribute\n     - debian/patches/CVE-2026-61555.patch: use defaultViewName() for dotless\n       channel names in IlmImf/ImfMultiView.cpp.\n     - CVE-2026-61555",
   "references": [
     {
@@ -113,6 +113,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59981",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59982",
       "type": "ADVISORY"
     },
     {
