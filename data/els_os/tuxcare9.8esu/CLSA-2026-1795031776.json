@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795031776",
-  "summary": "java-1.8.0-openjdk: Fix of 5 CVEs",
+  "summary": "java-1.8.0-openjdk: Fix of 42 CVEs",
   "affected": [
     {
       "package": {
@@ -351,12 +351,16 @@
     "CVE-2026-114944",
     "CVE-2026-114946"
   ],
-  "published": "2026-11-18T19:56:32Z",
-  "modified": "2026-11-18T19:56:32Z",
+  "published": "2026-11-18T19:56:18Z",
+  "modified": "2026-12-03T01:48:33Z",
   "details": "- Update to 8u514 GA (Oracle Java SE security update 2026-11). Source0 is\n  jdk8u514-ga-shenandoah8u512-b04.tar.xz: upstream tag jdk8u514-ga (b01)\n  merged onto upstream tag shenandoah8u512-b04, keeping Shenandoah GC; it is\n  not an upstream shenandoah tag (none is published for 8u514). Also brings\n  in the 8u512 GA changes (Oracle CPU 2026-10).\n- Drop jdk8186464-rh1433262-zip64_failure.patch, now upstream (JDK-8186464)\n- Bump bundled FreeType to 2.15.0 (JDK-8394492), libpng to 1.6.59\n  (JDK-8384495, JDK-8393195) and giflib to 6.1.3 (JDK-8384902)\n- Security fixes from OpenJDK 8u514-b01:\n  - CVE-2026-114939: enhance Kerberos tickets (JDK-8387162)\n  - CVE-2026-114940: improve TLS client connections (JDK-8393456)\n  - CVE-2026-114943: enhance JFR events (JDK-8389830)\n  - CVE-2026-114944: enhance JMX connections (JDK-8391595)\n  - CVE-2026-114946: enhance loop handling (JDK-8389989)\n- Require tzdata 2026f due to upstream inclusion of JDK-8388214, JDK-8392377,\n  JDK-8393337 & JDK-8396048\n- Build against our own el9 portable build (portablerhel 9, >= portable\n  BuildRequires, wildcard portable tarball names, no -debugsources)",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1795031776.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101516",
       "type": "ADVISORY"
     },
     {
@@ -377,6 +381,150 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114946",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83374",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83376",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83380",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83381",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83387",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83395",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83400",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87290",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87292",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87293",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87294",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87367",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91334",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91373",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91374",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91380",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91381",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91382",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91395",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91396",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91397",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91398",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91400",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91410",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91411",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91415",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91417",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91418",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91451",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91452",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91453",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91461",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91462",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91463",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91464",
       "type": "ADVISORY"
     }
   ]
