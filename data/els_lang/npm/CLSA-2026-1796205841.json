@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796205841",
+  "modified": "2026-12-04T13:21:22Z",
+  "published": "2026-12-02T11:04:01Z",
+  "summary": "TuxCare security update for ws (1 CVE)",
+  "details": "TuxCare rebuilt ws to address 1 CVE. Fixed in 4.1.0-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-140009"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ws",
+        "purl": "pkg:npm/ws"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "4.1.0-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.0",
+        "4.1.0-tuxcare.1",
+        "4.1.0-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.0",
+          "fixed_version": "4.1.0-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

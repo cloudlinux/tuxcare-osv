@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796382686",
+  "modified": "2026-12-04T13:21:22Z",
+  "published": "2026-12-04T12:11:27Z",
+  "summary": "TuxCare security update for npm-registry-fetch (1 CVE)",
+  "details": "TuxCare rebuilt npm-registry-fetch to address 1 CVE. Fixed in 1.1.1-tuxcare.1.",
+  "upstream": [
+    "GHSA-jmqm-f2gx-4fjv"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "npm-registry-fetch",
+        "purl": "pkg:npm/npm-registry-fetch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.1",
+          "fixed_version": "1.1.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

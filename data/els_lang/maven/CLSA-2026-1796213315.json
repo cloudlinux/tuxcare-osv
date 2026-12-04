@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796213315",
+  "modified": "2026-12-04T13:21:22Z",
+  "published": "2026-12-02T13:08:36Z",
+  "summary": "TuxCare security update for io.netty (3 CVEs)",
+  "details": "TuxCare rebuilt 2 io.netty packages to address 3 CVEs. Fixed in 4.1.117.Final-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-42577",
+    "CVE-2026-75595",
+    "CVE-2026-75596"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-handler",
+        "purl": "pkg:maven/io.netty/netty-handler"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.117.Final"
+            },
+            {
+              "fixed": "4.1.117.Final-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.117.Final",
+        "4.1.117.Final-tuxcare.1",
+        "4.1.117.Final-tuxcare.2",
+        "4.1.117.Final-tuxcare.3",
+        "4.1.117.Final-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.117.Final",
+          "fixed_version": "4.1.117.Final-tuxcare.5"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-transport-classes-epoll",
+        "purl": "pkg:maven/io.netty/netty-transport-classes-epoll"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.117.Final"
+            },
+            {
+              "fixed": "4.1.117.Final-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.117.Final",
+        "4.1.117.Final-tuxcare.1",
+        "4.1.117.Final-tuxcare.2",
+        "4.1.117.Final-tuxcare.3",
+        "4.1.117.Final-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.117.Final",
+          "fixed_version": "4.1.117.Final-tuxcare.5"
+        }
+      }
+    }
+  ]
+}

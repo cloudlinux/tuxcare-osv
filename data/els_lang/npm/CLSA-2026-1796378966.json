@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796378966",
+  "modified": "2026-12-04T13:21:22Z",
+  "published": "2026-12-04T11:09:27Z",
+  "summary": "TuxCare security update for dompurify (1 CVE)",
+  "details": "TuxCare rebuilt dompurify to address 1 CVE. Fixed in 3.4.16-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-144292"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "dompurify",
+        "purl": "pkg:npm/dompurify"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.4.16-tuxcare.0"
+            },
+            {
+              "fixed": "3.4.16-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.4.16"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.4.16",
+          "fixed_version": "3.4.16-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

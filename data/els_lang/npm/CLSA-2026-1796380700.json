@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796380700",
+  "modified": "2026-12-04T13:21:22Z",
+  "published": "2026-12-04T11:38:21Z",
+  "summary": "TuxCare security update for @nuxt/devtools (1 CVE)",
+  "details": "TuxCare rebuilt @nuxt/devtools to address 1 CVE. Fixed in 1.7.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-71319"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@nuxt/devtools",
+        "purl": "pkg:npm/%40nuxt/devtools"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.7.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.7.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.7.1",
+          "fixed_version": "1.7.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
