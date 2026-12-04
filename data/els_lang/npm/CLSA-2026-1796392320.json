@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796392320",
+  "modified": "2026-12-04T16:20:05Z",
+  "published": "2026-12-04T14:52:01Z",
+  "summary": "TuxCare security update for undici (2 CVEs)",
+  "details": "TuxCare rebuilt undici to address 2 CVEs. Fixed in 7.19.2-tuxcare.7.",
+  "upstream": [
+    "CVE-2026-14643",
+    "CVE-2026-6733"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "undici",
+        "purl": "pkg:npm/undici"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.19.2-tuxcare.0"
+            },
+            {
+              "fixed": "7.19.2-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.19.2",
+        "7.19.2-tuxcare.1",
+        "7.19.2-tuxcare.2",
+        "7.19.2-tuxcare.3",
+        "7.19.2-tuxcare.4",
+        "7.19.2-tuxcare.5",
+        "7.19.2-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.19.2",
+          "fixed_version": "7.19.2-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

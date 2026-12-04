@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796389126",
+  "modified": "2026-12-04T16:20:05Z",
+  "published": "2026-12-04T13:58:47Z",
+  "summary": "TuxCare security update for multer (2 CVEs)",
+  "details": "TuxCare rebuilt multer to address 2 CVEs. Fixed in 2.0.2-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-3304",
+    "CVE-2026-5038"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "multer",
+        "purl": "pkg:npm/multer"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.0.2-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.2",
+        "2.0.2-tuxcare.1",
+        "2.0.2-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.2",
+          "fixed_version": "2.0.2-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

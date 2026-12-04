@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796391460",
+  "modified": "2026-12-04T16:20:05Z",
+  "published": "2026-12-04T14:37:41Z",
+  "summary": "TuxCare security update for rollup (1 CVE)",
+  "details": "TuxCare rebuilt rollup to address 1 CVE. Fixed in 3.29.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-27606"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "rollup",
+        "purl": "pkg:npm/rollup"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.29.4-tuxcare.0"
+            },
+            {
+              "fixed": "3.29.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.29.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.29.4",
+          "fixed_version": "3.29.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

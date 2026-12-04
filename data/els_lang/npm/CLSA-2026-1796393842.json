@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796393842",
+  "modified": "2026-12-04T16:20:05Z",
+  "published": "2026-12-04T15:17:23Z",
+  "summary": "TuxCare security update for xml2js (1 CVE)",
+  "details": "TuxCare rebuilt xml2js to address 1 CVE. Fixed in 0.6.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-142213"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "xml2js",
+        "purl": "pkg:npm/xml2js"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.6.2-tuxcare.0"
+            },
+            {
+              "fixed": "0.6.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.6.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.6.2",
+          "fixed_version": "0.6.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

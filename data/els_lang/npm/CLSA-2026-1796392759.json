@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796392759",
+  "modified": "2026-12-04T16:20:05Z",
+  "published": "2026-12-04T14:59:20Z",
+  "summary": "TuxCare security update for node-fetch (1 CVE)",
+  "details": "TuxCare rebuilt node-fetch to address 1 CVE. Fixed in 2.6.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-0235"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "node-fetch",
+        "purl": "pkg:npm/node-fetch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.5-tuxcare.0"
+            },
+            {
+              "fixed": "2.6.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.6.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.6.5",
+          "fixed_version": "2.6.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
