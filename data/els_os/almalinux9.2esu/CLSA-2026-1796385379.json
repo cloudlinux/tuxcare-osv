@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796385379",
+  "summary": "xorg-x11-server-Xwayland: Fix of 3 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "xorg-x11-server-Xwayland",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xwayland?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "21.1.3-7.el9_2.tuxcare.els21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "xorg-x11-server-Xwayland-devel",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xwayland-devel?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "21.1.3-7.el9_2.tuxcare.els21"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-109095",
+    "CVE-2026-109903",
+    "CVE-2026-109904"
+  ],
+  "published": "2026-12-04T11:56:20Z",
+  "modified": "2026-12-04T11:56:51Z",
+  "details": "- CVE-2026-109095: compute glamor Xv image sizes with 64-bit arithmetic\n  and fail on overflow in glamor_xv_query_image_attributes\n- CVE-2026-109903: reject a negative image size from\n  ddQueryImageAttributes in ProcXvQueryImageAttributes\n- CVE-2026-109904: reject numSpecs values that overflow the request size\n  in XRes QueryClientIds",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1796385379.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109095",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109903",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109904",
+      "type": "ADVISORY"
+    }
+  ]
+}
