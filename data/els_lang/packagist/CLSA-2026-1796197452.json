@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796197452",
+  "modified": "2026-12-04T08:08:56Z",
+  "published": "2026-12-02T08:44:12Z",
+  "summary": "TuxCare security update for league/commonmark (1 CVE)",
+  "details": "TuxCare rebuilt league/commonmark to address 1 CVE. Fixed in 2.7.1-p5+tuxcare.",
+  "upstream": [
+    "CVE-2026-136615"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "league/commonmark",
+        "purl": "pkg:composer/league/commonmark"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.1"
+            },
+            {
+              "fixed": "2.7.1-p5+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.1",
+        "2.7.1-p1+tuxcare",
+        "2.7.1-p2+tuxcare",
+        "2.7.1-p3+tuxcare",
+        "2.7.1-p4+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.1",
+          "fixed_version": "2.7.1-p5+tuxcare"
+        }
+      }
+    }
+  ]
+}
