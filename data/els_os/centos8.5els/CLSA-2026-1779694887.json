@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1779694887",
-  "summary": "rsync: Fix of CVE-2026-29518",
+  "summary": "Update of rsync",
   "affected": [
     {
       "package": {
@@ -48,7 +48,7 @@
     "CVE-2026-29518"
   ],
   "published": "2026-05-25T07:41:30Z",
-  "modified": "2026-12-01T11:09:20Z",
+  "modified": "2026-12-04T12:40:23Z",
   "details": "- CVE-2026-29518: fix daemon-no-chroot TOCTOU symlink race by tracking\n  per-module chroot in am_chrooted, routing sender read-path, receiver\n  basis-file open, mkstemp, and inplace write through\n  secure_relative_open() / secure_mkstemp()",
   "references": [
     {

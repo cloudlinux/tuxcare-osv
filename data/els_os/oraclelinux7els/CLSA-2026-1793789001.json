@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793789001",
-  "summary": "bind: Fix of CVE-2026-11721",
+  "summary": "bind: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -327,12 +327,16 @@
   "upstream": [
     "CVE-2026-11721"
   ],
-  "published": "2026-11-04T10:43:32Z",
-  "modified": "2026-11-04T10:43:32Z",
+  "published": "2026-11-04T10:43:23Z",
+  "modified": "2026-12-04T16:43:16Z",
   "details": "- CVE-2026-11721: reject RRSIGs whose labels field is smaller than the\n  signer name or larger than the owner name, so an invalid signed\n  wildcard record is no longer accepted",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1793789001.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-8625",
       "type": "ADVISORY"
     },
     {

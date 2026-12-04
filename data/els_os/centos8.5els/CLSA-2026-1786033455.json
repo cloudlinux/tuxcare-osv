@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1786033455",
-  "summary": "bind: Fix of CVE-2026-11622",
+  "summary": "Update of bind",
   "affected": [
     {
       "package": {
@@ -348,15 +348,11 @@
     "CVE-2026-11622"
   ],
   "published": "2026-08-06T16:24:25Z",
-  "modified": "2026-12-01T11:09:20Z",
+  "modified": "2026-12-04T12:40:23Z",
   "details": "- CVE-2026-11622: keep 'map' format master files readable on 32-bit builds;\n  the reference counter added in els18 fits the padding of rdatasetheader_t\n  only on 64-bit targets, so on i686 it grew the structure and shifted every\n  member, and nothing rejected an image written by an earlier build",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos8.5els/CLSA-2026-1786033455.html",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11622",
       "type": "ADVISORY"
     }
   ]
