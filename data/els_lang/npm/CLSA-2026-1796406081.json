@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796406081",
+  "modified": "2026-12-04T19:33:23Z",
+  "published": "2026-12-04T18:41:22Z",
+  "summary": "TuxCare security update for csvtojson (1 CVE)",
+  "details": "TuxCare rebuilt csvtojson to address 1 CVE. Fixed in 1.1.12-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-57350"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "csvtojson",
+        "purl": "pkg:npm/csvtojson"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.12-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.12-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.12"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.12",
+          "fixed_version": "1.1.12-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
