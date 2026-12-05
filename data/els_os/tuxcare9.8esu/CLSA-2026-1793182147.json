@@ -90,8 +90,8 @@
     "CVE-2026-97031",
     "CVE-2026-111943"
   ],
-  "published": "2026-11-03T12:56:27Z",
-  "modified": "2026-11-03T12:56:27Z",
+  "published": "2026-10-28T10:09:08Z",
+  "modified": "2026-11-03T12:56:50Z",
   "details": "- CVE-2026-78669: stop re-adjusting every open stream on each\n  SETTINGS_INITIAL_WINDOW_SIZE change in the vendored golang.org/x/net/http2\n  client and server; stream windows are now kept relative to the initial\n  window and overflow is detected lazily\n- CVE-2026-78667, CVE-2026-78669, CVE-2026-97031, CVE-2026-111943: require\n  golang >= 1.26.10; these Go standard library fixes (Go 1.26.9 and 1.26.10)\n  come from the build toolchain, an older golang would leave them open",
   "references": [
     {

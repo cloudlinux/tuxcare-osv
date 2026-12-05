@@ -148,8 +148,8 @@
     "CVE-2026-11940",
     "CVE-2026-82049"
   ],
-  "published": "2026-10-17T13:02:45Z",
-  "modified": "2026-10-17T13:02:45Z",
+  "published": "2026-10-13T12:55:23Z",
+  "modified": "2026-10-20T16:05:56Z",
   "details": "- CVE-2026-11940: pass filter_function through TarFile.extract() so the hardlink-extraction fallback is filtered (prerequisite)\n- CVE-2026-11940: filter the symlink at the hardlink's own path so a hardlink to a deeper symlink cannot recreate it at a shallower path and escape the destination directory\n- CVE-2026-82049: resolve a hardlink's target with os.path.realpath() so extracting a hard link to a symlink cannot relocate that symlink and expose or modify files outside the destination",
   "references": [
     {

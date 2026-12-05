@@ -109,8 +109,8 @@
     "CVE-2026-92391",
     "CVE-2026-9080"
   ],
-  "published": "2026-11-17T12:52:38Z",
-  "modified": "2026-11-17T12:52:38Z",
+  "published": "2026-11-17T12:52:28Z",
+  "modified": "2026-11-17T12:52:59Z",
   "details": "- CVE-2026-92388: a failed FTP wildcard LIST left the write callback and\n  write data set to the internal list parser and the connection, so reusing\n  or duplicating the handle led to a crash or a use-after-free\n- CVE-2026-92391: stack overflow in curl_mime_free() on a deeply nested\n  multipart structure, as the structure was freed recursively\n- CVE-2026-9080: use-after-free write in the multi socket interface when\n  curl_easy_pause() was called from the socket callback",
   "references": [
     {

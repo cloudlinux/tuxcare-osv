@@ -169,8 +169,8 @@
     "CVE-2026-3644",
     "CVE-2026-4224"
   ],
-  "published": "2026-06-22T14:38:15Z",
-  "modified": "2026-12-01T11:09:20Z",
+  "published": "2026-06-22T14:38:01Z",
+  "modified": "2026-12-03T14:01:08Z",
   "details": "- CVE-2026-0672: reject control characters in http.cookies Morsel keys,\n  values, and parameters (and in BaseCookie.output) to prevent HTTP header\n  injection via user-controlled cookie data\n- CVE-2026-3644: follow-up to CVE-2026-0672, rejecting control characters\n  in the http.cookies.Morsel paths the original fix missed (update(), the\n  |= operator, and unpickling) and validating Morsel.js_output() output\n- CVE-2026-4224: guard conv_content_model() in pyexpat against unbounded C\n  recursion when an ElementDeclHandler parses a deeply nested inline DTD\n  content model, raising RecursionError instead of crashing the interpreter",
   "references": [
     {

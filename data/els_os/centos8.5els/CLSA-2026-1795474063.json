@@ -89,8 +89,8 @@
     "CVE-2026-50252",
     "CVE-2026-81642"
   ],
-  "published": "2026-11-23T22:47:55Z",
-  "modified": "2026-11-23T22:47:55Z",
+  "published": "2026-11-23T22:47:45Z",
+  "modified": "2026-11-23T22:48:17Z",
   "details": "- CVE-2026-42960: Glue for non-NS RRsets in the authority section was\n  accepted while following delegations, allowing cache poisoning of\n  address records.\n- CVE-2026-50252: Outgoing UDP source ports were partitioned per thread,\n  shrinking each thread's port pool and easing cache poisoning by source\n  port prediction.\n- CVE-2026-81642: ds_create_dnskey_digest wrote owner name and DNSKEY\n  RDATA into the scratch buffer without a size check: heap overflow,\n  possible RCE.",
   "references": [
     {

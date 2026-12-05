@@ -45,8 +45,8 @@
     }
   ],
   "upstream": [],
-  "published": "2026-09-24T16:56:20Z",
-  "modified": "2026-09-24T16:56:20Z",
+  "published": "2026-09-24T16:56:13Z",
+  "modified": "2026-09-24T16:56:27Z",
   "details": "- re-import the vendor's 2.4.12-2.el8\n- ExcludeArch: i686 -- EPEL 8 publishes no i386 tree, so the buildroot for that\n  architecture cannot be assembled; we have never shipped an i686 build here\n- skip the loopback TLS test while the tarball's sample certificates are\n  expired (they lapsed on 2024-10-19); the handshake cannot complete and the\n  test hung every build to the 12 h rpmbuild limit",
   "references": [
     {

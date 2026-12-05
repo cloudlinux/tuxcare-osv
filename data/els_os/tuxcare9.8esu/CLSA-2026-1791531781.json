@@ -73,8 +73,8 @@
     "CVE-2026-12547",
     "CVE-2026-3099"
   ],
-  "published": "2026-10-09T07:43:27Z",
-  "modified": "2026-10-09T07:43:27Z",
+  "published": "2026-10-09T07:43:02Z",
+  "modified": "2026-10-09T07:44:15Z",
   "details": "- CVE-2026-1467: validate the URI host, including an IPv6 zone ID, when a\n  message is created or its URI is set; SoupServer answers an invalid request\n  host with 400\n- CVE-2026-3632: CR/LF in the URI host can no longer reach the Host header\n  (CVE-2026-1467 host validation)\n- CVE-2026-3633: reject an HTTP method that is not an RFC 9110 token; SoupServer\n  answers one with 400\n- CVE-2026-66339: do not send Proxy-Authorization on a connection that does not\n  go via the proxy (inside a CONNECT tunnel, direct)\n- CVE-2026-1539: strip Proxy-Authorization on a cross-origin redirect, including\n  credentials negotiated through a 407\n- CVE-2026-12547: use cached proxy credentials only for the proxy they came from\n- CVE-2026-3099: reject replayed and unissued nonces in SoupAuthDomainDigest,\n  with a bounded nonce table and stale=TRUE renewal",
   "references": [
     {

@@ -114,8 +114,8 @@
     "CVE-2022-2285",
     "CVE-2022-2345"
   ],
-  "published": "2026-07-23T22:33:59Z",
-  "modified": "2026-11-29T22:52:49Z",
+  "published": "2026-04-29T15:49:05Z",
+  "modified": "2026-12-02T20:37:05Z",
   "details": "- CVE-2021-4019: replace the unbounded STRCPY pair in find_help_tags()\n  with vim_snprintf bounded by IOSIZE to prevent heap buffer overflow\n  with long :help arguments starting with \"\\%_z@\".\n- CVE-2021-4192: re-fetch regline/reginput via reg_getline() after\n  getvvcol() in reg_match_visual() so the cached line pointer cannot\n  become a use-after-free when getvvcol flushes the line buffer.\n- CVE-2021-4193: clamp pos->col to the first NUL in getvcol() so\n  /\\%V searches cannot read past the end of the line.\n- CVE-2022-1720: in get_visual_text(), drop a trailing NUL from\n  non-mbyte selection length and guard the mbyte correction with\n  *lenp > 0 so \"gf\" in Visual block mode does not read past the line.\n- CVE-2022-2126: also require sp->ts_fidx > 0 before decrementing\n  ts_fidx in the DIFF_INSERT branch of suggest_trie_walk() so spell\n  suggestion cannot read before the start of the bad-word buffer.\n- CVE-2022-2210: initialise off = 0 at the top of the deleted > 0\n  branch of diff_mark_adjust_tp() and only compute the real offset in\n  the \"5. delete lines at or just before top of diff\" case, so a\n  diff-block full-delete does not use a stale offset.\n- CVE-2022-2285: place a NUL terminator at tp[len] before key-name\n  matching in check_termcode() so crafted typeahead cannot be read\n  past the end of the buffer.\n- CVE-2022-2345: always vim_strsave(newsub) into reg_prev_sub in\n  regtilde() and track an allocated regtilde result in sub_copy in\n  do_sub() so a recursive :s cannot use freed memory.",
   "references": [
     {

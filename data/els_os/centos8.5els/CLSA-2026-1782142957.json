@@ -148,8 +148,8 @@
     "CVE-2026-11822",
     "CVE-2026-11824"
   ],
-  "published": "2026-06-22T15:42:53Z",
-  "modified": "2026-12-01T11:09:20Z",
+  "published": "2026-06-22T15:42:40Z",
+  "modified": "2026-12-03T14:01:24Z",
   "details": "- CVE-2026-11822: fix memory corruption in FTS5 fts5LeafRead() by rejecting\n  leaf pages with szLeaf < 4, blocking the OOB read in fts5LeafSeek()\n- CVE-2026-11824: fix heap-based buffer overflow via integer underflow in\n  fts5ChunkIterate() when szLeaf < 4 (same root cause; closed by the same\n  fts5LeafRead validation tightening)",
   "references": [
     {

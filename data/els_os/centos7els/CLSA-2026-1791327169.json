@@ -90,8 +90,8 @@
     "CVE-2026-82717",
     "CVE-2026-85501"
   ],
-  "published": "2026-10-08T21:56:57Z",
-  "modified": "2026-10-08T21:56:57Z",
+  "published": "2026-10-06T22:52:50Z",
+  "modified": "2026-10-12T03:01:21Z",
   "details": "- CVE-2026-81642: fix heap buffer overflow when digesting DNSKEY\n- CVE-2026-81634: add the missing first owner name and signature length\n  bounds checks to rrset_canonical(), preventing a heap buffer overflow\n  during RRset canonicalisation\n- CVE-2026-82717: restore the packet buffer position on malformed names\n  in pkt_dname_len() and bound the copy lengths in rdata_copy(),\n  preventing heap corruption on the CNAME synthesis error path\n- CVE-2026-85501: bound DNSSEC validation work per query: key-tag\n  matches capped at 256, NSEC/NSEC3 verifications at 8 per message, new\n  val-validation-attempts and val-hash-attempts options (default 32),\n  oversized referral DS RRsets shortened to 20, and val-clean-additional\n  now defaults to no",
   "references": [
     {

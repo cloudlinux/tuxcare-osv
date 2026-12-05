@@ -127,8 +127,8 @@
   "upstream": [
     "CVE-2026-6100"
   ],
-  "published": "2026-10-24T02:36:23Z",
-  "modified": "2026-10-24T02:36:23Z",
+  "published": "2026-10-24T02:36:14Z",
+  "modified": "2026-10-24T02:36:52Z",
   "details": "- CVE-2026-6100: fix a use-after-free in the bz2 and zlib modules when a\n  decompressor object is reused after a MemoryError; the input pointer to\n  the released caller buffer is no longer kept, so a later\n  decompressobj().flush() (as done by gzip.GzipFile at EOF) cannot read it",
   "references": [
     {

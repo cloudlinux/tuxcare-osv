@@ -102,7 +102,7 @@
     "CVE-2020-35523"
   ],
   "published": "2026-12-01T17:48:01Z",
-  "modified": "2026-12-01T17:48:01Z",
+  "modified": "2026-12-01T17:48:45Z",
   "details": "- CVE-2020-19131: fix buffer overflow in tiffcrop invertImage for bps 2\n  and 4\n- CVE-2022-0891: fix heap buffer overflow in tiffcrop extractImageSection\n- CVE-2022-3970: fix integer overflow in TIFFReadRGBATileExt on strips and\n  tiles larger than 2 GB\n- CVE-2017-17095: fix heap buffer overflow in pal2rgb\n- CVE-2018-15209: avoid memory exhaustion in ChopUpSingleUncompressedStrip\n- CVE-2023-52356: validate row and column in TIFFReadRGBAStrip and\n  TIFFReadRGBATile\n- CVE-2024-7006: check the return value of _TIFFCreateAnonField\n- CVE-2025-8176: fix use after free in tiffmedian and first line handling\n  in tiffdither and tiffmedian\n- CVE-2025-9900: fix buffer underflow in TIFFReadRGBAImageOriented\n- CVE-2025-61144: fix stack buffer overflow in tiffcrop\n  combineSeparateSamplesBytes\n- CVE-2026-4775: fix integer overflow in YCbCr tile decoding functions\n- CVE-2026-12912: fix heap buffer overflow in PixarLog 8BITABGR decoding\n- CVE-2026-52490: fix integer overflow in tiffcrop subdivision count\n- CVE-2023-52355: add the TIFFOpenOptions API with a limit for a single\n  memory allocation (TIFFOpenOptionsSetMaxSingleMemAlloc); tiffcp,\n  tiff2ps, tiffcrop, tiffinfo and tiffsplit now refuse a single\n  allocation above a 256 MiB default limit (-m/-M/-k change it, 0 turns\n  it off)\n- CVE-2020-35523: check the width for overflow in gtTileSeparate,\n  gtStripContig and gtStripSeparate too, and use 64-bit width checks\n  in gtTileContig",
   "references": [
     {

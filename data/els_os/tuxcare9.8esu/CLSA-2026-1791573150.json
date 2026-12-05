@@ -168,8 +168,8 @@
     "CVE-2026-19445",
     "CVE-2026-19553"
   ],
-  "published": "2026-10-09T19:12:42Z",
-  "modified": "2026-10-09T19:12:42Z",
+  "published": "2026-10-09T19:12:31Z",
+  "modified": "2026-10-09T19:13:23Z",
   "details": "- CVE-2026-19445: _ssl: look the SNI servername callback's SSLContext up\n  from the SSL object instead of the borrowed servername arg, and unregister\n  the callback in context_dealloc(), so the callback is no longer reached\n  through a released SSLContext\n- CVE-2026-19553: ssl: SSLObject._create() now warns with DeprecationWarning\n  when check_hostname is set and server_hostname is None, and rejects\n  server_hostname or session in server mode with ValueError",
   "references": [
     {

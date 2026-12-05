@@ -175,8 +175,8 @@
     "CVE-2026-34978",
     "CVE-2026-34979"
   ],
-  "published": "2026-11-11T12:50:27Z",
-  "modified": "2026-11-11T12:50:27Z",
+  "published": "2026-11-11T12:50:12Z",
+  "modified": "2026-11-11T12:51:12Z",
   "details": "- CVE-2026-55480: create the temporary PPD file in copy_model() with\n  O_EXCL|O_NOFOLLOW\n- CVE-2026-61702: validate attributes-natural-language before using it as a\n  banner directory name\n- CVE-2026-27447: fix authorization bypass in cupsd by replacing\n  case-insensitive username comparisons with byte-exact strcmp against\n  pw->pw_name; also include upstream follow-up commit 849fba7d (\"Fix\n  unauthenticated print policies\", Issue #1557) to restore behavior for\n  CUPSD_AUTH_NONE policies with named ACLs\n- CVE-2026-34990: restrict local certificate authentication to domain socket\n  connections and reject non-ipp device URIs for local printers\n- CVE-2026-41079: limit num_bytes for SNMP string values to prevent\n  out-of-bounds read in asn1_decode_snmp\n- CVE-2026-39314: range check job-password-supported to prevent integer\n  underflow in _ppdCreateFromIPP\n- CVE-2026-39316: expire per-printer subscriptions before deleting the\n  printer to prevent use-after-free in cupsdDeleteTemporaryPrinters\n- CVE-2026-34978: reject \"..\" path traversal in the RSS notifier recipient URI\n- CVE-2026-34979: allocate enough memory for a job's options string to prevent\n  heap-based buffer overflow",
   "references": [
     {

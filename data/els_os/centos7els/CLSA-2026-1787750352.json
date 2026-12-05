@@ -107,8 +107,8 @@
   "upstream": [
     "CVE-2026-67299"
   ],
-  "published": "2026-08-27T16:24:50Z",
-  "modified": "2026-11-29T22:52:49Z",
+  "published": "2026-08-26T13:19:19Z",
+  "modified": "2026-12-02T23:33:50Z",
   "details": "- CVE-2026-67299: fix use-after-free in update_message_WindowIcon;\n  deep-copy ICON_INFO into the queued async message instead of aliasing\n  the parser-owned struct, which is freed once the parser callback\n  returns, and clear the copied bitsColor/bitsMask/colorTable pointers\n  so the out_fail path cannot free parser-owned buffers",
   "references": [
     {

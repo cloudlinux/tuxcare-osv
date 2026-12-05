@@ -69,8 +69,8 @@
     "CVE-2026-56407",
     "CVE-2026-56408"
   ],
-  "published": "2026-10-05T10:12:58Z",
-  "modified": "2026-10-05T10:12:58Z",
+  "published": "2026-10-02T09:03:10Z",
+  "modified": "2026-10-05T10:13:18Z",
   "details": "- CVE-2026-25210: add an integer overflow check before the tag buffer doubling\n  in doContent(), so the reallocation size can no longer wrap\n- CVE-2026-56407: cap the entity value pool length against signed integer\n  overflow in doProlog() before it is stored into m_declEntity->textLen\n- CVE-2026-56408: add the upstream integer overflow guard to copyString();\n  with XML_Char == char as built here the guard is inert, and it takes effect\n  only in an XML_UNICODE build where sizeof(XML_Char) > 1",
   "references": [
     {

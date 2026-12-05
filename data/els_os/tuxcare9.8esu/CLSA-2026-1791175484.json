@@ -109,8 +109,8 @@
     "CVE-2026-80225",
     "CVE-2026-85501"
   ],
-  "published": "2026-10-05T04:45:00Z",
-  "modified": "2026-10-05T04:45:00Z",
+  "published": "2026-10-05T04:44:46Z",
+  "modified": "2026-10-05T04:45:37Z",
   "details": "- CVE-2026-42960: in scrub_normalize(), mark additional-section glue as allowed\n  only for NS rrsets in the authority section, so address records can no longer\n  be cached as a side effect of a delegation response\n- CVE-2026-80225: bound the number of pipelined queries drained from one TCP/DoT\n  connection per event-loop visit to NUM_TCP_PER_SELECT and defer the remainder\n  through a zero-delay timer, so a single connection can no longer monopolise a\n  worker event loop\n- CVE-2026-85501: add the val-validation-attempts and val-hash-attempts limits\n  (default 32 each) to bound DNSSEC signature and hash work per validation, and\n  require only the answer and authority sections to be secure\n  (reply_an_ns_rrsets_secure), so the additional section is no longer validated",
   "references": [
     {
