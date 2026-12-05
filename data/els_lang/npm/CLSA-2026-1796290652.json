@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796290652",
+  "modified": "2026-12-05T02:49:52Z",
+  "published": "2026-12-03T10:37:33Z",
+  "summary": "TuxCare security update for ag-grid-community (1 CVE)",
+  "details": "TuxCare rebuilt ag-grid-community to address 1 CVE. Fixed in 31.2.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-39001"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ag-grid-community",
+        "purl": "pkg:npm/ag-grid-community"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "31.2.1-tuxcare.0"
+            },
+            {
+              "fixed": "31.2.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "31.2.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "31.2.1",
+          "fixed_version": "31.2.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
