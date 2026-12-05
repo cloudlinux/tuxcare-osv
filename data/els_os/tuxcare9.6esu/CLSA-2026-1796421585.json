@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796421585",
+  "summary": "raptor2: Fix of CVE-2025-71436",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "raptor2",
+        "purl": "pkg:rpm/tuxcare/raptor2?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.15-32.el9_5.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "raptor2-devel",
+        "purl": "pkg:rpm/tuxcare/raptor2-devel?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.15-32.el9_5.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-71436"
+  ],
+  "published": "2026-12-04T21:59:46Z",
+  "modified": "2026-12-04T22:00:25Z",
+  "details": "- CVE-2025-71436: fix heap buffer overflow on RDF literal language tags\n  longer than 255 bytes",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1796421585.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71436",
+      "type": "ADVISORY"
+    }
+  ]
+}

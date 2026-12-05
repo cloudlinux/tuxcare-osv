@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796420653",
+  "summary": "Fix CVE(s): CVE-2026-89147",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libsnmp-base",
+        "purl": "pkg:deb/tuxcare/libsnmp-base?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libsnmp-dev",
+        "purl": "pkg:deb/tuxcare/libsnmp-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libsnmp-perl",
+        "purl": "pkg:deb/tuxcare/libsnmp-perl?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libsnmp30",
+        "purl": "pkg:deb/tuxcare/libsnmp30?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "python-netsnmp",
+        "purl": "pkg:deb/tuxcare/python-netsnmp?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "snmp",
+        "purl": "pkg:deb/tuxcare/snmp?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "snmpd",
+        "purl": "pkg:deb/tuxcare/snmpd?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "snmptrapd",
+        "purl": "pkg:deb/tuxcare/snmptrapd?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "tkmib",
+        "purl": "pkg:deb/tuxcare/tkmib?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.3+dfsg-1.8ubuntu3.8+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-89147"
+  ],
+  "published": "2026-12-04T21:44:14Z",
+  "modified": "2026-12-04T21:44:53Z",
+  "details": "* SECURITY UPDATE: denial of service via unauthenticated SMUX connection\n     - debian/patches/CVE-2026-89147.patch: make the SMUX peer handshake\n       non-blocking, drop peers that do not authenticate within 5 seconds,\n       bound unauthenticated connections and clean up the registrations\n       of peers that disconnect after a reload, and handle recvfrom()\n       errors in var_smux_write() as signed values in\n       agent/mibgroup/smux/smux.c and agent/snmpd.c.\n     - CVE-2026-89147",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796420653.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89147",
+      "type": "ADVISORY"
+    }
+  ]
+}

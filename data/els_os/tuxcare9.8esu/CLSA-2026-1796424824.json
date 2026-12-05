@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796424824",
+  "summary": "git-lfs: Fix of CVE-2026-78669",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "git-lfs",
+        "purl": "pkg:rpm/tuxcare/git-lfs?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.7.1-4.el9_8.3.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-78669"
+  ],
+  "published": "2026-12-04T22:53:46Z",
+  "modified": "2026-12-04T22:54:09Z",
+  "details": "- CVE-2026-78669: CPU exhaustion via repeated SETTINGS_INITIAL_WINDOW_SIZE\n  changes in the vendored golang.org/x/net/http2",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1796424824.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+      "type": "ADVISORY"
+    }
+  ]
+}

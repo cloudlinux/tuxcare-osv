@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796120068",
-  "summary": "Update of httpd",
+  "summary": "httpd: Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -166,11 +166,23 @@
   ],
   "upstream": [],
   "published": "2026-12-01T10:14:30Z",
-  "modified": "2026-12-01T10:14:30Z",
+  "modified": "2026-12-04T19:52:19Z",
   "details": "- Rebase to 2.4.6-99.0.11.el7_9.1\n- Drop TuxCare patches whose fixes the vendor's Patch1000-1019 now carry\n- Renumber the remaining TuxCare Patch10xx to Patch20xx, unchanged in content",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/rhel7els/CLSA-2026-1796120068.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2006-20001",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-35452",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-30522",
       "type": "ADVISORY"
     }
   ]

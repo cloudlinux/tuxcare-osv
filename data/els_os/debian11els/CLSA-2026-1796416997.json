@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796416997",
+  "summary": "Fix CVE(s): CVE-2026-119776, CVE-2026-37457, CVE-2026-37460",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "frr",
+        "purl": "pkg:deb/tuxcare/frr?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.5.1-1.1+deb11u4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "frr-doc",
+        "purl": "pkg:deb/tuxcare/frr-doc?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.5.1-1.1+deb11u4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "frr-pythontools",
+        "purl": "pkg:deb/tuxcare/frr-pythontools?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.5.1-1.1+deb11u4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "frr-rpki-rtrlib",
+        "purl": "pkg:deb/tuxcare/frr-rpki-rtrlib?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.5.1-1.1+deb11u4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "frr-snmp",
+        "purl": "pkg:deb/tuxcare/frr-snmp?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.5.1-1.1+deb11u4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-119776",
+    "CVE-2026-37457",
+    "CVE-2026-37460"
+  ],
+  "published": "2026-12-04T20:43:19Z",
+  "modified": "2026-12-04T20:44:00Z",
+  "details": "* SECURITY UPDATE: bgpd: off-by-one out-of-bounds write in FlowSpec operator decoding\n     - debian/patches/CVE-2026-37457.patch: bgpd: off-by-one out-of-bounds write in FlowSpec operator decoding\n     - CVE-2026-37457\n   * SECURITY UPDATE: bgpd: missing RFP option subtlv validation in VNC/ENCAP rfapiRibBi2Ri()\n     - debian/patches/CVE-2026-37460.patch: bgpd: missing RFP option subtlv validation in VNC/ENCAP rfapiRibBi2Ri()\n     - CVE-2026-37460\n   * SECURITY UPDATE: ospf6d: accept OSPFv3 packets only with link-local or link-scope multicast addresses\n     - debian/patches/CVE-2026-119776.patch: ospf6d: accept OSPFv3 packets only with link-local or link-scope multicast addresses\n     - CVE-2026-119776",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1796416997.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119776",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-37457",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-37460",
+      "type": "ADVISORY"
+    }
+  ]
+}
