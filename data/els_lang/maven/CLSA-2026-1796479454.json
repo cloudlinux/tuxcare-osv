@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796479454",
+  "modified": "2026-12-05T19:37:14Z",
+  "published": "2026-12-05T15:04:15Z",
+  "summary": "TuxCare security update for org.apache.kafka:kafka-clients (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.kafka:kafka-clients to address 1 CVE. Fixed in 3.1.0-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-35554"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:kafka-clients",
+        "purl": "pkg:maven/org.apache.kafka/kafka-clients"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.0"
+            },
+            {
+              "fixed": "3.1.0-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.0",
+        "3.1.0-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.0",
+          "fixed_version": "3.1.0-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
