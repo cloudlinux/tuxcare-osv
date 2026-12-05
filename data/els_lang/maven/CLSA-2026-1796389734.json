@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796389734",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-04T14:08:55Z",
+  "summary": "TuxCare security update for com.graphql-java:graphql-java (1 CVE)",
+  "details": "TuxCare rebuilt com.graphql-java:graphql-java to address 1 CVE. Fixed in 18.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-37734"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.graphql-java:graphql-java",
+        "purl": "pkg:maven/com.graphql-java/graphql-java"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.2"
+            },
+            {
+              "fixed": "18.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "18.2",
+        "18.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "18.2",
+          "fixed_version": "18.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

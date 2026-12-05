@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796422364",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-04T23:12:45Z",
+  "summary": "TuxCare security update for org.apache.solr (2 CVEs)",
+  "details": "TuxCare rebuilt 2 org.apache.solr packages to address 2 CVEs. Fixed in 7.7.3-tuxcare.2.",
+  "upstream": [
+    "CVE-2023-50298",
+    "CVE-2023-50386"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.solr:solr-core",
+        "purl": "pkg:maven/org.apache.solr/solr-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.3"
+            },
+            {
+              "fixed": "7.7.3-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.7.3",
+        "7.7.3-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.7.3",
+          "fixed_version": "7.7.3-tuxcare.2"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.solr:solr-solrj",
+        "purl": "pkg:maven/org.apache.solr/solr-solrj"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.3"
+            },
+            {
+              "fixed": "7.7.3-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.7.3",
+        "7.7.3-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.7.3",
+          "fixed_version": "7.7.3-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

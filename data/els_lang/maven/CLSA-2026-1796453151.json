@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796453151",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-05T07:45:51Z",
+  "summary": "TuxCare security update for org.jsoup:jsoup (1 CVE)",
+  "details": "TuxCare rebuilt org.jsoup:jsoup to address 1 CVE. Fixed in 1.14.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-71497"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jsoup:jsoup",
+        "purl": "pkg:maven/org.jsoup/jsoup"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.14.2"
+            },
+            {
+              "fixed": "1.14.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.14.2",
+        "1.14.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.14.2",
+          "fixed_version": "1.14.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796452617",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-05T07:36:58Z",
+  "summary": "TuxCare security update for org.apache.xmlgraphics:fop (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.xmlgraphics:fop to address 1 CVE. Fixed in 0.95-tuxcare.2.",
+  "upstream": [
+    "CVE-2017-5661"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.xmlgraphics:fop",
+        "purl": "pkg:maven/org.apache.xmlgraphics/fop"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.95"
+            },
+            {
+              "fixed": "0.95-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.95",
+        "0.95-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.95",
+          "fixed_version": "0.95-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796383420",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-04T12:23:40Z",
+  "summary": "TuxCare security update for @hono/node-server (1 CVE)",
+  "details": "TuxCare rebuilt @hono/node-server to address 1 CVE. Fixed in 1.13.7-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-29087"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@hono/node-server",
+        "purl": "pkg:npm/%40hono/node-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.13.7-tuxcare.0"
+            },
+            {
+              "fixed": "1.13.7-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.13.7",
+        "1.13.7-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.13.7",
+          "fixed_version": "1.13.7-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

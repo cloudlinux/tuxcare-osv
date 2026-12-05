@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796360145",
+  "modified": "2026-12-05T14:34:53Z",
+  "published": "2026-12-04T05:55:46Z",
+  "summary": "TuxCare security update for org.apache.hadoop (4 CVEs)",
+  "details": "TuxCare rebuilt 2 org.apache.hadoop packages to address 4 CVEs. Fixed in 2.6.4-tuxcare.8.",
+  "upstream": [
+    "CVE-2017-3166",
+    "CVE-2018-8009",
+    "CVE-2022-25168",
+    "CVE-2022-26612"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.hadoop:hadoop-common",
+        "purl": "pkg:maven/org.apache.hadoop/hadoop-common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.4"
+            },
+            {
+              "fixed": "2.6.4-tuxcare.8"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.6.4",
+        "2.6.4-tuxcare.1",
+        "2.6.4-tuxcare.2",
+        "2.6.4-tuxcare.3",
+        "2.6.4-tuxcare.4",
+        "2.6.4-tuxcare.5",
+        "2.6.4-tuxcare.6",
+        "2.6.4-tuxcare.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.6.4",
+          "fixed_version": "2.6.4-tuxcare.8"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.hadoop:hadoop-main",
+        "purl": "pkg:maven/org.apache.hadoop/hadoop-main"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.4"
+            },
+            {
+              "fixed": "2.6.4-tuxcare.8"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.6.4",
+        "2.6.4-tuxcare.1",
+        "2.6.4-tuxcare.2",
+        "2.6.4-tuxcare.3",
+        "2.6.4-tuxcare.4",
+        "2.6.4-tuxcare.5",
+        "2.6.4-tuxcare.6",
+        "2.6.4-tuxcare.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.6.4",
+          "fixed_version": "2.6.4-tuxcare.8"
+        }
+      }
+    }
+  ]
+}
