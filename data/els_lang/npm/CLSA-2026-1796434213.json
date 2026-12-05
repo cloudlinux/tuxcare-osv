@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796434213",
+  "modified": "2026-12-05T07:33:14Z",
+  "published": "2026-12-05T02:30:14Z",
+  "summary": "TuxCare security update for postcss-selector-parser (1 CVE)",
+  "details": "TuxCare rebuilt postcss-selector-parser to address 1 CVE. Fixed in 7.1.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-144684"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "postcss-selector-parser",
+        "purl": "pkg:npm/postcss-selector-parser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.1.1-tuxcare.0"
+            },
+            {
+              "fixed": "7.1.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.1.1",
+        "7.1.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.1.1",
+          "fixed_version": "7.1.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796295549",
+  "modified": "2026-12-05T07:33:14Z",
+  "published": "2026-12-03T11:59:10Z",
+  "summary": "TuxCare security update for org.springframework.ws (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.springframework.ws packages to address 1 CVE. Fixed in 3.0.1.RELEASE-tuxcare.3.",
+  "upstream": [
+    "CVE-2019-3773"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ws:spring-ws",
+        "purl": "pkg:maven/org.springframework.ws/spring-ws"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.1.RELEASE"
+            },
+            {
+              "fixed": "3.0.1.RELEASE-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.1.RELEASE",
+        "3.0.1.RELEASE-tuxcare.1",
+        "3.0.1.RELEASE-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.1.RELEASE",
+          "fixed_version": "3.0.1.RELEASE-tuxcare.3"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ws:spring-xml",
+        "purl": "pkg:maven/org.springframework.ws/spring-xml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.1.RELEASE"
+            },
+            {
+              "fixed": "3.0.1.RELEASE-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.1.RELEASE",
+        "3.0.1.RELEASE-tuxcare.1",
+        "3.0.1.RELEASE-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.1.RELEASE",
+          "fixed_version": "3.0.1.RELEASE-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792236019",
+  "modified": "2026-12-05T07:33:14Z",
+  "published": "2026-10-17T11:20:19Z",
+  "summary": "TuxCare security update for handlebars (2 CVEs)",
+  "details": "TuxCare rebuilt handlebars to address 2 CVEs. Fixed in 1.0.12-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-33940",
+    "CVE-2026-33941"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "handlebars",
+        "purl": "pkg:npm/handlebars"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.12-tuxcare.0"
+            },
+            {
+              "fixed": "1.0.12-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.0.12",
+        "1.0.12-tuxcare.1",
+        "1.0.12-tuxcare.2",
+        "1.0.12-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.0.12",
+          "fixed_version": "1.0.12-tuxcare.4"
+        }
+      }
+    }
+  ]
+}
