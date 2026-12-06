@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796492913",
+  "modified": "2026-12-06T02:50:21Z",
+  "published": "2026-12-05T18:48:34Z",
+  "summary": "TuxCare security update for org.apache.shiro:shiro-web (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.shiro:shiro-web to address 1 CVE. Fixed in 1.9.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2023-46750"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.shiro:shiro-web",
+        "purl": "pkg:maven/org.apache.shiro/shiro-web"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.1"
+            },
+            {
+              "fixed": "1.9.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.9.1",
+        "1.9.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.9.1",
+          "fixed_version": "1.9.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796493914",
+  "modified": "2026-12-06T02:50:21Z",
+  "published": "2026-12-05T19:05:15Z",
+  "summary": "TuxCare security update for tar-fs (1 CVE)",
+  "details": "TuxCare rebuilt tar-fs to address 1 CVE. Fixed in 3.1.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-145489"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "tar-fs",
+        "purl": "pkg:npm/tar-fs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.2-tuxcare.0"
+            },
+            {
+              "fixed": "3.1.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.2",
+          "fixed_version": "3.1.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796493566",
+  "modified": "2026-12-06T02:50:21Z",
+  "published": "2026-12-05T18:59:27Z",
+  "summary": "TuxCare security update for com.google.guava:guava (1 CVE)",
+  "details": "TuxCare rebuilt com.google.guava:guava to address 1 CVE. Fixed in 23.6.1-jre-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-2976"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.guava:guava",
+        "purl": "pkg:maven/com.google.guava/guava"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.6.1-jre"
+            },
+            {
+              "fixed": "23.6.1-jre-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "23.6.1-jre"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "23.6.1-jre",
+          "fixed_version": "23.6.1-jre-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

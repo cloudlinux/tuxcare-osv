@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796505403",
+  "modified": "2026-12-06T02:50:21Z",
+  "published": "2026-12-05T22:16:44Z",
+  "summary": "TuxCare security update for commons-io:commons-io (1 CVE)",
+  "details": "TuxCare rebuilt commons-io:commons-io to address 1 CVE. Fixed in 1.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-29425"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "commons-io:commons-io",
+        "purl": "pkg:maven/commons-io/commons-io"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1"
+            },
+            {
+              "fixed": "1.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1",
+          "fixed_version": "1.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
