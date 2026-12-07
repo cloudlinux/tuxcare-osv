@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796654555",
+  "summary": "frr: Fix of CVE-2026-119776",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "frr",
+        "purl": "pkg:rpm/tuxcare/frr?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.5.3-9.el9_6.1.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "frr-selinux",
+        "purl": "pkg:rpm/tuxcare/frr-selinux?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.5.3-9.el9_6.1.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-119776"
+  ],
+  "published": "2026-12-07T14:42:37Z",
+  "modified": "2026-12-07T14:43:04Z",
+  "details": "- CVE-2026-119776: drop OSPFv3 packets whose source is not link-local or\n  whose destination is neither link-local nor an OSPFv3 multicast group,\n  and multicast packets with a hop limit other than 1\n- Fix build with bison that rejects paths in %defines/%output",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1796654555.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119776",
+      "type": "ADVISORY"
+    }
+  ]
+}

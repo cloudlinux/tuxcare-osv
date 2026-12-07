@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795452480",
-  "summary": "Fix CVE(s): CVE-2024-41935, CVE-2024-44941, CVE-2025-38679, CVE-2026-43279",
+  "summary": "Fix of 5 CVEs",
   "affected": [
     {
       "package": {
@@ -446,6 +446,26 @@
     {
       "package": {
         "ecosystem": "TuxCare:Debian:11",
+        "name": "usbip",
+        "purl": "pkg:deb/tuxcare/usbip?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0+5.10.274-4+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
         "name": "linux-headers-5.10.0-58-arm64",
         "purl": "pkg:deb/tuxcare/linux-headers-5.10.0-58-arm64?distro=debian-11"
       },
@@ -732,9 +752,9 @@
     "CVE-2026-46194",
     "CVE-2026-63812"
   ],
-  "published": "2026-11-23T16:48:36Z",
-  "modified": "2026-11-29T18:55:37Z",
-  "details": "   * Bump kernel ABI to 58: ship the ELS kernel as 5.10.0-58-*, distinct from\n     the prior 5.10.0-57.\n   * CVE-2024-41935\n     - f2fs: fix to shrink read extent node in batches {CVE-2024-41935}\n   * CVE-2024-44941\n     - f2fs: fix to cover read extent cache access with lock\n       {CVE-2024-44941}\n   * CVE-2025-38679\n     - media: venus: Replace one-element arrays with flexible-array\n       members {CVE-2025-38679}\n     - media: venus: Fix OOB read due to missing payload bound check\n       {CVE-2025-38679}\n   * CVE-2026-43279\n     - ALSA: usb-audio: Add sanity check for OOB writes at silencing\n       {CVE-2026-43279}\n   * CVE-2026-46194\n     - f2fs: fix node_cnt race between extent node destroy and writeback\n       {CVE-2026-46194}\n   * CVE-2026-63812\n     - f2fs: fix incorrect FI_NO_EXTENT handling in\n       __destroy_extent_node() {CVE-2026-63812}\n   * Miscellaneous upstream changes\n     - sctp: hold transport reference across connect wait",
+  "published": "2026-11-23T16:48:03Z",
+  "modified": "2026-12-07T16:43:27Z",
+  "details": "* Bump kernel ABI to 58: ship the ELS kernel as 5.10.0-58-*, distinct from\n     the prior 5.10.0-57.\n   * CVE-2024-41935\n     - f2fs: fix to shrink read extent node in batches {CVE-2024-41935}\n   * CVE-2024-44941\n     - f2fs: fix to cover read extent cache access with lock\n       {CVE-2024-44941}\n   * CVE-2025-38679\n     - media: venus: Replace one-element arrays with flexible-array\n       members {CVE-2025-38679}\n     - media: venus: Fix OOB read due to missing payload bound check\n       {CVE-2025-38679}\n   * CVE-2026-43279\n     - ALSA: usb-audio: Add sanity check for OOB writes at silencing\n       {CVE-2026-43279}\n   * CVE-2026-46194\n     - f2fs: fix node_cnt race between extent node destroy and writeback\n       {CVE-2026-46194}\n   * CVE-2026-63812\n     - f2fs: fix incorrect FI_NO_EXTENT handling in\n       __destroy_extent_node() {CVE-2026-63812}\n   * Miscellaneous upstream changes\n     - sctp: hold transport reference across connect wait",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1795452480.html",
@@ -757,11 +777,7 @@
       "type": "ADVISORY"
     },
     {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46194",
-      "type": "ADVISORY"
-    },
-    {
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63812",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99822",
       "type": "ADVISORY"
     }
   ]

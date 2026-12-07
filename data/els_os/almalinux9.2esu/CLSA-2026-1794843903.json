@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794843903",
-  "summary": "kernel: Fix of 40 CVEs",
+  "summary": "kernel: Fix of 43 CVEs",
   "affected": [
     {
       "package": {
@@ -1134,8 +1134,8 @@
     "CVE-2024-41055",
     "CVE-2023-52489"
   ],
-  "published": "2026-11-16T15:45:59Z",
-  "modified": "2026-12-02T04:51:59Z",
+  "published": "2026-11-16T15:45:06Z",
+  "modified": "2026-12-07T12:36:50Z",
   "details": "- HID: uclogic: fix use-after-free of inrange_timer on remove {CVE-2026-80766}\n- nvmet-tcp: Do not WARN on remotely-controlled oversized SGL allocations {CVE-2026-80788}\n- Bluetooth: serialize accept_q access {CVE-2026-52918}\n- bpf, skmsg: fix verdict sk_data_ready racing with ktls rx {CVE-2026-64025}\n- scsi: mpi3mr: Synchronous access b/w reset and tm thread for reply queue {CVE-2025-37861}\n- scsi: mpi3mr: ioctl timeout when disabling/enabling interrupt {CVE-2025-37861}\n- fuse: fix invalidate lock leak on setattr writeback failure {CVE-2026-80856}\n- ALSA: dummy: Check card index validity at probe {CVE-2026-80812}\n- inet: reject unhashed sockets during established lookups {CVE-2026-99288}\n- tcp: Fix potential UAF in reqsk_timer_handler(). {CVE-2026-99270}\n- tcp: Don't call reqsk_fastopen_remove() in tcp_conn_request(). {CVE-2025-40186}\n- tcp: Fix use-after-free of nreq in reqsk_timer_handler(). {CVE-2024-53206}\n- xfrm: espintcp: fix UAF during close {CVE-2026-80848}\n- netfilter: nft_byteorder: remove multi-register support {CVE-2026-99285}\n- HID: core: fix number/pointer type confusion on long items {CVE-2026-80918}\n- rndis_host: add overflow check in rndis_rx_fixup() {CVE-2026-80814}\n- drm/amdkfd: fix NULL pointer bug in svm_range_set_attr {CVE-2026-63882}\n- thunderbolt: property: Cap recursion depth in __tb_property_parse_dir() {CVE-2026-63891}\n- xhci: dbgtty: Fix unregister on tty_alloc_driver() failure {CVE-2026-80923}\n- xhci: dbgtty: Fix unregister on tty_register_driver() failure {CVE-2026-80923}\n- USB: serial: option: fix slab OOB read in interrupt URB callback {CVE-2026-80827}\n- usb: core: Add lock to usb_wakeup_notification() {CVE-2026-80830}\n- net/sched: ets: use old 'nbands' while purging unused classes {CVE-2025-38684}\n- vsock: Orphan socket after transport release {CVE-2025-21755}\n- netfilter: nft_set_pipapo: release elements in clone only from destroy path {CVE-2024-26809}\n- netfilter: nf_tables: fix memleak in map from abort path {CVE-2024-27011}\n- netfilter: nft_immediate: drop chain reference counter on error {CVE-2023-3610}\n- tls: Only use data field in crypto completion function {CVE-2024-26582}\n- bpf: Defer the free of inner map when necessary {CVE-2023-52447}\n- bpf: Add map and need_defer parameters to .map_fd_put_ptr() {CVE-2023-52447}\n- rcu-tasks: Provide rcu_trace_implies_rcu_gp() {CVE-2023-52447}\n- scsi: target: Verify the iSCSI ISID is null-terminated {CVE-2026-72084}\n- scsi: target: Bound PR-OUT TransportID parsing to the received buffer {CVE-2026-72084}\n- scsi: target: core: Generate correct identifiers for PR OUT transport IDs {CVE-2026-72084}\n- xprtrdma: Fix ep kref imbalance on ADDR_CHANGE {CVE-2026-72469}\n- rpcrdma: fix handling for RDMA_CM_EVENT_DEVICE_REMOVAL {CVE-2026-72469}\n- KEYS: fix overflow in keyctl_pkey_params_get_2() {CVE-2026-63824}\n- KEYS: fix length validation in keyctl_pkey_params_get_2() {CVE-2026-63824}\n- perf/arm-cmn: Reject unsupported hardware configurations {CVE-2026-43150}\n- perf/arm-cmn: Ensure dtm_idx is big enough {CVE-2026-43150}\n- drm/amdkfd: Fix OOB memory exposure in get_wave_state() {CVE-2026-97496}\n- drm/amdkfd: Update context save handling for multi XCC setup (v2) {CVE-2026-97496}\n- net: reject a negative TCP header offset in qdisc_pkt_len_segs_init() {CVE-2026-53091}\n- net: iptunnel: fix stale transport header during tunnel decapsulation {CVE-2026-98401}\n- xfrm: Don't clobber inner headers when already set {CVE-2026-53091}\n- net: pull headers in qdisc_pkt_len_segs_init() {CVE-2026-53091}\n- net: account for encap headers in qdisc pkt len {CVE-2026-53091}\n- sch_cake: do not use skb_mac_header() in cake_overhead() {CVE-2026-53091}\n- net: do not use skb_mac_header() in qdisc_pkt_len_init() {CVE-2026-53091}\n- xfrm: Fix the usage of skb->sk {CVE-2026-98241}\n- wifi: mac80211: defer link RX stats percpu free to RCU {CVE-2026-68409}\n- ALSA: pcm: Add refcount for races between drain and unlink {CVE-2026-80716}\n- ALSA: core: Serialize snd_refcount put and sync {CVE-2026-80716}\n- ALSA: Add simple refcount helper functions {CVE-2026-80716}\n- ALSA: pcm: Unlink substreams before releasing them {CVE-2026-80716}\n- ALSA: pcm: wake linked drain waiters on unlink {CVE-2026-80716}\n- ALSA: PCM: Fix wait queue list corruption in snd_pcm_drain() on linked streams {CVE-2026-53242}\n- ACPICA: Add package limit checks in parser functions {CVE-2026-97449}\n- Bluetooth: L2CAP: Fix L2CAP_ECRED_CONN_RSP response {CVE-2026-98108}\n- Bluetooth: L2CAP: fix chan ref leak in l2cap_chan_timeout() on !conn {CVE-2026-63948}\n- Bluetooth: l2cap: fix null-ptr-deref in l2cap_chan_timeout {CVE-2024-27399}\n- Bluetooth: L2CAP: hold chan in l2cap_ecred_conn_rsp() {CVE-2026-63975}\n- Bluetooth: L2CAP: Fix possible crash on l2cap_ecred_conn_rsp {CVE-2026-63975}\n- netfilter: nft_chain_filter: handle NETDEV_UNREGISTER for inet/ingress basechain {CVE-2024-26808}\n- pinmux: fix race causing mux_owner NULL with active mux_usecount {CVE-2025-38632}\n- pinmux: Use sequential access to access desc->pinmux data {CVE-2024-47141}\n- mm: prevent derefencing NULL ptr in pfn_section_valid() {CVE-2024-41055}\n- mm/sparsemem: fix race in accessing memory_section->usage {CVE-2023-52489}",
   "references": [
     {
@@ -1180,6 +1180,18 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-38684",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139351",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139361",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142907",
       "type": "ADVISORY"
     },
     {

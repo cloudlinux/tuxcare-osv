@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796666669",
+  "summary": "fltk: Fix of 3 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "fltk",
+        "purl": "pkg:rpm/tuxcare/fltk?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.8-1.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "fltk-devel",
+        "purl": "pkg:rpm/tuxcare/fltk-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.8-1.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "fltk-fluid",
+        "purl": "pkg:rpm/tuxcare/fltk-fluid?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.8-1.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "fltk-static",
+        "purl": "pkg:rpm/tuxcare/fltk-static?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.8-1.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-116723",
+    "CVE-2026-116724",
+    "CVE-2026-135433"
+  ],
+  "published": "2026-12-07T18:04:30Z",
+  "modified": "2026-12-07T18:05:11Z",
+  "details": "- CVE-2026-116723: stack buffer overflow in Fl_BMP_Image() colormap read\n- CVE-2026-116724: integer overflow in Fl_BMP_Image() buffer allocation\n- CVE-2026-135433: integer overflow in Fl_BMP_Image() row pointer math",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1796666669.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116723",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116724",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135433",
+      "type": "ADVISORY"
+    }
+  ]
+}

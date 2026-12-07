@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796647350",
+  "summary": "Fix CVE(s): CVE-2026-41142",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libopenexr-dev",
+        "purl": "pkg:deb/tuxcare/libopenexr-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.0-11.1ubuntu1.9+tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libopenexr22",
+        "purl": "pkg:deb/tuxcare/libopenexr22?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.0-11.1ubuntu1.9+tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "openexr",
+        "purl": "pkg:deb/tuxcare/openexr?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.0-11.1ubuntu1.9+tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "openexr-doc",
+        "purl": "pkg:deb/tuxcare/openexr-doc?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.0-11.1ubuntu1.9+tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-41142"
+  ],
+  "published": "2026-12-07T12:42:32Z",
+  "modified": "2026-12-07T12:43:00Z",
+  "details": "* SECURITY UPDATE: Integer overflow in ImageChannel::resize() pixel count\n     - debian/patches/CVE-2026-41142.patch: reject sampling rates below 1\n       and compute the pixel count in 64 bits, rejecting values above\n       SIZE_MAX, in IlmImfUtil/ImfImageChannel.cpp.\n     - CVE-2026-41142",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796647350.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41142",
+      "type": "ADVISORY"
+    }
+  ]
+}

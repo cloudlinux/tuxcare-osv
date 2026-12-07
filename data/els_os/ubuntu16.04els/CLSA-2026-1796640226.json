@@ -328,7 +328,7 @@
     "CVE-2026-105437"
   ],
   "published": "2026-12-07T10:43:47Z",
-  "modified": "2026-12-07T10:44:29Z",
+  "modified": "2026-12-07T13:44:38Z",
   "details": "* SECURITY UPDATE: heap overflow computing the merge buffer size for\n     very large conflicting inputs\n     - debian/patches/CVE-2026-105437.patch: compute the merge result size\n       in size_t with overflow-checked st_add*() in xdiff/xmerge.c, make\n       xdiff use git-compat-util.h and add st_add5() to git-compat-util.h\n     - CVE-2026-105437",
   "references": [
     {
