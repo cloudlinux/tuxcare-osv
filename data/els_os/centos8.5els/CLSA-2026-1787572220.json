@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1787572220",
-  "summary": "kernel: Fix of 18 CVEs",
+  "summary": "kernel: Fix of 19 CVEs",
   "affected": [
     {
       "package": {
@@ -471,7 +471,7 @@
     "CVE-2026-64564"
   ],
   "published": "2026-08-24T11:50:21Z",
-  "modified": "2026-10-18T03:34:29Z",
+  "modified": "2026-12-07T10:45:30Z",
   "details": "- FIX: tls: Use __sk_dst_get() and dst_dev_rcu() in get_netdev_for_sock(). {CVE-2025-40149}\n- mpls: Use in6_dev_rcu() and dev_net_rcu() in mpls_forward() and mpls_xmit().\n- net: l3mdev: use skb_dst_dev_rcu() in l3mdev_l3_out()\n- ipv4: start using dst_dev_rcu()\n- tcp: use dst_dev_rcu() in tcp_fastopen_active_disable_ofo_check() {CVE-2025-68188}\n- tcp_metrics: use dst_dev_net_rcu() {CVE-2025-40075}\n- net: use dst_dev_rcu() in sk_setup_caps() {CVE-2025-40170}\n- udp6: Fix race condition in udp6_sendmsg & connect\n- ipv6: use RCU in ip6_output() {CVE-2025-40158}\n- ipv6: use RCU in ip6_xmit() {CVE-2025-40135}\n- ipv6: start using dst_dev_rcu()\n- net: dst: introduce dst->dev_rcu\n- neighbour: accept plain RCU readers in ___neigh_lookup_noref() {CVE-2025-40158}\n- net: Add locking to protect skb->dev access in ip_output\n- ipv6: adopt skb_dst_dev() and skb_dst_dev_net[_rcu]() helpers\n- ipv6: adopt dst_dev() helper\n- ipv4: adopt dst_dev, skb_dst_dev and skb_dst_dev_net[_rcu]\n- net: dst: add four helpers to annotate data-races around dst->dev\n- tcp: convert to dev_net_rcu()\n- tcp: fix potential race in tcp_v6_syn_recv_sock() {CVE-2026-43198}\n- ndisc: ndisc_send_redirect() cleanup\n- ndisc: ndisc_send_redirect() must use dev_get_by_index_rcu()\n- ipv4: use RCU protection in ip_dst_mtu_maybe_forward()\n- ipv6: icmp: convert to dev_net_rcu()\n- ipv4: icmp: convert to dev_net_rcu()\n- ipv4: use RCU protection in __ip_rt_update_pmtu() {CVE-2025-21766}\n- ipv6: use RCU protection in ip6_default_advmss() {CVE-2025-21765}\n- fix: ndisc: use RCU protection in ndisc_alloc_skb() {CVE-2025-21764}\n- neighbour: use RCU protection in __neigh_notify() {CVE-2025-21763}\n- arp: use RCU protection in arp_xmit() {CVE-2025-21762}\n- openvswitch: use RCU protection in ovs_vport_cmd_fill_info() {CVE-2025-21761}\n- ndisc: extend RCU protection in ndisc_send_skb() {CVE-2025-21760}\n- ipv6: mcast: extend RCU protection in igmp6_send() {CVE-2025-21759}\n- ipv6: mcast: add RCU protection to mld_newpack() {CVE-2025-21758}\n- ipv4: use RCU protection in rt_is_expired()\n- ipv4: use RCU protection in inet_select_addr()\n- ipv4: add RCU protection to ip4_dst_hoplimit()\n- flow_dissector: use RCU protection to fetch dev_net()\n- net: add dev_net_rcu() helper\n- net: treat possible_net_t net pointer as an RCU one and add read_pnet_rcu()\n- Revert \"net: add dst_dev_rcu() helper for safe dst->dev access\"\n- Revert \"net: use dst_dev_rcu() in sk_setup_caps() {CVE-2025-40170}\"\n- Revert \"ipv6: use RCU for dst->dev access in ip6_xmit, ip6_output, ip6_finish_output2 {CVE-2025-40135} {CVE-2025-40158}\"\n- nvmet-tcp: propagate nvmet_tcp_build_pdu_iovec() errors to its callers {CVE-2026-23112}\n- Buffer overflow in drivers/xen/sys-hypervisor.c {CVE-2026-31786}\n- xen/privcmd: fix double free via VMA splitting {CVE-2026-31787}\n- dlm: validate length in dlm_search_rsb_tree {CVE-2026-43125}\n- nvmet-tcp: add bounds checks in nvmet_tcp_build_pdu_iovec {CVE-2026-23112}\n- NFSv4: include MAY_WRITE in open permission mask for O_TRUNC {CVE-2026-64298}\n- fuse: re-lock request before returning from fuse_ref_folio() {CVE-2026-64266}\n- drop_monitor: fix size calculations for 64-bit attributes {CVE-2026-68287}\n- sctp: don't free the ASCONF's own transport in DEL-IP processing {CVE-2026-64564}",
   "references": [
     {
@@ -508,6 +508,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40074",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-40075",
       "type": "ADVISORY"
     },
     {

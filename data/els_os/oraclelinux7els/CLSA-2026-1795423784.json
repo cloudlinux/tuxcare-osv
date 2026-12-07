@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795423784",
-  "summary": "kernel-uek: Fix of 13 CVEs",
+  "summary": "kernel-uek: Fix of 14 CVEs",
   "affected": [
     {
       "package": {
@@ -239,8 +239,8 @@
     "CVE-2026-68432",
     "CVE-2026-68142"
   ],
-  "published": "2026-11-23T08:50:18Z",
-  "modified": "2026-11-23T08:50:18Z",
+  "published": "2026-11-23T08:49:46Z",
+  "modified": "2026-12-07T10:54:35Z",
   "details": "- iommu/amd: Bound the early ACPI HID map {CVE-2026-68325}\n- USB: chaoskey: Fix slab-use-after-free in chaoskey_release() {CVE-2026-64455}\n- Bluetooth: HIDP: fix missing length checks in hidp_input_report() {CVE-2026-63947}\n- Bluetooth: RFCOMM: validate skb length in MCC handlers {CVE-2026-53254}\n- net: use dst_dev_rcu() in sk_setup_caps() {CVE-2025-40170}\n- ipv4: use RCU protection in ip_dst_mtu_maybe_forward() {CVE-2025-40170}\n- ipv4: add RCU protection to ip4_dst_hoplimit() {CVE-2025-40170}\n- ip6: vti: Use ip6_tnl.net in vti6_siocdevprivate(). {CVE-2026-63921}\n- ip6: vti: Use ip6_tnl.net in vti6_changelink(). {CVE-2026-63917}\n- net: ipip: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-72053}\n- net: sit: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-72061}\n- net: ip6_gre: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-72052}\n- net: ip_gre: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-63829}\n- vxlan: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-68432}\n- geneve: require CAP_NET_ADMIN in the device netns for changelink {CVE-2026-68142}\n- sctp: hold transport reference across connect wait",
   "references": [
     {
@@ -297,6 +297,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72061",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99822",
       "type": "ADVISORY"
     }
   ]

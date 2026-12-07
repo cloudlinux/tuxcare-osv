@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792537208",
-  "summary": "libevent: Fix of 6 CVEs",
+  "summary": "libevent: Fix of 8 CVEs",
   "affected": [
     {
       "package": {
@@ -72,7 +72,7 @@
     "CVE-2026-63382"
   ],
   "published": "2026-10-20T23:00:10Z",
-  "modified": "2026-12-04T18:56:13Z",
+  "modified": "2026-12-07T11:41:44Z",
   "details": "- CVE-2026-63383: fix out-of-bounds read in decode_tag_internal\n- CVE-2026-63384: reject payload lengths above INT_MAX in evtag_unmarshal_header\n- CVE-2026-63387: fix off-by-one stack buffer overflow in dnsname_to_labels\n- CVE-2026-63385: reject HTTP header values containing CR or LF\n- CVE-2026-63382: reject ambiguous Transfer-Encoding/Content-Length headers and require CRLF in chunked framing",
   "references": [
     {
@@ -81,6 +81,14 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10195",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10196",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10197",
       "type": "ADVISORY"
     },
     {
