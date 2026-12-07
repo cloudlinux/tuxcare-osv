@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796648251",
+  "modified": "2026-12-07T20:59:48Z",
+  "published": "2026-12-07T13:57:32Z",
+  "summary": "TuxCare security update for spin.js (1 CVE)",
+  "details": "TuxCare rebuilt spin.js to address 1 CVE. Fixed in 2.3.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-3884"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "spin.js",
+        "purl": "pkg:npm/spin.js"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.3.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.2",
+          "fixed_version": "2.3.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
