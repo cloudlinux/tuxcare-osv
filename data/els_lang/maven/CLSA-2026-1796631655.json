@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796631655",
+  "modified": "2026-12-07T14:25:11Z",
+  "published": "2026-12-07T09:20:55Z",
+  "summary": "TuxCare security update for org.apache.axis:axis (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.axis:axis to address 1 CVE. Fixed in 1.4-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-90436"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.axis:axis",
+        "purl": "pkg:maven/org.apache.axis/axis"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4"
+            },
+            {
+              "fixed": "1.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4",
+        "1.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4",
+          "fixed_version": "1.4-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

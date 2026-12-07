@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796622692",
+  "modified": "2026-12-07T14:25:11Z",
+  "published": "2026-12-07T06:51:33Z",
+  "summary": "TuxCare security update for certifi (2 CVEs)",
+  "details": "TuxCare rebuilt certifi to address 2 CVEs. Fixed in 2023.7.22+tuxcare.4.",
+  "upstream": [
+    "CVE-2026-144304",
+    "GHSA-6q48-6c7w-9gw2"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:PyPI",
+        "name": "certifi",
+        "purl": "pkg:pypi/certifi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2023.7.22"
+            },
+            {
+              "fixed": "2023.7.22+tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2023.7.22",
+        "2023.7.22+tuxcare.3",
+        "2023.7.22.post1+tuxcare",
+        "2023.7.22.post2+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2023.7.22",
+          "fixed_version": "2023.7.22+tuxcare.4"
+        }
+      }
+    }
+  ]
+}
