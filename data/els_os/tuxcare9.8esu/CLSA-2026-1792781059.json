@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792781059",
-  "summary": "tigervnc: Fix of 3 CVEs",
+  "summary": "tigervnc: Fix of 7 CVEs",
   "affected": [
     {
       "package": {
@@ -150,11 +150,27 @@
     "CVE-2026-93519"
   ],
   "published": "2026-10-23T18:44:25Z",
-  "modified": "2026-10-23T18:46:28Z",
+  "modified": "2026-12-08T17:10:26Z",
   "details": "- CVE-2026-93517: rebuild against xorg-x11-server-source 1.20.11-34.el9_8.5\n  (GLX RenderLarge heap buffer overflow)\n- CVE-2026-93518: rebuild against xorg-x11-server-source 1.20.11-34.el9_8.5\n  (XKB ResizeKeyType numeric truncation)\n- CVE-2026-93519: rebuild against xorg-x11-server-source 1.20.11-34.el9_8.5\n  (XFixes pointer barrier event list buffer overflow)\n- Exclude i686: the buildroot has no pkgconfig(xkbcomp) and AlmaLinux 9\n  does not ship tigervnc.i686",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1792781059.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5380",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-49178",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50262",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50263",
       "type": "ADVISORY"
     },
     {

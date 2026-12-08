@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796742837",
+  "summary": "Update of dnsmasq",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS-Stream:8",
+        "name": "dnsmasq",
+        "purl": "pkg:rpm/tuxcare/dnsmasq?distro=centos-stream-8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.79-33.el8.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS-Stream:8",
+        "name": "dnsmasq-utils",
+        "purl": "pkg:rpm/tuxcare/dnsmasq-utils?distro=centos-stream-8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.79-33.el8.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-4890"
+  ],
+  "published": "2026-12-08T15:13:58Z",
+  "modified": "2026-12-08T15:14:16Z",
+  "details": "- CVE-2026-4890: check each NSEC/NSEC3 type-bitmap window against the\n  remaining RDATA length\n- Harden get_rdata(), the NSEC next-name and the SOA MNAME/RNAME and\n  numeric-field length checks against data running past RDLEN\n- Harden check_source() against client subnet options running past the\n  OPT record or shorter than 4 bytes\n- Fix an endless loop in DHCPv6 tag handling: drop relay messages with\n  more than one encapsulated message and link each user/vendor class\n  tag only once",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos-stream8els/CLSA-2026-1796742837.html",
+      "type": "ADVISORY"
+    }
+  ]
+}
