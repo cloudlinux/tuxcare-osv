@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796702287",
+  "modified": "2026-12-08T08:09:52Z",
+  "published": "2026-12-08T04:58:08Z",
+  "summary": "TuxCare security update for commons-net:commons-net (1 CVE)",
+  "details": "TuxCare rebuilt commons-net:commons-net to address 1 CVE. Fixed in 2.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-37533"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "commons-net:commons-net",
+        "purl": "pkg:maven/commons-net/commons-net"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0"
+            },
+            {
+              "fixed": "2.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0",
+          "fixed_version": "2.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

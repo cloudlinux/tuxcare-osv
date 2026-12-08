@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796696180",
+  "modified": "2026-12-08T08:09:52Z",
+  "published": "2026-12-08T03:16:21Z",
+  "summary": "TuxCare security update for org.mongodb (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.mongodb packages to address 1 CVE. Fixed in 4.0.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-20328"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.mongodb:mongodb-driver-legacy",
+        "purl": "pkg:maven/org.mongodb/mongodb-driver-legacy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.5"
+            },
+            {
+              "fixed": "4.0.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.0.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.0.5",
+          "fixed_version": "4.0.5-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.mongodb:mongodb-driver-sync",
+        "purl": "pkg:maven/org.mongodb/mongodb-driver-sync"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.5"
+            },
+            {
+              "fixed": "4.0.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.0.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.0.5",
+          "fixed_version": "4.0.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

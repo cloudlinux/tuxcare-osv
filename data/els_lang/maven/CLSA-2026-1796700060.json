@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796700060",
+  "modified": "2026-12-08T08:09:52Z",
+  "published": "2026-12-08T04:21:01Z",
+  "summary": "TuxCare security update for org.owasp.esapi:esapi (1 CVE)",
+  "details": "TuxCare rebuilt org.owasp.esapi:esapi to address 1 CVE. Fixed in 2.0.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2022-23457"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.owasp.esapi:esapi",
+        "purl": "pkg:maven/org.owasp.esapi/esapi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.1"
+            },
+            {
+              "fixed": "2.0.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.1",
+        "2.0.1-tuxcare.1",
+        "2.0.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.1",
+          "fixed_version": "2.0.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
