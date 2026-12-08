@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796222861",
-  "summary": "Fix CVE(s): CVE-2023-51580, CVE-2023-51589, CVE-2023-51592, CVE-2023-51596",
+  "summary": "Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -165,17 +165,25 @@
     }
   ],
   "upstream": [
-    "CVE-2023-51580",
     "CVE-2023-51589",
     "CVE-2023-51592",
+    "CVE-2023-51580",
     "CVE-2023-51596"
   ],
   "published": "2026-12-02T14:47:42Z",
-  "modified": "2026-12-02T14:48:15Z",
+  "modified": "2026-12-08T10:45:14Z",
   "details": "* SECURITY UPDATE: out-of-bounds read in AVRCP media item names\n     - debian/patches/CVE-2023-51589_CVE-2023-51592.patch: bound the name\n       copy in parse_media_element() and parse_media_folder().\n     - CVE-2023-51589\n     - CVE-2023-51592\n   * SECURITY UPDATE: out-of-bounds read in AVRCP attribute lists\n     - debian/patches/CVE-2023-51580.patch: bound\n       avrcp_parse_attribute_list() by the received bytes.\n     - CVE-2023-51580\n   * SECURITY UPDATE: heap buffer overflow in PBAP client parameters\n     - debian/patches/CVE-2023-51596.patch: check the counter and database\n       identifier lengths in read_version() and read_databaseid().\n     - CVE-2023-51596",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796222861.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-50229",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-50230",
       "type": "ADVISORY"
     },
     {
