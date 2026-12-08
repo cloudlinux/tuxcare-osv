@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796720885",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T10:08:06Z",
+  "summary": "TuxCare security update for file-type (1 CVE)",
+  "details": "TuxCare rebuilt file-type to address 1 CVE. Fixed in 15.0.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-36313"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "file-type",
+        "purl": "pkg:npm/file-type"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.0.1-tuxcare.0"
+            },
+            {
+              "fixed": "15.0.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "15.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "15.0.1",
+          "fixed_version": "15.0.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

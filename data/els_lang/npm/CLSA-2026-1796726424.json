@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796726424",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T11:40:25Z",
+  "summary": "TuxCare security update for websocket-driver (1 CVE)",
+  "details": "TuxCare rebuilt websocket-driver to address 1 CVE. Fixed in 0.7.4-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-144293"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "websocket-driver",
+        "purl": "pkg:npm/websocket-driver"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.7.4-tuxcare.0"
+            },
+            {
+              "fixed": "0.7.4-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.7.4",
+        "0.7.4-tuxcare.1",
+        "0.7.4-tuxcare.2",
+        "0.7.4-tuxcare.3",
+        "0.7.4-tuxcare.4",
+        "0.7.4-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.7.4",
+          "fixed_version": "0.7.4-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

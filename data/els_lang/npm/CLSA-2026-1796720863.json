@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796720863",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T10:07:44Z",
+  "summary": "TuxCare security update for set-value (1 CVE)",
+  "details": "TuxCare rebuilt set-value to address 1 CVE. Fixed in 0.4.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-23440"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "set-value",
+        "purl": "pkg:npm/set-value"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.4.3-tuxcare.0"
+            },
+            {
+              "fixed": "0.4.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.4.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.4.3",
+          "fixed_version": "0.4.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

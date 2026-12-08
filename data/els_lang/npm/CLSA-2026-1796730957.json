@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796730957",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T12:55:58Z",
+  "summary": "TuxCare security update for webpack (3 CVEs)",
+  "details": "TuxCare rebuilt webpack to address 3 CVEs. Fixed in 5.71.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-28154",
+    "CVE-2025-68157",
+    "CVE-2025-68458"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "webpack",
+        "purl": "pkg:npm/webpack"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.71.0-tuxcare.0"
+            },
+            {
+              "fixed": "5.71.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.71.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.71.0",
+          "fixed_version": "5.71.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

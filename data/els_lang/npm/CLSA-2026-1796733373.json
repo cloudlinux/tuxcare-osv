@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796733373",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T13:36:14Z",
+  "summary": "TuxCare security update for graphql (1 CVE)",
+  "details": "TuxCare rebuilt graphql to address 1 CVE. Fixed in 16.5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-26144"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "graphql",
+        "purl": "pkg:npm/graphql"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.5.0-tuxcare.0"
+            },
+            {
+              "fixed": "16.5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "16.5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "16.5.0",
+          "fixed_version": "16.5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

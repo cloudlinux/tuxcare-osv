@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796723302",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T10:48:23Z",
+  "summary": "TuxCare security update for jsondiffpatch (2 CVEs)",
+  "details": "TuxCare rebuilt jsondiffpatch to address 2 CVEs. Fixed in 0.6.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-9910",
+    "CVE-2026-8657"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "jsondiffpatch",
+        "purl": "pkg:npm/jsondiffpatch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.6.0-tuxcare.0"
+            },
+            {
+              "fixed": "0.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.6.0",
+          "fixed_version": "0.6.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

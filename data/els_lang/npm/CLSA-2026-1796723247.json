@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796723247",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T10:47:28Z",
+  "summary": "TuxCare security update for pacote (1 CVE)",
+  "details": "TuxCare rebuilt pacote to address 1 CVE. Fixed in 21.3.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-9496"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "pacote",
+        "purl": "pkg:npm/pacote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3.1-tuxcare.0"
+            },
+            {
+              "fixed": "21.3.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "21.3.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "21.3.1",
+          "fixed_version": "21.3.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796720840",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T10:07:20Z",
+  "summary": "TuxCare security update for shell-quote (1 CVE)",
+  "details": "TuxCare rebuilt shell-quote to address 1 CVE. Fixed in 1.8.4-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-13311"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "shell-quote",
+        "purl": "pkg:npm/shell-quote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.8.4-tuxcare.0"
+            },
+            {
+              "fixed": "1.8.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.8.4",
+        "1.8.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.8.4",
+          "fixed_version": "1.8.4-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

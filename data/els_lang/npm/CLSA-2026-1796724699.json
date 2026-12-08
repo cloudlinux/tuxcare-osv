@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796724699",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T11:11:40Z",
+  "summary": "TuxCare security update for yaml (1 CVE)",
+  "details": "TuxCare rebuilt yaml to address 1 CVE. Fixed in 2.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-33532"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "yaml",
+        "purl": "pkg:npm/yaml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.2",
+          "fixed_version": "2.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796725544",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T11:25:45Z",
+  "summary": "TuxCare security update for async (1 CVE)",
+  "details": "TuxCare rebuilt async to address 1 CVE. Fixed in 2.5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-43138"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "async",
+        "purl": "pkg:npm/async"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.5.0",
+          "fixed_version": "2.5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

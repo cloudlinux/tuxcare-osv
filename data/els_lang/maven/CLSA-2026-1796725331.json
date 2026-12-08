@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796725331",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T11:22:11Z",
+  "summary": "TuxCare security update for org.asynchttpclient:async-http-client (1 CVE)",
+  "details": "TuxCare rebuilt org.asynchttpclient:async-http-client to address 1 CVE. Fixed in 2.1.0-alpha26-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-107282"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.asynchttpclient:async-http-client",
+        "purl": "pkg:maven/org.asynchttpclient/async-http-client"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0-alpha26"
+            },
+            {
+              "fixed": "2.1.0-alpha26-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.0-alpha26",
+        "2.1.0-alpha26-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.0-alpha26",
+          "fixed_version": "2.1.0-alpha26-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

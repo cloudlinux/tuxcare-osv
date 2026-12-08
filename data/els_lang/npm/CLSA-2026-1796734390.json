@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796734390",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T13:53:10Z",
+  "summary": "TuxCare security update for @octokit/request-error (1 CVE)",
+  "details": "TuxCare rebuilt @octokit/request-error to address 1 CVE. Fixed in 3.0.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-25289"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@octokit/request-error",
+        "purl": "pkg:npm/%40octokit/request-error"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.3-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.3",
+          "fixed_version": "3.0.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

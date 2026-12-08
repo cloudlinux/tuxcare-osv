@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796725510",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T11:25:11Z",
+  "summary": "TuxCare security update for vite (1 CVE)",
+  "details": "TuxCare rebuilt vite to address 1 CVE. Fixed in 8.1.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-112945"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "vite",
+        "purl": "pkg:npm/vite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.4-tuxcare.0"
+            },
+            {
+              "fixed": "8.1.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.1.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.1.4",
+          "fixed_version": "8.1.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

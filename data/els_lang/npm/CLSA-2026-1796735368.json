@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796735368",
+  "modified": "2026-12-08T14:50:17Z",
+  "published": "2026-12-08T14:09:29Z",
+  "summary": "TuxCare security update for ts-deepmerge (1 CVE)",
+  "details": "TuxCare rebuilt ts-deepmerge to address 1 CVE. Fixed in 7.0.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-12644"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ts-deepmerge",
+        "purl": "pkg:npm/ts-deepmerge"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.3-tuxcare.0"
+            },
+            {
+              "fixed": "7.0.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.0.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.0.3",
+          "fixed_version": "7.0.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
