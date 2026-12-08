@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796736616",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T14:30:17Z",
+  "summary": "TuxCare security update for numpy (1 CVE)",
+  "details": "TuxCare rebuilt numpy to address 1 CVE. Fixed in 1.21.0+tuxcare.3.",
+  "upstream": [
+    "CVE-2021-41496"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:PyPI",
+        "name": "numpy",
+        "purl": "pkg:pypi/numpy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.21.0"
+            },
+            {
+              "fixed": "1.21.0+tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.21.0",
+        "1.21.0+tuxcare.2",
+        "1.21.0.post1+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.21.0",
+          "fixed_version": "1.21.0+tuxcare.3"
+        }
+      }
+    }
+  ]
+}

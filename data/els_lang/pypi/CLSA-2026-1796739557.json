@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796739557",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T15:19:18Z",
+  "summary": "TuxCare security update for setuptools (1 CVE)",
+  "details": "TuxCare rebuilt setuptools to address 1 CVE. Fixed in 59.8.0+tuxcare.4.",
+  "upstream": [
+    "GHSA-xmj3-9gf7-h52w"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:PyPI",
+        "name": "setuptools",
+        "purl": "pkg:pypi/setuptools"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "59.8.0"
+            },
+            {
+              "fixed": "59.8.0+tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "59.8.0",
+        "59.8.0+tuxcare.3",
+        "59.8.0.post1+tuxcare",
+        "59.8.0.post2+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "59.8.0",
+          "fixed_version": "59.8.0+tuxcare.4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796743714",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T16:28:35Z",
+  "summary": "TuxCare security update for org.springframework.data (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.springframework.data packages to address 1 CVE. Fixed in 2.3.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-41697"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-jdbc",
+        "purl": "pkg:maven/org.springframework.data/spring-data-jdbc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.4"
+            },
+            {
+              "fixed": "2.3.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.4",
+          "fixed_version": "2.3.4-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-relational",
+        "purl": "pkg:maven/org.springframework.data/spring-data-relational"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.4"
+            },
+            {
+              "fixed": "2.3.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.4",
+          "fixed_version": "2.3.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

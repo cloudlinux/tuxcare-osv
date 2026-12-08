@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796734512",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T13:55:12Z",
+  "summary": "TuxCare security update for org.codehaus.jackson:jackson-mapper-asl (2 CVEs)",
+  "details": "TuxCare rebuilt org.codehaus.jackson:jackson-mapper-asl to address 2 CVEs. Fixed in 1.9.12-tuxcare.1.",
+  "upstream": [
+    "CVE-2019-10172",
+    "CVE-2019-10202"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.codehaus.jackson:jackson-mapper-asl",
+        "purl": "pkg:maven/org.codehaus.jackson/jackson-mapper-asl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.12"
+            },
+            {
+              "fixed": "1.9.12-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.9.12"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.9.12",
+          "fixed_version": "1.9.12-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

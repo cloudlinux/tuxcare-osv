@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796738127",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T14:55:27Z",
+  "summary": "TuxCare security update for yarn (5 CVEs)",
+  "details": "TuxCare rebuilt yarn to address 5 CVEs. Fixed in 1.1.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2019-10773",
+    "CVE-2019-15608",
+    "CVE-2019-5448",
+    "CVE-2020-8131",
+    "CVE-2021-4435"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "yarn",
+        "purl": "pkg:npm/yarn"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.0",
+          "fixed_version": "1.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

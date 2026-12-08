@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796746486",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T17:14:47Z",
+  "summary": "TuxCare security update for svelte (3 CVEs)",
+  "details": "TuxCare rebuilt svelte to address 3 CVEs. Fixed in 5.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-27121",
+    "CVE-2026-27901",
+    "CVE-2026-42599"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "svelte",
+        "purl": "pkg:npm/svelte"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "5.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.2.2",
+          "fixed_version": "5.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

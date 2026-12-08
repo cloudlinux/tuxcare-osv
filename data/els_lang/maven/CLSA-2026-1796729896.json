@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796729896",
+  "modified": "2026-12-08T20:57:41Z",
+  "published": "2026-12-08T12:38:16Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-jpa (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-jpa to address 1 CVE. Fixed in 2.7.8-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-47834"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-jpa",
+        "purl": "pkg:maven/org.springframework.data/spring-data-jpa"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.8"
+            },
+            {
+              "fixed": "2.7.8-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.8"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.8",
+          "fixed_version": "2.7.8-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
