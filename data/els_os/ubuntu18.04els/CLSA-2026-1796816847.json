@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796816847",
+  "summary": "Fix CVE(s): CVE-2018-10392, CVE-2018-10393",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libvorbis-dev",
+        "purl": "pkg:deb/tuxcare/libvorbis-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.5-4.2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libvorbis0a",
+        "purl": "pkg:deb/tuxcare/libvorbis0a?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.5-4.2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libvorbisenc2",
+        "purl": "pkg:deb/tuxcare/libvorbisenc2?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.5-4.2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libvorbisfile3",
+        "purl": "pkg:deb/tuxcare/libvorbisfile3?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.5-4.2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2018-10392",
+    "CVE-2018-10393",
+    "CVE-2017-14160"
+  ],
+  "published": "2026-12-09T11:47:29Z",
+  "modified": "2026-12-09T11:47:55Z",
+  "details": "* SECURITY UPDATE: invalid channel count accepted by the encoder\n     - debian/patches/CVE-2018-10392.patch: reject a channel count outside\n       1..255 in vorbis_encode_setup_init() in lib/vorbisenc.c\n     - CVE-2018-10392\n   * SECURITY UPDATE: out-of-bounds read at very low sample rates\n     - debian/patches/CVE-2018-10393.patch: bound the array indexes in\n       bark_noise_hybridmp() in lib/psy.c\n     - CVE-2018-10393, CVE-2017-14160",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796816847.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-10392",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-10393",
+      "type": "ADVISORY"
+    }
+  ]
+}

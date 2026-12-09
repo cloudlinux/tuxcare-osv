@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796818448",
+  "summary": "Update of dnsmasq",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS-Stream:8",
+        "name": "dnsmasq",
+        "purl": "pkg:rpm/tuxcare/dnsmasq?distro=centos-stream-8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.79-33.el8.tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS-Stream:8",
+        "name": "dnsmasq-utils",
+        "purl": "pkg:rpm/tuxcare/dnsmasq-utils?distro=centos-stream-8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.79-33.el8.tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-09T12:14:08Z",
+  "modified": "2026-12-09T12:14:28Z",
+  "details": "- Send the DHCPv6 reply to a failed CONFIRM as REPLY again; it carried\n  the client's CONFIRM message type\n- Lower SAFE_PKTSZ to 1232: retransmitted DNS queries advertised an\n  EDNS0 UDP size of 1280, above the 1232 limit\n- Limit the EDNS0 UDP size sent upstream to edns-packet-max: replies\n  larger than the receive buffer arrived cut short, not truncated",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos-stream8els/CLSA-2026-1796818448.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

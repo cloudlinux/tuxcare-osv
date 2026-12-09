@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796811289",
+  "summary": "gstreamer1-plugins-base: Fix of CVE-2026-125712",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "gstreamer1-plugins-base",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-base?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.22.12-4.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "gstreamer1-plugins-base-devel",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-base-devel?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.22.12-4.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "gstreamer1-plugins-base-tools",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-base-tools?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.22.12-4.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-125712"
+  ],
+  "published": "2026-12-09T10:14:51Z",
+  "modified": "2026-12-09T10:15:23Z",
+  "details": "- CVE-2026-125712: rtcpbuffer: add the missing bounds checks when parsing SDES\n  items and entries, use the full packet length, and check for enough space\n  when adding SDES items to a compound packet\n- Conflict with gstreamer1-plugins-good older than\n  1.22.12-4.el9_6.tuxcare.els7: its rtpmanager uses uninitialized values\n  when the fixed SDES parser rejects an entry",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1796811289.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125712",
+      "type": "ADVISORY"
+    }
+  ]
+}
