@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796780952",
+  "modified": "2026-12-09T16:14:24Z",
+  "published": "2026-12-09T02:49:13Z",
+  "summary": "TuxCare security update for i18next (1 CVE)",
+  "details": "TuxCare rebuilt i18next to address 1 CVE. Fixed in 24.2.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-63402"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "i18next",
+        "purl": "pkg:npm/i18next"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.2.3-tuxcare.0"
+            },
+            {
+              "fixed": "24.2.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "24.2.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "24.2.3",
+          "fixed_version": "24.2.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

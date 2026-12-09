@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796779982",
+  "modified": "2026-12-09T16:14:24Z",
+  "published": "2026-12-09T02:33:03Z",
+  "summary": "TuxCare security update for org.apache.zookeeper:zookeeper (3 CVEs)",
+  "details": "TuxCare rebuilt org.apache.zookeeper:zookeeper to address 3 CVEs. Fixed in 3.8.4-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-100302",
+    "CVE-2026-59739",
+    "CVE-2026-79993"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.zookeeper:zookeeper",
+        "purl": "pkg:maven/org.apache.zookeeper/zookeeper"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.8.4"
+            },
+            {
+              "fixed": "3.8.4-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.8.4",
+        "3.8.4-tuxcare.1",
+        "3.8.4-tuxcare.2",
+        "3.8.4-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.8.4",
+          "fixed_version": "3.8.4-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

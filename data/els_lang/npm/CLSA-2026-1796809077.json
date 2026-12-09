@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796809077",
+  "modified": "2026-12-09T16:14:24Z",
+  "published": "2026-12-09T10:37:57Z",
+  "summary": "TuxCare security update for @sveltejs/kit (1 CVE)",
+  "details": "TuxCare rebuilt @sveltejs/kit to address 1 CVE. Fixed in 3.0.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-128119"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@sveltejs/kit",
+        "purl": "pkg:npm/%40sveltejs/kit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.0",
+          "fixed_version": "3.0.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

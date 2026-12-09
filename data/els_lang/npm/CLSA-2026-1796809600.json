@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796809600",
+  "modified": "2026-12-09T16:14:24Z",
+  "published": "2026-12-09T10:46:41Z",
+  "summary": "TuxCare security update for growl (1 CVE)",
+  "details": "TuxCare rebuilt growl to address 1 CVE. Fixed in 1.9.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2017-16042"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "growl",
+        "purl": "pkg:npm/growl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.2-tuxcare.0"
+            },
+            {
+              "fixed": "1.9.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.9.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.9.2",
+          "fixed_version": "1.9.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
