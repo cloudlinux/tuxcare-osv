@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796228305",
+  "summary": "qemu-kvm: Fix of CVE-2026-81627",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "qemu-img",
+        "purl": "pkg:rpm/tuxcare/qemu-img?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10:1.5.3-175.el7_9.6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "qemu-kvm",
+        "purl": "pkg:rpm/tuxcare/qemu-kvm?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10:1.5.3-175.el7_9.6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "qemu-kvm-common",
+        "purl": "pkg:rpm/tuxcare/qemu-kvm-common?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10:1.5.3-175.el7_9.6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "qemu-kvm-tools",
+        "purl": "pkg:rpm/tuxcare/qemu-kvm-tools?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10:1.5.3-175.el7_9.6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-81627"
+  ],
+  "published": "2026-12-02T16:18:26Z",
+  "modified": "2026-12-08T20:10:09Z",
+  "details": "- CVE-2026-81627: VAPIC writable ROM alias can escape the option-ROM window",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1796228305.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81627",
+      "type": "ADVISORY"
+    }
+  ]
+}
