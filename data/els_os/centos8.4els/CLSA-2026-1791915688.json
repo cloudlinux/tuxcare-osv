@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791915688",
-  "summary": "zlib: Fix of CVE-2026-76844",
+  "summary": "zlib: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -67,8 +67,8 @@
   "upstream": [
     "CVE-2026-76844"
   ],
-  "published": "2026-10-13T18:21:38Z",
-  "modified": "2026-10-13T18:21:38Z",
+  "published": "2026-10-13T18:21:29Z",
+  "modified": "2026-12-09T17:57:27Z",
   "details": "- CVE-2026-76844: reset strm.next_in and strm.avail_in in gz_write() when a direct\n  write fails, so a later gzwrite() after gzclearerr() cannot copy past the input buffer",
   "references": [
     {
@@ -77,6 +77,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76844",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85091",
       "type": "ADVISORY"
     }
   ]

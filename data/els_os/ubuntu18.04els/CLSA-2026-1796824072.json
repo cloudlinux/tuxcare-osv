@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796824072",
+  "summary": "Fix CVE(s): CVE-2026-5201",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "gir1.2-gdkpixbuf-2.0",
+        "purl": "pkg:deb/tuxcare/gir1.2-gdkpixbuf-2.0?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgdk-pixbuf2.0-0",
+        "purl": "pkg:deb/tuxcare/libgdk-pixbuf2.0-0?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgdk-pixbuf2.0-bin",
+        "purl": "pkg:deb/tuxcare/libgdk-pixbuf2.0-bin?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgdk-pixbuf2.0-common",
+        "purl": "pkg:deb/tuxcare/libgdk-pixbuf2.0-common?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgdk-pixbuf2.0-dev",
+        "purl": "pkg:deb/tuxcare/libgdk-pixbuf2.0-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgdk-pixbuf2.0-doc",
+        "purl": "pkg:deb/tuxcare/libgdk-pixbuf2.0-doc?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.11-2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-5201"
+  ],
+  "published": "2026-12-09T13:47:59Z",
+  "modified": "2026-12-09T13:48:44Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow in the JPEG loader\n     - debian/patches/CVE-2026-5201.patch: reject an unsupported number of\n       color components in gdk_pixbuf__jpeg_image_load() in\n       gdk-pixbuf/io-jpeg.c\n     - CVE-2026-5201",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796824072.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5201",
+      "type": "ADVISORY"
+    }
+  ]
+}
