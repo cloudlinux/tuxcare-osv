@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796757150",
+  "modified": "2026-12-09T03:43:59Z",
+  "published": "2026-12-08T20:12:31Z",
+  "summary": "TuxCare security update for node-tesseract-ocr (1 CVE)",
+  "details": "TuxCare rebuilt node-tesseract-ocr to address 1 CVE. Fixed in 2.2.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-26832"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "node-tesseract-ocr",
+        "purl": "pkg:npm/node-tesseract-ocr"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.1-tuxcare.0"
+            },
+            {
+              "fixed": "2.2.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.1",
+          "fixed_version": "2.2.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796757080",
+  "modified": "2026-12-09T03:43:59Z",
+  "published": "2026-12-08T20:11:21Z",
+  "summary": "TuxCare security update for plist (1 CVE)",
+  "details": "TuxCare rebuilt plist to address 1 CVE. Fixed in 1.2.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-22912"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "plist",
+        "purl": "pkg:npm/plist"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.2.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.2.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.2.0",
+          "fixed_version": "1.2.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
