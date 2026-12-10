@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796865867",
+  "modified": "2026-12-10T15:34:24Z",
+  "published": "2026-12-10T02:24:28Z",
+  "summary": "TuxCare security update for org.apache.bcel:bcel (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.bcel:bcel to address 1 CVE. Fixed in 6.0-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-94114"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.bcel:bcel",
+        "purl": "pkg:maven/org.apache.bcel/bcel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0"
+            },
+            {
+              "fixed": "6.0-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0",
+        "6.0-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0",
+          "fixed_version": "6.0-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

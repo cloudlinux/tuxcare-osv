@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796873784",
+  "modified": "2026-12-10T15:34:24Z",
+  "published": "2026-12-10T04:36:25Z",
+  "summary": "TuxCare security update for com.rabbitmq:amqp-client (1 CVE)",
+  "details": "TuxCare rebuilt com.rabbitmq:amqp-client to address 1 CVE. Fixed in 5.29.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-106121"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.rabbitmq:amqp-client",
+        "purl": "pkg:maven/com.rabbitmq/amqp-client"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.29.0"
+            },
+            {
+              "fixed": "5.29.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.29.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.29.0",
+          "fixed_version": "5.29.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
