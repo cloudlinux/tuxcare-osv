@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792633234",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-22T11:04:45Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat-tribes (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat-tribes to address 1 CVE. Fixed in 8.5.46-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-29146"
+  ],
+  "related": [
+    "CLSA-2026-1792627291",
+    "CLSA-2026-1792651303",
+    "CLSA-2026-1792667085",
+    "CLSA-2026-1792698893",
+    "CLSA-2026-1792707971"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-tribes",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-tribes"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.46"
+            },
+            {
+              "fixed": "8.5.46-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.5.46"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.5.46",
+          "fixed_version": "8.5.46-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

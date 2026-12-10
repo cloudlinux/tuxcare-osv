@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795891707",
-  "modified": "2026-11-30T13:51:43Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-28T19:48:28Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework packages to address 3 CVEs. Fixed in 5.1.1.RELEASE-tuxcare.4.",
+  "summary": "TuxCare security update for org.springframework:spring-messaging (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-messaging to address 1 CVE. Fixed in 5.1.1.RELEASE-tuxcare.4.",
   "upstream": [
-    "CVE-2026-59390",
-    "CVE-2026-59392",
-    "CVE-2026-59393"
+    "CVE-2026-59392"
+  ],
+  "related": [
+    "CLSA-2026-1795870355",
+    "CLSA-2026-1795905060"
   ],
   "affected": [
     {
@@ -16,70 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-messaging",
         "purl": "pkg:maven/org.springframework/spring-messaging"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.1.1.RELEASE"
-            },
-            {
-              "fixed": "5.1.1.RELEASE-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.1.1.RELEASE",
-        "5.1.1.RELEASE-tuxcare.1",
-        "5.1.1.RELEASE-tuxcare.2",
-        "5.1.1.RELEASE-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.1.1.RELEASE",
-          "fixed_version": "5.1.1.RELEASE-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webflux",
-        "purl": "pkg:maven/org.springframework/spring-webflux"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.1.1.RELEASE"
-            },
-            {
-              "fixed": "5.1.1.RELEASE-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.1.1.RELEASE",
-        "5.1.1.RELEASE-tuxcare.1",
-        "5.1.1.RELEASE-tuxcare.2",
-        "5.1.1.RELEASE-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.1.1.RELEASE",
-          "fixed_version": "5.1.1.RELEASE-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-websocket",
-        "purl": "pkg:maven/org.springframework/spring-websocket"
       },
       "ranges": [
         {

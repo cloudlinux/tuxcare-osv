@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1785741511",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:51Z",
+  "summary": "TuxCare security update for io.netty:netty-codec-haproxy (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty-codec-haproxy to address 1 CVE. Fixed in 4.1.115.Final-tuxcare.7.",
+  "upstream": [
+    "CVE-2026-48059"
+  ],
+  "related": [
+    "CLSA-2026-1785723131",
+    "CLSA-2026-1785727938",
+    "CLSA-2026-1785751566",
+    "CLSA-2026-1785753342",
+    "CLSA-2026-1785757583",
+    "CLSA-2026-1785771207",
+    "CLSA-2026-1785777444"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-codec-haproxy",
+        "purl": "pkg:maven/io.netty/netty-codec-haproxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.115.Final"
+            },
+            {
+              "fixed": "4.1.115.Final-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.115.Final",
+        "4.1.115.Final-tuxcare.1",
+        "4.1.115.Final-tuxcare.3",
+        "4.1.115.Final-tuxcare.4",
+        "4.1.115.Final-tuxcare.5",
+        "4.1.115.Final-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.115.Final",
+          "fixed_version": "4.1.115.Final-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

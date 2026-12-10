@@ -1,14 +1,17 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1769990937",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:07Z",
-  "summary": "TuxCare security update for com.hazelcast (3 CVEs)",
-  "details": "TuxCare rebuilt 2 com.hazelcast packages to address 3 CVEs. Fixed in 4.2.8-tuxcare.1.",
+  "summary": "TuxCare security update for com.hazelcast:hazelcast (3 CVEs)",
+  "details": "TuxCare rebuilt com.hazelcast:hazelcast to address 3 CVEs. Fixed in 4.2.8-tuxcare.1.",
   "upstream": [
     "CVE-2023-33264",
     "CVE-2023-33265",
     "CVE-2023-45859"
+  ],
+  "related": [
+    "CLSA-2026-1770041943"
   ],
   "affected": [
     {
@@ -16,35 +19,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "com.hazelcast:hazelcast",
         "purl": "pkg:maven/com.hazelcast/hazelcast"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.2.8"
-            },
-            {
-              "fixed": "4.2.8-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.2.8"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.2.8",
-          "fixed_version": "4.2.8-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "com.hazelcast:hazelcast-all",
-        "purl": "pkg:maven/com.hazelcast/hazelcast-all"
       },
       "ranges": [
         {

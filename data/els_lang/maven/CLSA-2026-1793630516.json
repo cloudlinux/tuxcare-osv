@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793630516",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-02T15:41:56Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework packages to address 3 CVEs. Fixed in 6.0.0-tuxcare.6.",
+  "summary": "TuxCare security update for org.springframework:spring-expression (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-expression to address 2 CVEs. Fixed in 6.0.0-tuxcare.6.",
   "upstream": [
     "CVE-2024-38808",
-    "CVE-2026-41852",
-    "CVE-2026-47885"
+    "CVE-2026-41852"
+  ],
+  "related": [
+    "CLSA-2026-1793657726"
   ],
   "affected": [
     {
@@ -16,40 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-expression",
         "purl": "pkg:maven/org.springframework/spring-expression"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.0"
-            },
-            {
-              "fixed": "6.0.0-tuxcare.6"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.0",
-        "6.0.0-tuxcare.1",
-        "6.0.0-tuxcare.2",
-        "6.0.0-tuxcare.3",
-        "6.0.0-tuxcare.4",
-        "6.0.0-tuxcare.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.0",
-          "fixed_version": "6.0.0-tuxcare.6"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-web",
-        "purl": "pkg:maven/org.springframework/spring-web"
       },
       "ranges": [
         {

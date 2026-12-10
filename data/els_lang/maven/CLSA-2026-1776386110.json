@@ -1,14 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1776386110",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:26Z",
-  "summary": "TuxCare security update for 4 packages (3 CVEs)",
-  "details": "TuxCare rebuilt 4 packages to address 3 CVEs. Fixed in 9.0.46-tuxcare.4.",
+  "summary": "TuxCare security update for 2 packages (1 CVE)",
+  "details": "TuxCare rebuilt 2 packages to address 1 CVE. Fixed in 9.0.46-tuxcare.4.",
   "upstream": [
-    "CVE-2025-48988",
-    "CVE-2026-29146",
-    "CVE-2026-34486"
+    "CVE-2025-48988"
+  ],
+  "related": [
+    "CLSA-2026-1776465312"
   ],
   "affected": [
     {
@@ -46,72 +47,8 @@
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.46"
-            },
-            {
-              "fixed": "9.0.46-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.46",
-        "9.0.46-tuxcare.1",
-        "9.0.46-tuxcare.2",
-        "9.0.46-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.46",
-          "fixed_version": "9.0.46-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat:tomcat-catalina",
         "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.46"
-            },
-            {
-              "fixed": "9.0.46-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.46",
-        "9.0.46-tuxcare.1",
-        "9.0.46-tuxcare.2",
-        "9.0.46-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.46",
-          "fixed_version": "9.0.46-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-tribes",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-tribes"
       },
       "ranges": [
         {

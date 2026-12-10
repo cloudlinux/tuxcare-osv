@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796357815",
-  "modified": "2026-12-05T14:34:53Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-04T05:16:56Z",
-  "summary": "TuxCare security update for 3 packages (2 CVEs)",
-  "details": "TuxCare rebuilt 3 packages to address 2 CVEs. Fixed in 7.0.70-tuxcare.12.",
+  "summary": "TuxCare security update for 2 packages (1 CVE)",
+  "details": "TuxCare rebuilt 2 packages to address 1 CVE. Fixed in 7.0.70-tuxcare.12.",
   "upstream": [
-    "CVE-2021-30640",
     "CVE-2025-52434"
+  ],
+  "related": [
+    "CLSA-2026-1796379543"
   ],
   "affected": [
     {
@@ -15,46 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat.embed:tomcat-embed-core",
         "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.12"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.10",
-        "7.0.70-tuxcare.11",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3",
-        "7.0.70-tuxcare.4",
-        "7.0.70-tuxcare.5",
-        "7.0.70-tuxcare.6",
-        "7.0.70-tuxcare.7",
-        "7.0.70-tuxcare.8",
-        "7.0.70-tuxcare.9"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.12"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat"
       },
       "ranges": [
         {

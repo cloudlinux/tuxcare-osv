@@ -1,18 +1,19 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792600420",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-21T16:33:40Z",
-  "summary": "TuxCare security update for org.springframework (7 CVEs)",
-  "details": "TuxCare rebuilt 6 org.springframework packages to address 7 CVEs. Fixed in 6.0.15-tuxcare.5.",
+  "summary": "TuxCare security update for org.springframework:spring-beans (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-beans to address 1 CVE. Fixed in 6.0.15-tuxcare.5.",
   "upstream": [
-    "CVE-2025-41249",
-    "CVE-2025-41254",
-    "CVE-2026-41840",
-    "CVE-2026-41841",
-    "CVE-2026-41846",
-    "CVE-2026-41848",
-    "CVE-2026-41851"
+    "CVE-2025-41249"
+  ],
+  "related": [
+    "CLSA-2026-1792576061",
+    "CLSA-2026-1792585768",
+    "CLSA-2026-1792614799",
+    "CLSA-2026-1792617474",
+    "CLSA-2026-1792619541"
   ],
   "affected": [
     {
@@ -20,171 +21,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-beans",
         "purl": "pkg:maven/org.springframework/spring-beans"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.15"
-            },
-            {
-              "fixed": "6.0.15-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.15",
-        "6.0.15-tuxcare.1",
-        "6.0.15-tuxcare.2",
-        "6.0.15-tuxcare.3",
-        "6.0.15-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.15",
-          "fixed_version": "6.0.15-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-core",
-        "purl": "pkg:maven/org.springframework/spring-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.15"
-            },
-            {
-              "fixed": "6.0.15-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.15",
-        "6.0.15-tuxcare.1",
-        "6.0.15-tuxcare.2",
-        "6.0.15-tuxcare.3",
-        "6.0.15-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.15",
-          "fixed_version": "6.0.15-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-expression",
-        "purl": "pkg:maven/org.springframework/spring-expression"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.15"
-            },
-            {
-              "fixed": "6.0.15-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.15",
-        "6.0.15-tuxcare.1",
-        "6.0.15-tuxcare.2",
-        "6.0.15-tuxcare.3",
-        "6.0.15-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.15",
-          "fixed_version": "6.0.15-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webflux",
-        "purl": "pkg:maven/org.springframework/spring-webflux"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.15"
-            },
-            {
-              "fixed": "6.0.15-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.15",
-        "6.0.15-tuxcare.1",
-        "6.0.15-tuxcare.2",
-        "6.0.15-tuxcare.3",
-        "6.0.15-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.15",
-          "fixed_version": "6.0.15-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webmvc",
-        "purl": "pkg:maven/org.springframework/spring-webmvc"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.0.15"
-            },
-            {
-              "fixed": "6.0.15-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.0.15",
-        "6.0.15-tuxcare.1",
-        "6.0.15-tuxcare.2",
-        "6.0.15-tuxcare.3",
-        "6.0.15-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.0.15",
-          "fixed_version": "6.0.15-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-websocket",
-        "purl": "pkg:maven/org.springframework/spring-websocket"
       },
       "ranges": [
         {

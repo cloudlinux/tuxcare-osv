@@ -1,16 +1,18 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793132217",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-27T20:16:57Z",
-  "summary": "TuxCare security update for 9 packages (5 CVEs)",
-  "details": "TuxCare rebuilt 9 packages to address 5 CVEs. Fixed in 12.0.22-tuxcare.1.",
+  "summary": "TuxCare security update for 3 packages (1 CVE)",
+  "details": "TuxCare rebuilt 3 packages to address 1 CVE. Fixed in 12.0.22-tuxcare.1.",
   "upstream": [
-    "CVE-2025-5115",
-    "CVE-2026-10050",
-    "CVE-2026-2332",
-    "CVE-2026-5795",
-    "CVE-2026-6790"
+    "CVE-2026-5795"
+  ],
+  "related": [
+    "CLSA-2026-1793068586",
+    "CLSA-2026-1793121851",
+    "CLSA-2026-1793122379",
+    "CLSA-2026-1793128784"
   ],
   "affected": [
     {
@@ -74,182 +76,8 @@
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty.ee8:jetty-ee8-security",
-        "purl": "pkg:maven/org.eclipse.jetty.ee8/jetty-ee8-security"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
         "name": "org.eclipse.jetty.ee9:jetty-ee9-jaspi",
         "purl": "pkg:maven/org.eclipse.jetty.ee9/jetty-ee9-jaspi"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty.ee9:jetty-ee9-security",
-        "purl": "pkg:maven/org.eclipse.jetty.ee9/jetty-ee9-security"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty.http2:jetty-http2-common",
-        "purl": "pkg:maven/org.eclipse.jetty.http2/jetty-http2-common"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-http",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-http"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-security",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-security"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12.0.22"
-            },
-            {
-              "fixed": "12.0.22-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "12.0.22"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "12.0.22",
-          "fixed_version": "12.0.22-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-server",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-server"
       },
       "ranges": [
         {

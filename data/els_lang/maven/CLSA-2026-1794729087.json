@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794729087",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-15T06:18:15Z",
+  "summary": "TuxCare security update for org.apache.activemq:artemis-server (3 CVEs)",
+  "details": "TuxCare rebuilt org.apache.activemq:artemis-server to address 3 CVEs. Fixed in 2.19.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-27427",
+    "CVE-2026-27446",
+    "CVE-2026-49362"
+  ],
+  "related": [
+    "CLSA-2026-1794719894"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.activemq:artemis-server",
+        "purl": "pkg:maven/org.apache.activemq/artemis-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.19.1"
+            },
+            {
+              "fixed": "2.19.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.19.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.19.1",
+          "fixed_version": "2.19.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

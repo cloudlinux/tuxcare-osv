@@ -1,14 +1,18 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792000121",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-14T17:48:41Z",
-  "summary": "TuxCare security update for io.micrometer (3 CVEs)",
-  "details": "TuxCare rebuilt 3 io.micrometer packages to address 3 CVEs. Fixed in 1.12.12-tuxcare.1.",
+  "summary": "TuxCare security update for io.micrometer:micrometer-core (3 CVEs)",
+  "details": "TuxCare rebuilt io.micrometer:micrometer-core to address 3 CVEs. Fixed in 1.12.12-tuxcare.1.",
   "upstream": [
     "CVE-2026-40984",
     "CVE-2026-59295",
     "CVE-2026-59296"
+  ],
+  "related": [
+    "CLSA-2026-1791966910",
+    "CLSA-2026-1791980662"
   ],
   "affected": [
     {
@@ -16,64 +20,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.micrometer:micrometer-core",
         "purl": "pkg:maven/io.micrometer/micrometer-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.12.12"
-            },
-            {
-              "fixed": "1.12.12-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.12.12"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "1.12.12",
-          "fixed_version": "1.12.12-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.micrometer:micrometer-jetty11",
-        "purl": "pkg:maven/io.micrometer/micrometer-jetty11"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.12.12"
-            },
-            {
-              "fixed": "1.12.12-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.12.12"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "1.12.12",
-          "fixed_version": "1.12.12-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.micrometer:micrometer-registry-statsd",
-        "purl": "pkg:maven/io.micrometer/micrometer-registry-statsd"
       },
       "ranges": [
         {

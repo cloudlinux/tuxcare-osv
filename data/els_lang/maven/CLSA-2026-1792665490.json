@@ -1,24 +1,22 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792665490",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-22T10:38:10Z",
-  "summary": "TuxCare security update for io.netty (13 CVEs)",
-  "details": "TuxCare rebuilt 9 io.netty packages to address 13 CVEs. Fixed in 4.1.81.Final-tuxcare.1.",
+  "summary": "TuxCare security update for io.netty:netty-codec-dns (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty-codec-dns to address 1 CVE. Fixed in 4.1.81.Final-tuxcare.1.",
   "upstream": [
-    "CVE-2024-29025",
-    "CVE-2024-47535",
-    "CVE-2025-24970",
-    "CVE-2025-55163",
-    "CVE-2025-59419",
-    "CVE-2026-33871",
-    "CVE-2026-41417",
-    "CVE-2026-42577",
-    "CVE-2026-42579",
-    "CVE-2026-44249",
-    "CVE-2026-45673",
-    "CVE-2026-46340",
-    "CVE-2026-56819"
+    "CVE-2026-42579"
+  ],
+  "related": [
+    "CLSA-2026-1792635211",
+    "CLSA-2026-1792640019",
+    "CLSA-2026-1792646435",
+    "CLSA-2026-1792648397",
+    "CLSA-2026-1792672493",
+    "CLSA-2026-1792681131",
+    "CLSA-2026-1792700401",
+    "CLSA-2026-1792710708"
   ],
   "affected": [
     {
@@ -26,238 +24,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.netty:netty-codec-dns",
         "purl": "pkg:maven/io.netty/netty-codec-dns"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-http",
-        "purl": "pkg:maven/io.netty/netty-codec-http"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-http2",
-        "purl": "pkg:maven/io.netty/netty-codec-http2"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-smtp",
-        "purl": "pkg:maven/io.netty/netty-codec-smtp"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-common",
-        "purl": "pkg:maven/io.netty/netty-common"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-handler",
-        "purl": "pkg:maven/io.netty/netty-handler"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-resolver-dns",
-        "purl": "pkg:maven/io.netty/netty-resolver-dns"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-transport-classes-epoll",
-        "purl": "pkg:maven/io.netty/netty-transport-classes-epoll"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.81.Final"
-            },
-            {
-              "fixed": "4.1.81.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.81.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.81.Final",
-          "fixed_version": "4.1.81.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-transport-sctp",
-        "purl": "pkg:maven/io.netty/netty-transport-sctp"
       },
       "ranges": [
         {

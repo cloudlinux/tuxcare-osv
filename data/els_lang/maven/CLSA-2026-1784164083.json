@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1784164083",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:44Z",
-  "summary": "TuxCare security update for 2 packages (2 CVEs)",
-  "details": "TuxCare rebuilt 2 packages to address 2 CVEs. Fixed in 2.4.9.Final-tuxcare.1.",
+  "summary": "TuxCare security update for org.hornetq.rest:hornetq-rest (1 CVE)",
+  "details": "TuxCare rebuilt org.hornetq.rest:hornetq-rest to address 1 CVE. Fixed in 2.4.9.Final-tuxcare.1.",
   "upstream": [
-    "CVE-2014-3599",
-    "CVE-2024-51127"
+    "CVE-2014-3599"
+  ],
+  "related": [
+    "CLSA-2026-1784222280"
   ],
   "affected": [
     {
@@ -15,35 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.hornetq.rest:hornetq-rest",
         "purl": "pkg:maven/org.hornetq.rest/hornetq-rest"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.4.9.Final"
-            },
-            {
-              "fixed": "2.4.9.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.4.9.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.4.9.Final",
-          "fixed_version": "2.4.9.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.hornetq:hornetq-core-client",
-        "purl": "pkg:maven/org.hornetq/hornetq-core-client"
       },
       "ranges": [
         {

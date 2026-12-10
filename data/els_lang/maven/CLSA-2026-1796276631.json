@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796276631",
-  "modified": "2026-12-05T07:33:14Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-03T06:43:52Z",
-  "summary": "TuxCare security update for org.eclipse.jetty (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.eclipse.jetty packages to address 3 CVEs. Fixed in 9.2.3.v20140905-tuxcare.3.",
+  "summary": "TuxCare security update for org.eclipse.jetty:jetty-http (1 CVE)",
+  "details": "TuxCare rebuilt org.eclipse.jetty:jetty-http to address 1 CVE. Fixed in 9.2.3.v20140905-tuxcare.3.",
   "upstream": [
-    "CVE-2020-27216",
-    "CVE-2025-11143",
-    "CVE-2026-5795"
+    "CVE-2025-11143"
+  ],
+  "related": [
+    "CLSA-2026-1796271634",
+    "CLSA-2026-1796342069"
   ],
   "affected": [
     {
@@ -16,68 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.eclipse.jetty:jetty-http",
         "purl": "pkg:maven/org.eclipse.jetty/jetty-http"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.2.3.v20140905"
-            },
-            {
-              "fixed": "9.2.3.v20140905-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.2.3.v20140905",
-        "9.2.3.v20140905-tuxcare.1",
-        "9.2.3.v20140905-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.2.3.v20140905",
-          "fixed_version": "9.2.3.v20140905-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-jaspi",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-jaspi"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.2.3.v20140905"
-            },
-            {
-              "fixed": "9.2.3.v20140905-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.2.3.v20140905",
-        "9.2.3.v20140905-tuxcare.1",
-        "9.2.3.v20140905-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.2.3.v20140905",
-          "fixed_version": "9.2.3.v20140905-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-webapp",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-webapp"
       },
       "ranges": [
         {

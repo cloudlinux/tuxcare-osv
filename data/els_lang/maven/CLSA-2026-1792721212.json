@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792721212",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-23T14:22:34Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat-coyote-ffm (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat-coyote-ffm to address 1 CVE. Fixed in 10.1.50-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-29145"
+  ],
+  "related": [
+    "CLSA-2026-1792719469",
+    "CLSA-2026-1792749384",
+    "CLSA-2026-1792754655",
+    "CLSA-2026-1792765354",
+    "CLSA-2026-1792771867"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-coyote-ffm",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote-ffm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.50"
+            },
+            {
+              "fixed": "10.1.50-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.1.50",
+        "10.1.50-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.1.50",
+          "fixed_version": "10.1.50-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

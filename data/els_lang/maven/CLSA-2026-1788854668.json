@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1788854668",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-09-08T14:46:55Z",
+  "summary": "TuxCare security update for org.eclipse.jetty:jetty-http (1 CVE)",
+  "details": "TuxCare rebuilt org.eclipse.jetty:jetty-http to address 1 CVE. Fixed in 9.4.50.v20221201-tuxcare.5.",
+  "upstream": [
+    "CVE-2024-6763"
+  ],
+  "related": [
+    "CLSA-2026-1788878815"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.eclipse.jetty:jetty-http",
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-http"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.4.50.v20221201"
+            },
+            {
+              "fixed": "9.4.50.v20221201-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.4.50.v20221201",
+        "9.4.50.v20221201-tuxcare.1",
+        "9.4.50.v20221201-tuxcare.2",
+        "9.4.50.v20221201-tuxcare.3",
+        "9.4.50.v20221201-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.4.50.v20221201",
+          "fixed_version": "9.4.50.v20221201-tuxcare.5"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1786105410",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-07T09:48:40Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat to address 1 CVE. Fixed in 9.0.83-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-34483"
+  ],
+  "related": [
+    "CLSA-2026-1786096120"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.83"
+            },
+            {
+              "fixed": "9.0.83-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.0.83",
+        "9.0.83-tuxcare.1",
+        "9.0.83-tuxcare.2",
+        "9.0.83-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.0.83",
+          "fixed_version": "9.0.83-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

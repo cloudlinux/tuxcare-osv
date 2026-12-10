@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1787323624",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-21T14:47:04Z",
-  "summary": "TuxCare security update for org.springframework.security (3 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework.security packages to address 3 CVEs. Fixed in 6.2.7-tuxcare.4.",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-saml2-service-provider (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-saml2-service-provider to address 2 CVEs. Fixed in 6.2.7-tuxcare.4.",
   "upstream": [
     "CVE-2026-40988",
-    "CVE-2026-41694",
-    "CVE-2026-41706"
+    "CVE-2026-41694"
+  ],
+  "related": [
+    "CLSA-2026-1787335873"
   ],
   "affected": [
     {
@@ -16,38 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.security:spring-security-saml2-service-provider",
         "purl": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.2.7"
-            },
-            {
-              "fixed": "6.2.7-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.2.7",
-        "6.2.7-tuxcare.1",
-        "6.2.7-tuxcare.2",
-        "6.2.7-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.2.7",
-          "fixed_version": "6.2.7-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-web",
-        "purl": "pkg:maven/org.springframework.security/spring-security-web"
       },
       "ranges": [
         {

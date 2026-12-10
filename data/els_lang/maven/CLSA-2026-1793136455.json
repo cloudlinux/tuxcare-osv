@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793136455",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-27T21:27:35Z",
-  "summary": "TuxCare security update for org.eclipse.jetty (2 CVEs)",
-  "details": "TuxCare rebuilt 2 org.eclipse.jetty packages to address 2 CVEs. Fixed in 11.0.26-tuxcare.3.",
+  "summary": "TuxCare security update for org.eclipse.jetty:jetty-security (1 CVE)",
+  "details": "TuxCare rebuilt org.eclipse.jetty:jetty-security to address 1 CVE. Fixed in 11.0.26-tuxcare.3.",
   "upstream": [
-    "CVE-2026-10050",
-    "CVE-2026-6790"
+    "CVE-2026-10050"
+  ],
+  "related": [
+    "CLSA-2026-1793127839"
   ],
   "affected": [
     {
@@ -15,37 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.eclipse.jetty:jetty-security",
         "purl": "pkg:maven/org.eclipse.jetty/jetty-security"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "11.0.26"
-            },
-            {
-              "fixed": "11.0.26-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "11.0.26",
-        "11.0.26-tuxcare.1",
-        "11.0.26-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "11.0.26",
-          "fixed_version": "11.0.26-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-server",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-server"
       },
       "ranges": [
         {

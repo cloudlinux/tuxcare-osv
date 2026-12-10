@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1779842933",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:33Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework packages to address 3 CVEs. Fixed in 3.0.5.RELEASE-tuxcare.2.",
+  "summary": "TuxCare security update for org.springframework:spring-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-core to address 1 CVE. Fixed in 3.0.5.RELEASE-tuxcare.2.",
   "upstream": [
-    "CVE-2011-2894",
-    "CVE-2016-9878",
-    "CVE-2022-22950"
+    "CVE-2011-2894"
+  ],
+  "related": [
+    "CLSA-2026-1779899613",
+    "CLSA-2026-1779924154"
   ],
   "affected": [
     {
@@ -16,66 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-core",
         "purl": "pkg:maven/org.springframework/spring-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.0.5.RELEASE"
-            },
-            {
-              "fixed": "3.0.5.RELEASE-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.0.5.RELEASE",
-        "3.0.5.RELEASE-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.0.5.RELEASE",
-          "fixed_version": "3.0.5.RELEASE-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-expression",
-        "purl": "pkg:maven/org.springframework/spring-expression"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.0.5.RELEASE"
-            },
-            {
-              "fixed": "3.0.5.RELEASE-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.0.5.RELEASE",
-        "3.0.5.RELEASE-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.0.5.RELEASE",
-          "fixed_version": "3.0.5.RELEASE-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webmvc",
-        "purl": "pkg:maven/org.springframework/spring-webmvc"
       },
       "ranges": [
         {

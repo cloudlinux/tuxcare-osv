@@ -1,13 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796364237",
-  "modified": "2026-12-05T14:34:53Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-04T07:03:58Z",
-  "summary": "TuxCare security update for org.springframework (2 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework packages to address 2 CVEs. Fixed in 6.2.19-tuxcare.7.",
+  "summary": "TuxCare security update for org.springframework:spring-web (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-web to address 2 CVEs. Fixed in 6.2.19-tuxcare.7.",
   "upstream": [
     "CVE-2026-59419",
     "CVE-2026-59429"
+  ],
+  "related": [
+    "CLSA-2026-1796357915"
   ],
   "affected": [
     {
@@ -15,41 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-web",
         "purl": "pkg:maven/org.springframework/spring-web"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.2.19"
-            },
-            {
-              "fixed": "6.2.19-tuxcare.7"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.2.19",
-        "6.2.19-tuxcare.1",
-        "6.2.19-tuxcare.2",
-        "6.2.19-tuxcare.3",
-        "6.2.19-tuxcare.4",
-        "6.2.19-tuxcare.5",
-        "6.2.19-tuxcare.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.2.19",
-          "fixed_version": "6.2.19-tuxcare.7"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webflux",
-        "purl": "pkg:maven/org.springframework/spring-webflux"
       },
       "ranges": [
         {

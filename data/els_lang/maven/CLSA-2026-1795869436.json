@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795869436",
-  "modified": "2026-11-30T13:51:43Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-28T13:37:17Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework packages to address 3 CVEs. Fixed in 6.1.14-tuxcare.5.",
+  "summary": "TuxCare security update for org.springframework:spring-messaging (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-messaging to address 1 CVE. Fixed in 6.1.14-tuxcare.5.",
   "upstream": [
-    "CVE-2026-59389",
-    "CVE-2026-59391",
-    "CVE-2026-59393"
+    "CVE-2026-59391"
+  ],
+  "related": [
+    "CLSA-2026-1795826960",
+    "CLSA-2026-1795909161"
   ],
   "affected": [
     {
@@ -16,72 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-messaging",
         "purl": "pkg:maven/org.springframework/spring-messaging"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.1.14"
-            },
-            {
-              "fixed": "6.1.14-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.1.14",
-        "6.1.14-tuxcare.1",
-        "6.1.14-tuxcare.2",
-        "6.1.14-tuxcare.3",
-        "6.1.14-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.1.14",
-          "fixed_version": "6.1.14-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-web",
-        "purl": "pkg:maven/org.springframework/spring-web"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.1.14"
-            },
-            {
-              "fixed": "6.1.14-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.1.14",
-        "6.1.14-tuxcare.1",
-        "6.1.14-tuxcare.2",
-        "6.1.14-tuxcare.3",
-        "6.1.14-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.1.14",
-          "fixed_version": "6.1.14-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webflux",
-        "purl": "pkg:maven/org.springframework/spring-webflux"
       },
       "ranges": [
         {

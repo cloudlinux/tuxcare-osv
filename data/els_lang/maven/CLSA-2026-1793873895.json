@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1793873895",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-05T09:24:53Z",
+  "summary": "TuxCare security update for org.apache.tomcat.embed:tomcat-embed-websocket (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tomcat.embed:tomcat-embed-websocket to address 1 CVE. Fixed in 7.0.109-tuxcare.7.",
+  "upstream": [
+    "CVE-2024-23672"
+  ],
+  "related": [
+    "CLSA-2026-1793865960",
+    "CLSA-2026-1793867092",
+    "CLSA-2026-1793878690",
+    "CLSA-2026-1793895875"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
+        "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.109"
+            },
+            {
+              "fixed": "7.0.109-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.0.109",
+        "7.0.109-tuxcare.1",
+        "7.0.109-tuxcare.2",
+        "7.0.109-tuxcare.3",
+        "7.0.109-tuxcare.4",
+        "7.0.109-tuxcare.5",
+        "7.0.109-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.0.109",
+          "fixed_version": "7.0.109-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

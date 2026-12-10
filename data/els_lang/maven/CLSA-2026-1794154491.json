@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794154491",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-08T19:24:31Z",
+  "summary": "TuxCare security update for io.undertow:undertow-servlet (1 CVE)",
+  "details": "TuxCare rebuilt io.undertow:undertow-servlet to address 1 CVE. Fixed in 1.4.27.Final-tuxcare.4.",
+  "upstream": [
+    "CVE-2019-10184"
+  ],
+  "related": [
+    "CLSA-2026-1794162270"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.undertow:undertow-servlet",
+        "purl": "pkg:maven/io.undertow/undertow-servlet"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.27.Final"
+            },
+            {
+              "fixed": "1.4.27.Final-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.27.Final",
+        "1.4.27.Final-tuxcare.1",
+        "1.4.27.Final-tuxcare.2",
+        "1.4.27.Final-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.27.Final",
+          "fixed_version": "1.4.27.Final-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

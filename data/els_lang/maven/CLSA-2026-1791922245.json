@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791922245",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-13T20:10:45Z",
-  "summary": "TuxCare security update for org.springframework.integration (3 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework.integration packages to address 3 CVEs. Fixed in 6.4.9-tuxcare.3.",
+  "summary": "TuxCare security update for org.springframework.integration:spring-integration-core (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.integration:spring-integration-core to address 2 CVEs. Fixed in 6.4.9-tuxcare.3.",
   "upstream": [
     "CVE-2026-59292",
-    "CVE-2026-59311",
     "CVE-2026-59324"
+  ],
+  "related": [
+    "CLSA-2026-1791934389"
   ],
   "affected": [
     {
@@ -16,37 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.integration:spring-integration-core",
         "purl": "pkg:maven/org.springframework.integration/spring-integration-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.4.9"
-            },
-            {
-              "fixed": "6.4.9-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.4.9",
-        "6.4.9-tuxcare.1",
-        "6.4.9-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.4.9",
-          "fixed_version": "6.4.9-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.integration:spring-integration-zip",
-        "purl": "pkg:maven/org.springframework.integration/spring-integration-zip"
       },
       "ranges": [
         {

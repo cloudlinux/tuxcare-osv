@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794253414",
-  "modified": "2026-11-10T01:14:48Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-09T20:43:34Z",
-  "summary": "TuxCare security update for org.apache.avro (3 CVEs)",
-  "details": "TuxCare rebuilt 2 org.apache.avro packages to address 3 CVEs. Fixed in 1.11.1-tuxcare.1.",
+  "summary": "TuxCare security update for org.apache.avro:avro (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.avro:avro to address 2 CVEs. Fixed in 1.11.1-tuxcare.1.",
   "upstream": [
     "CVE-2023-39410",
-    "CVE-2024-47561",
-    "CVE-2025-33042"
+    "CVE-2024-47561"
+  ],
+  "related": [
+    "CLSA-2026-1794216598"
   ],
   "affected": [
     {
@@ -16,35 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.avro:avro",
         "purl": "pkg:maven/org.apache.avro/avro"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.11.1"
-            },
-            {
-              "fixed": "1.11.1-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.11.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "1.11.1",
-          "fixed_version": "1.11.1-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.avro:avro-compiler",
-        "purl": "pkg:maven/org.apache.avro/avro-compiler"
       },
       "ranges": [
         {

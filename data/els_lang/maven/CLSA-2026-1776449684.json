@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1776449684",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:26Z",
+  "summary": "TuxCare security update for io.netty:netty-codec-http (3 CVEs)",
+  "details": "TuxCare rebuilt io.netty:netty-codec-http to address 3 CVEs. Fixed in 4.1.93.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-29025",
+    "CVE-2025-58056",
+    "CVE-2025-67735"
+  ],
+  "related": [
+    "CLSA-2026-1776386158",
+    "CLSA-2026-1776400134",
+    "CLSA-2026-1776443343",
+    "CLSA-2026-1776463485",
+    "CLSA-2026-1776466470"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-codec-http",
+        "purl": "pkg:maven/io.netty/netty-codec-http"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.93.Final"
+            },
+            {
+              "fixed": "4.1.93.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.93.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.93.Final",
+          "fixed_version": "4.1.93.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

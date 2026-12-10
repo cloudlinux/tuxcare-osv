@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792576955",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-21T10:02:35Z",
-  "summary": "TuxCare security update for org.springframework (2 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework packages to address 2 CVEs. Fixed in 6.2.5-tuxcare.3.",
+  "summary": "TuxCare security update for org.springframework:spring-expression (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-expression to address 1 CVE. Fixed in 6.2.5-tuxcare.3.",
   "upstream": [
-    "CVE-2025-41254",
     "CVE-2026-41851"
+  ],
+  "related": [
+    "CLSA-2026-1792619805"
   ],
   "affected": [
     {
@@ -15,37 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-expression",
         "purl": "pkg:maven/org.springframework/spring-expression"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.2.5"
-            },
-            {
-              "fixed": "6.2.5-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.2.5",
-        "6.2.5-tuxcare.1",
-        "6.2.5-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.2.5",
-          "fixed_version": "6.2.5-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-websocket",
-        "purl": "pkg:maven/org.springframework/spring-websocket"
       },
       "ranges": [
         {

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1787345639",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-21T14:46:43Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-web (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-web to address 1 CVE. Fixed in 6.2.2-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-41706"
+  ],
+  "related": [
+    "CLSA-2026-1787323603"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-web",
+        "purl": "pkg:maven/org.springframework.security/spring-security-web"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.2.2"
+            },
+            {
+              "fixed": "6.2.2-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.2.2",
+        "6.2.2-tuxcare.1",
+        "6.2.2-tuxcare.2",
+        "6.2.2-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.2.2",
+          "fixed_version": "6.2.2-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

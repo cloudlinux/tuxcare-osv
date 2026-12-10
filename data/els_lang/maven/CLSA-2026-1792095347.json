@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792095347",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-15T07:41:24Z",
+  "summary": "TuxCare security update for com.google.protobuf (1 CVE)",
+  "details": "TuxCare rebuilt 2 com.google.protobuf packages to address 1 CVE. Fixed in 3.19.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-7254"
+  ],
+  "related": [
+    "CLSA-2026-1792050084"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.protobuf:protobuf-kotlin",
+        "purl": "pkg:maven/com.google.protobuf/protobuf-kotlin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.19.2"
+            },
+            {
+              "fixed": "3.19.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.19.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.19.2",
+          "fixed_version": "3.19.2-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.protobuf:protobuf-kotlin-lite",
+        "purl": "pkg:maven/com.google.protobuf/protobuf-kotlin-lite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.19.2"
+            },
+            {
+              "fixed": "3.19.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.19.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.19.2",
+          "fixed_version": "3.19.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

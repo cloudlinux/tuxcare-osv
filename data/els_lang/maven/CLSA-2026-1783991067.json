@@ -1,20 +1,22 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1783991067",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:43Z",
-  "summary": "TuxCare security update for org.springframework.boot (9 CVEs)",
-  "details": "TuxCare rebuilt 7 org.springframework.boot packages to address 9 CVEs. Fixed in 2.1.8.RELEASE-tuxcare.1.",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot (3 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot to address 3 CVEs. Fixed in 2.1.8.RELEASE-tuxcare.1.",
   "upstream": [
     "CVE-2022-27772",
-    "CVE-2023-20873",
-    "CVE-2023-20883",
-    "CVE-2023-34055",
-    "CVE-2024-38807",
     "CVE-2025-22235",
-    "CVE-2026-22733",
-    "CVE-2026-40972",
     "CVE-2026-40973"
+  ],
+  "related": [
+    "CLSA-2026-1783998459",
+    "CLSA-2026-1784011686",
+    "CLSA-2026-1784015034",
+    "CLSA-2026-1784033624",
+    "CLSA-2026-1784034284",
+    "CLSA-2026-1784039242"
   ],
   "affected": [
     {
@@ -22,180 +24,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.boot:spring-boot",
         "purl": "pkg:maven/org.springframework.boot/spring-boot"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-actuator",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-actuator"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-actuator-autoconfigure"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-autoconfigure",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-devtools",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-loader",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-loader"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.1.8.RELEASE"
-            },
-            {
-              "fixed": "2.1.8.RELEASE-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.1.8.RELEASE"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.1.8.RELEASE",
-          "fixed_version": "2.1.8.RELEASE-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-starter-actuator",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator"
       },
       "ranges": [
         {

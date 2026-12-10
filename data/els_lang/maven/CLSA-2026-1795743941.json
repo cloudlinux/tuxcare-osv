@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795743941",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-27T14:36:34Z",
+  "summary": "TuxCare security update for io.micrometer:micrometer-jetty11 (1 CVE)",
+  "details": "TuxCare rebuilt io.micrometer:micrometer-jetty11 to address 1 CVE. Fixed in 1.11.12-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-40984"
+  ],
+  "related": [
+    "CLSA-2026-1795786593",
+    "CLSA-2026-1795818511"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.micrometer:micrometer-jetty11",
+        "purl": "pkg:maven/io.micrometer/micrometer-jetty11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.11.12"
+            },
+            {
+              "fixed": "1.11.12-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.11.12"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.11.12",
+          "fixed_version": "1.11.12-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

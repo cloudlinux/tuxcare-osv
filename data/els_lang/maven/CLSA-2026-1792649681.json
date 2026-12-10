@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792649681",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-22T01:28:46Z",
+  "summary": "TuxCare security update for org.apache.activemq:apache-activemq (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.activemq:apache-activemq to address 2 CVEs. Fixed in 6.1.6-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-46605",
+    "CVE-2026-53917"
+  ],
+  "related": [
+    "CLSA-2026-1792632526"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.activemq:apache-activemq",
+        "purl": "pkg:maven/org.apache.activemq/apache-activemq"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.6"
+            },
+            {
+              "fixed": "6.1.6-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.1.6",
+        "6.1.6-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.1.6",
+          "fixed_version": "6.1.6-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

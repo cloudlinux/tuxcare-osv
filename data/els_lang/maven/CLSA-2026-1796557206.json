@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796557206",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-06T23:50:25Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-saml2-service-provider (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-saml2-service-provider to address 1 CVE. Fixed in 5.7.3-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-40988"
+  ],
+  "related": [
+    "CLSA-2026-1796516483",
+    "CLSA-2026-1796548026",
+    "CLSA-2026-1796597424",
+    "CLSA-2026-1796601567"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-saml2-service-provider",
+        "purl": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.7.3"
+            },
+            {
+              "fixed": "5.7.3-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.7.3",
+        "5.7.3-tuxcare.1",
+        "5.7.3-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.7.3",
+          "fixed_version": "5.7.3-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

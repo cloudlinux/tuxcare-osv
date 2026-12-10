@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794149011",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-08T21:28:32Z",
+  "summary": "TuxCare security update for org.springframework.amqp:spring-rabbit (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.amqp:spring-rabbit to address 1 CVE. Fixed in 2.2.9.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-59272"
+  ],
+  "related": [
+    "CLSA-2026-1794169711"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.amqp:spring-rabbit",
+        "purl": "pkg:maven/org.springframework.amqp/spring-rabbit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.9.RELEASE"
+            },
+            {
+              "fixed": "2.2.9.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.9.RELEASE",
+        "2.2.9.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.9.RELEASE",
+          "fixed_version": "2.2.9.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

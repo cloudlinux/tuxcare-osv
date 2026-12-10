@@ -1,47 +1,18 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796493428",
-  "modified": "2026-12-06T02:50:21Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-05T18:57:09Z",
-  "summary": "TuxCare security update for io.netty (3 CVEs)",
-  "details": "TuxCare rebuilt 4 io.netty packages to address 3 CVEs. Fixed in 4.1.46.Final-tuxcare.3.",
+  "summary": "TuxCare security update for io.netty (1 CVE)",
+  "details": "TuxCare rebuilt 2 io.netty packages to address 1 CVE. Fixed in 4.1.46.Final-tuxcare.3.",
   "upstream": [
-    "CVE-2026-33871",
-    "CVE-2026-45536",
-    "CVE-2026-59902"
+    "CVE-2026-45536"
+  ],
+  "related": [
+    "CLSA-2026-1796442070",
+    "CLSA-2026-1796480770"
   ],
   "affected": [
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-http2",
-        "purl": "pkg:maven/io.netty/netty-codec-http2"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.46.Final"
-            },
-            {
-              "fixed": "4.1.46.Final-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.46.Final",
-        "4.1.46.Final-tuxcare.1",
-        "4.1.46.Final-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.46.Final",
-          "fixed_version": "4.1.46.Final-tuxcare.3"
-        }
-      }
-    },
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
@@ -78,37 +49,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.netty:netty-transport-native-kqueue",
         "purl": "pkg:maven/io.netty/netty-transport-native-kqueue"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.46.Final"
-            },
-            {
-              "fixed": "4.1.46.Final-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.46.Final",
-        "4.1.46.Final-tuxcare.1",
-        "4.1.46.Final-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.46.Final",
-          "fixed_version": "4.1.46.Final-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-transport-sctp",
-        "purl": "pkg:maven/io.netty/netty-transport-sctp"
       },
       "ranges": [
         {

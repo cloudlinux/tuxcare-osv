@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794196554",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-09T14:56:59Z",
+  "summary": "TuxCare security update for io.projectreactor.netty:reactor-netty-http (3 CVEs)",
+  "details": "TuxCare rebuilt io.projectreactor.netty:reactor-netty-http to address 3 CVEs. Fixed in 1.0.17-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-31684",
+    "CVE-2025-22227",
+    "CVE-2026-41715"
+  ],
+  "related": [
+    "CLSA-2026-1794232618"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.projectreactor.netty:reactor-netty-http",
+        "purl": "pkg:maven/io.projectreactor.netty/reactor-netty-http"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.17"
+            },
+            {
+              "fixed": "1.0.17-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.0.17",
+        "1.0.17-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.0.17",
+          "fixed_version": "1.0.17-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

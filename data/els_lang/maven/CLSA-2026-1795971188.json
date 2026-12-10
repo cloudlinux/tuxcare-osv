@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795971188",
-  "modified": "2026-12-01T02:03:04Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-29T17:53:08Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework packages to address 3 CVEs. Fixed in 4.3.9.RELEASE-tuxcare.7.",
+  "summary": "TuxCare security update for org.springframework:spring-expression (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-expression to address 2 CVEs. Fixed in 4.3.9.RELEASE-tuxcare.7.",
   "upstream": [
-    "CVE-2026-59392",
     "CVE-2026-59430",
     "CVE-2026-59431"
+  ],
+  "related": [
+    "CLSA-2026-1795984295"
   ],
   "affected": [
     {
@@ -16,41 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-expression",
         "purl": "pkg:maven/org.springframework/spring-expression"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.3.9.RELEASE"
-            },
-            {
-              "fixed": "4.3.9.RELEASE-tuxcare.7"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.3.9.RELEASE",
-        "4.3.9.RELEASE-tuxcare.1",
-        "4.3.9.RELEASE-tuxcare.2",
-        "4.3.9.RELEASE-tuxcare.3",
-        "4.3.9.RELEASE-tuxcare.4",
-        "4.3.9.RELEASE-tuxcare.5",
-        "4.3.9.RELEASE-tuxcare.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.3.9.RELEASE",
-          "fixed_version": "4.3.9.RELEASE-tuxcare.7"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-messaging",
-        "purl": "pkg:maven/org.springframework/spring-messaging"
       },
       "ranges": [
         {

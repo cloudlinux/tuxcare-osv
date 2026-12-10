@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1791862125",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-13T08:08:13Z",
+  "summary": "TuxCare security update for org.springframework.ws:spring-xml (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.ws:spring-xml to address 1 CVE. Fixed in 3.0.10.RELEASE-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-40998"
+  ],
+  "related": [
+    "CLSA-2026-1791878893",
+    "CLSA-2026-1791905677"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ws:spring-xml",
+        "purl": "pkg:maven/org.springframework.ws/spring-xml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.10.RELEASE"
+            },
+            {
+              "fixed": "3.0.10.RELEASE-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.10.RELEASE"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.10.RELEASE",
+          "fixed_version": "3.0.10.RELEASE-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

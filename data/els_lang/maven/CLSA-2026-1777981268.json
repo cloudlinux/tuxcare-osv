@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1777981268",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:30Z",
+  "summary": "TuxCare security update for org.apache.poi:poi-scratchpad (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.poi:poi-scratchpad to address 1 CVE. Fixed in 3.10-FINAL-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-26336"
+  ],
+  "related": [
+    "CLSA-2026-1777941834",
+    "CLSA-2026-1777994365"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.poi:poi-scratchpad",
+        "purl": "pkg:maven/org.apache.poi/poi-scratchpad"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.10-FINAL"
+            },
+            {
+              "fixed": "3.10-FINAL-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.10-FINAL"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.10-FINAL",
+          "fixed_version": "3.10-FINAL-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

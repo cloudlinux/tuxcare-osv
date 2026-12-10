@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794197572",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-09T21:25:23Z",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot-devtools (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot-devtools to address 1 CVE. Fixed in 2.7.15-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-40972"
+  ],
+  "related": [
+    "CLSA-2026-1794189416",
+    "CLSA-2026-1794202605",
+    "CLSA-2026-1794208825",
+    "CLSA-2026-1794248677",
+    "CLSA-2026-1794255922"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.boot:spring-boot-devtools",
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-devtools"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.15"
+            },
+            {
+              "fixed": "2.7.15-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.15",
+        "2.7.15-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.15",
+          "fixed_version": "2.7.15-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

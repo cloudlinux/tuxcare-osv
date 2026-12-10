@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1780589386",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:35Z",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot to address 2 CVEs. Fixed in 2.4.6-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-40975",
+    "CVE-2026-40977"
+  ],
+  "related": [
+    "CLSA-2026-1780534259",
+    "CLSA-2026-1780581858"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.boot:spring-boot",
+        "purl": "pkg:maven/org.springframework.boot/spring-boot"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.6"
+            },
+            {
+              "fixed": "2.4.6-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.6",
+        "2.4.6-tuxcare.3",
+        "2.4.6.tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.6",
+          "fixed_version": "2.4.6-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

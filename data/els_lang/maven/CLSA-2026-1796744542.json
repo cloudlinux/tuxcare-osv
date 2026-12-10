@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796744542",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-08T16:42:23Z",
+  "summary": "TuxCare security update for org.apache.hadoop:hadoop-common (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.hadoop:hadoop-common to address 2 CVEs. Fixed in 2.5.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2022-25168",
+    "CVE-2022-26612"
+  ],
+  "related": [
+    "CLSA-2026-1796703389"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.hadoop:hadoop-common",
+        "purl": "pkg:maven/org.apache.hadoop/hadoop-common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.1"
+            },
+            {
+              "fixed": "2.5.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.5.1",
+        "2.5.1-tuxcare.1",
+        "2.5.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.5.1",
+          "fixed_version": "2.5.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1793475520",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-31T17:21:08Z",
+  "summary": "TuxCare security update for org.springframework.ai:spring-ai-pdf-document-reader (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.ai:spring-ai-pdf-document-reader to address 1 CVE. Fixed in 1.0.9-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-47851"
+  ],
+  "related": [
+    "CLSA-2026-1793434799",
+    "CLSA-2026-1793463667"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ai:spring-ai-pdf-document-reader",
+        "purl": "pkg:maven/org.springframework.ai/spring-ai-pdf-document-reader"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.9"
+            },
+            {
+              "fixed": "1.0.9-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.0.9"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.0.9",
+          "fixed_version": "1.0.9-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

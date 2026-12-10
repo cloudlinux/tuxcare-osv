@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1784035128",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:43Z",
+  "summary": "TuxCare security update for io.netty:netty-codec-redis (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty-codec-redis to address 1 CVE. Fixed in 4.1.92.Final-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-44890"
+  ],
+  "related": [
+    "CLSA-2026-1783991057",
+    "CLSA-2026-1784001912",
+    "CLSA-2026-1784028152",
+    "CLSA-2026-1784051065"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-codec-redis",
+        "purl": "pkg:maven/io.netty/netty-codec-redis"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.92.Final"
+            },
+            {
+              "fixed": "4.1.92.Final-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.92.Final",
+        "4.1.92.Final-tuxcare.1",
+        "4.1.92.Final-tuxcare.2",
+        "4.1.92.Final-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.92.Final",
+          "fixed_version": "4.1.92.Final-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

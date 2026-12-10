@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796391686",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-04T06:24:05Z",
+  "summary": "TuxCare security update for org.springframework.batch:spring-batch-infrastructure (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.batch:spring-batch-infrastructure to address 1 CVE. Fixed in 4.1.0.RELEASE-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-47881"
+  ],
+  "related": [
+    "CLSA-2026-1796361844"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.batch:spring-batch-infrastructure",
+        "purl": "pkg:maven/org.springframework.batch/spring-batch-infrastructure"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0.RELEASE"
+            },
+            {
+              "fixed": "4.1.0.RELEASE-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.0.RELEASE",
+        "4.1.0.RELEASE-tuxcare.1",
+        "4.1.0.RELEASE-tuxcare.2",
+        "4.1.0.RELEASE-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.0.RELEASE",
+          "fixed_version": "4.1.0.RELEASE-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

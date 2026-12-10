@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796491459",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-05T22:13:04Z",
+  "summary": "TuxCare security update for org.apache.kafka (5 CVEs)",
+  "details": "TuxCare rebuilt 2 org.apache.kafka packages to address 5 CVEs. Fixed in 3.6.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-56128",
+    "CVE-2025-27819",
+    "CVE-2026-110952",
+    "CVE-2026-111108",
+    "CVE-2026-112375"
+  ],
+  "related": [
+    "CLSA-2026-1796459129",
+    "CLSA-2026-1796505183"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:kafka_2.12",
+        "purl": "pkg:maven/org.apache.kafka/kafka_2.12"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.6.0"
+            },
+            {
+              "fixed": "3.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.6.0",
+          "fixed_version": "3.6.0-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:kafka_2.13",
+        "purl": "pkg:maven/org.apache.kafka/kafka_2.13"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.6.0"
+            },
+            {
+              "fixed": "3.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.6.0",
+          "fixed_version": "3.6.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

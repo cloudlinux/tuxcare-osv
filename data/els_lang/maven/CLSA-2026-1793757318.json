@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1793757318",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-04T16:15:36Z",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot-actuator-autoconfigure (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot-actuator-autoconfigure to address 1 CVE. Fixed in 2.7.9-tuxcare.2.",
+  "upstream": [
+    "CVE-2025-22235"
+  ],
+  "related": [
+    "CLSA-2026-1793789474",
+    "CLSA-2026-1793805334",
+    "CLSA-2026-1793832182"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-actuator-autoconfigure"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.9"
+            },
+            {
+              "fixed": "2.7.9-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.9",
+        "2.7.9-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.9",
+          "fixed_version": "2.7.9-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

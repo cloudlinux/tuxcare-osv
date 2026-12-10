@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1778281126",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:30Z",
+  "summary": "TuxCare security update for org.springframework:spring-webflux (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-webflux to address 2 CVEs. Fixed in 6.0.23-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-22735",
+    "CVE-2026-22740"
+  ],
+  "related": [
+    "CLSA-2026-1778201086",
+    "CLSA-2026-1778216710",
+    "CLSA-2026-1778218551"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-webflux",
+        "purl": "pkg:maven/org.springframework/spring-webflux"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.23"
+            },
+            {
+              "fixed": "6.0.23-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.23",
+        "6.0.23-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.23",
+          "fixed_version": "6.0.23-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

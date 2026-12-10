@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796322703",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-03T09:09:58Z",
+  "summary": "TuxCare security update for org.springframework.amqp:spring-amqp (3 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.amqp:spring-amqp to address 3 CVEs. Fixed in 2.4.12-tuxcare.4.",
+  "upstream": [
+    "CVE-2023-34050",
+    "CVE-2026-41701",
+    "CVE-2026-41714"
+  ],
+  "related": [
+    "CLSA-2026-1796285397"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.amqp:spring-amqp",
+        "purl": "pkg:maven/org.springframework.amqp/spring-amqp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.12"
+            },
+            {
+              "fixed": "2.4.12-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.12",
+        "2.4.12-tuxcare.1",
+        "2.4.12-tuxcare.2",
+        "2.4.12-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.12",
+          "fixed_version": "2.4.12-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1784848563",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:47Z",
+  "summary": "TuxCare security update for org.springframework:spring-context (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-context to address 1 CVE. Fixed in 5.1.9.RELEASE-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-22968"
+  ],
+  "related": [
+    "CLSA-2026-1784769551",
+    "CLSA-2026-1784785331",
+    "CLSA-2026-1784802949",
+    "CLSA-2026-1784807568",
+    "CLSA-2026-1784808537"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-context",
+        "purl": "pkg:maven/org.springframework/spring-context"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1.9.RELEASE"
+            },
+            {
+              "fixed": "5.1.9.RELEASE-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.1.9.RELEASE"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.1.9.RELEASE",
+          "fixed_version": "5.1.9.RELEASE-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,13 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792050084",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-15T07:41:24Z",
   "summary": "TuxCare security update for com.google.protobuf (2 CVEs)",
-  "details": "TuxCare rebuilt 4 com.google.protobuf packages to address 2 CVEs. Fixed in 3.19.2-tuxcare.1.",
+  "details": "TuxCare rebuilt 2 com.google.protobuf packages to address 2 CVEs. Fixed in 3.19.2-tuxcare.1.",
   "upstream": [
     "CVE-2022-3509",
     "CVE-2024-7254"
+  ],
+  "related": [
+    "CLSA-2026-1792095347"
   ],
   "affected": [
     {
@@ -44,64 +47,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "com.google.protobuf:protobuf-javalite",
         "purl": "pkg:maven/com.google.protobuf/protobuf-javalite"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.19.2"
-            },
-            {
-              "fixed": "3.19.2-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.19.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.19.2",
-          "fixed_version": "3.19.2-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "com.google.protobuf:protobuf-kotlin",
-        "purl": "pkg:maven/com.google.protobuf/protobuf-kotlin"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.19.2"
-            },
-            {
-              "fixed": "3.19.2-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.19.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.19.2",
-          "fixed_version": "3.19.2-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "com.google.protobuf:protobuf-kotlin-lite",
-        "purl": "pkg:maven/com.google.protobuf/protobuf-kotlin-lite"
       },
       "ranges": [
         {

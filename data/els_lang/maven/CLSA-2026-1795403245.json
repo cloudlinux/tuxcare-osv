@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795403245",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-23T10:57:53Z",
+  "summary": "TuxCare security update for org.apache.poi:poi-ooxml (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.poi:poi-ooxml to address 1 CVE. Fixed in 3.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-31672"
+  ],
+  "related": [
+    "CLSA-2026-1795427872"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.poi:poi-ooxml",
+        "purl": "pkg:maven/org.apache.poi/poi-ooxml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.7"
+            },
+            {
+              "fixed": "3.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.7",
+          "fixed_version": "3.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

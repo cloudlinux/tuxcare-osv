@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796911356",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-10T15:02:37Z",
+  "summary": "TuxCare security update for masterminds/html5 (2 CVEs)",
+  "details": "TuxCare rebuilt masterminds/html5 to address 2 CVEs. Fixed in 2.11.0-p1+tuxcare.",
+  "upstream": [
+    "CVE-2026-144957",
+    "CVE-2026-144959"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "masterminds/html5",
+        "purl": "pkg:composer/masterminds/html5"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.11.0"
+            },
+            {
+              "fixed": "2.11.0-p1+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.11.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.11.0",
+          "fixed_version": "2.11.0-p1+tuxcare"
+        }
+      }
+    }
+  ]
+}

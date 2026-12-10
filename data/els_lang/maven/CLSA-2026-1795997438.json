@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795997438",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-30T19:13:18Z",
+  "summary": "TuxCare security update for org.apache.rocketmq:rocketmq-namesrv (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.rocketmq:rocketmq-namesrv to address 2 CVEs. Fixed in 4.3.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-33246",
+    "CVE-2023-37582"
+  ],
+  "related": [
+    "CLSA-2026-1796062398"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.rocketmq:rocketmq-namesrv",
+        "purl": "pkg:maven/org.apache.rocketmq/rocketmq-namesrv"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.0"
+            },
+            {
+              "fixed": "4.3.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.3.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.3.0",
+          "fixed_version": "4.3.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,15 +1,17 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1787326082",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-21T15:28:03Z",
-  "summary": "TuxCare security update for io.micronaut (4 CVEs)",
-  "details": "TuxCare rebuilt 3 io.micronaut packages to address 4 CVEs. Fixed in 3.8.5-tuxcare.1.",
+  "summary": "TuxCare security update for io.micronaut:micronaut-http-client (2 CVEs)",
+  "details": "TuxCare rebuilt io.micronaut:micronaut-http-client to address 2 CVEs. Fixed in 3.8.5-tuxcare.1.",
   "upstream": [
-    "CVE-2026-33013",
-    "CVE-2026-44242",
     "GHSA-387m-935m-c4vw",
     "GHSA-q6gh-6v2r-hjv3"
+  ],
+  "related": [
+    "CLSA-2026-1787272368",
+    "CLSA-2026-1787353424"
   ],
   "affected": [
     {
@@ -17,64 +19,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.micronaut:micronaut-http-client",
         "purl": "pkg:maven/io.micronaut/micronaut-http-client"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.8.5"
-            },
-            {
-              "fixed": "3.8.5-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.8.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.8.5",
-          "fixed_version": "3.8.5-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.micronaut:micronaut-inject",
-        "purl": "pkg:maven/io.micronaut/micronaut-inject"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.8.5"
-            },
-            {
-              "fixed": "3.8.5-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.8.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.8.5",
-          "fixed_version": "3.8.5-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.micronaut:micronaut-json-core",
-        "purl": "pkg:maven/io.micronaut/micronaut-json-core"
       },
       "ranges": [
         {

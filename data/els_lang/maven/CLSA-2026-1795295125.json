@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795295125",
-  "modified": "2026-11-24T19:20:24Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-21T22:05:26Z",
-  "summary": "TuxCare security update for org.wildfly.core (2 CVEs)",
-  "details": "TuxCare rebuilt 67 org.wildfly.core packages to address 2 CVEs. Fixed in 19.0.1.Final-tuxcare.4.",
+  "summary": "TuxCare security update for org.wildfly.core (1 CVE)",
+  "details": "TuxCare rebuilt 66 org.wildfly.core packages to address 1 CVE. Fixed in 19.0.1.Final-tuxcare.4.",
   "upstream": [
-    "CVE-2023-4061",
     "CVE-2024-4029"
+  ],
+  "related": [
+    "CLSA-2026-1795252525"
   ],
   "affected": [
     {
@@ -15,38 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.wildfly.core:wildfly-cli",
         "purl": "pkg:maven/org.wildfly.core/wildfly-cli"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "19.0.1.Final"
-            },
-            {
-              "fixed": "19.0.1.Final-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "19.0.1.Final",
-        "19.0.1.Final-tuxcare.1",
-        "19.0.1.Final-tuxcare.2",
-        "19.0.1.Final-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "19.0.1.Final",
-          "fixed_version": "19.0.1.Final-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.wildfly.core:wildfly-controller",
-        "purl": "pkg:maven/org.wildfly.core/wildfly-controller"
       },
       "ranges": [
         {

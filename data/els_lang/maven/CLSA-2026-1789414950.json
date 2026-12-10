@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1789414950",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-09-14T19:42:30Z",
-  "summary": "TuxCare security update for org.springframework.boot (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework.boot packages to address 3 CVEs. Fixed in 3.4.13-tuxcare.3.",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot to address 1 CVE. Fixed in 3.4.13-tuxcare.3.",
   "upstream": [
-    "CVE-2026-40977",
-    "CVE-2026-40992",
-    "CVE-2026-41001"
+    "CVE-2026-40977"
+  ],
+  "related": [
+    "CLSA-2026-1789348688",
+    "CLSA-2026-1789404850"
   ],
   "affected": [
     {
@@ -16,68 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.boot:spring-boot",
         "purl": "pkg:maven/org.springframework.boot/spring-boot"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.4.13"
-            },
-            {
-              "fixed": "3.4.13-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.4.13",
-        "3.4.13-tuxcare.1",
-        "3.4.13-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.4.13",
-          "fixed_version": "3.4.13-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-autoconfigure",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.4.13"
-            },
-            {
-              "fixed": "3.4.13-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.4.13",
-        "3.4.13-tuxcare.1",
-        "3.4.13-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.4.13",
-          "fixed_version": "3.4.13-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-starter-mail",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-mail"
       },
       "ranges": [
         {

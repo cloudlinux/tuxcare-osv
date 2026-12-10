@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1791193594",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-05T16:30:57Z",
+  "summary": "TuxCare security update for org.springframework:spring-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-core to address 1 CVE. Fixed in 4.3.25.RELEASE-tuxcare.6.",
+  "upstream": [
+    "CVE-2021-22096"
+  ],
+  "related": [
+    "CLSA-2026-1791163461",
+    "CLSA-2026-1791188233",
+    "CLSA-2026-1791192663",
+    "CLSA-2026-1791217857",
+    "CLSA-2026-1791239336"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-core",
+        "purl": "pkg:maven/org.springframework/spring-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.25.RELEASE"
+            },
+            {
+              "fixed": "4.3.25.RELEASE-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.3.25.RELEASE",
+        "4.3.25.RELEASE-tuxcare.1",
+        "4.3.25.RELEASE-tuxcare.2",
+        "4.3.25.RELEASE-tuxcare.3",
+        "4.3.25.RELEASE-tuxcare.4",
+        "4.3.25.RELEASE-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.3.25.RELEASE",
+          "fixed_version": "4.3.25.RELEASE-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

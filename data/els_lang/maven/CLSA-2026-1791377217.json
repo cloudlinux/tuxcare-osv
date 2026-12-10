@@ -1,51 +1,18 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791377217",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-07T12:46:57Z",
-  "summary": "TuxCare security update for org.apache.activemq (3 CVEs)",
-  "details": "TuxCare rebuilt 4 org.apache.activemq packages to address 3 CVEs. Fixed in 2.33.0-tuxcare.7.",
+  "summary": "TuxCare security update for org.apache.activemq (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.apache.activemq packages to address 1 CVE. Fixed in 2.33.0-tuxcare.7.",
   "upstream": [
-    "CVE-2026-49363",
-    "CVE-2026-57822",
     "CVE-2026-67593"
   ],
+  "related": [
+    "CLSA-2026-1791366468",
+    "CLSA-2026-1791367343"
+  ],
   "affected": [
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.activemq:artemis-core-client",
-        "purl": "pkg:maven/org.apache.activemq/artemis-core-client"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.33.0"
-            },
-            {
-              "fixed": "2.33.0-tuxcare.7"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.33.0",
-        "2.33.0-tuxcare.1",
-        "2.33.0-tuxcare.2",
-        "2.33.0-tuxcare.3",
-        "2.33.0-tuxcare.4",
-        "2.33.0-tuxcare.5",
-        "2.33.0-tuxcare.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.33.0",
-          "fixed_version": "2.33.0-tuxcare.7"
-        }
-      }
-    },
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
@@ -86,41 +53,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.activemq:artemis-openwire-protocol",
         "purl": "pkg:maven/org.apache.activemq/artemis-openwire-protocol"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.33.0"
-            },
-            {
-              "fixed": "2.33.0-tuxcare.7"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.33.0",
-        "2.33.0-tuxcare.1",
-        "2.33.0-tuxcare.2",
-        "2.33.0-tuxcare.3",
-        "2.33.0-tuxcare.4",
-        "2.33.0-tuxcare.5",
-        "2.33.0-tuxcare.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.33.0",
-          "fixed_version": "2.33.0-tuxcare.7"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.activemq:artemis-server",
-        "purl": "pkg:maven/org.apache.activemq/artemis-server"
       },
       "ranges": [
         {

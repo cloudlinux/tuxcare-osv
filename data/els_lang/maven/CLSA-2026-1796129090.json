@@ -1,31 +1,20 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796129090",
-  "modified": "2026-12-03T07:46:23Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-01T13:44:51Z",
-  "summary": "TuxCare security update for org.springframework.security (20 CVEs)",
-  "details": "TuxCare rebuilt 7 org.springframework.security packages to address 20 CVEs. Fixed in 5.4.6-tuxcare.1.",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-config (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-config to address 1 CVE. Fixed in 5.4.6-tuxcare.1.",
   "upstream": [
-    "CVE-2022-22978",
-    "CVE-2023-20862",
-    "CVE-2023-34034",
-    "CVE-2024-22257",
-    "CVE-2024-38821",
-    "CVE-2024-38827",
-    "CVE-2025-22228",
-    "CVE-2026-22732",
-    "CVE-2026-22746",
-    "CVE-2026-22747",
-    "CVE-2026-40988",
-    "CVE-2026-41003",
-    "CVE-2026-41694",
-    "CVE-2026-41706",
-    "CVE-2026-47838",
-    "CVE-2026-47842",
-    "CVE-2026-59270",
-    "CVE-2026-59273",
-    "CVE-2026-59276",
-    "CVE-2026-59331"
+    "CVE-2023-34034"
+  ],
+  "related": [
+    "CLSA-2026-1796083567",
+    "CLSA-2026-1796111335",
+    "CLSA-2026-1796121501",
+    "CLSA-2026-1796148933",
+    "CLSA-2026-1796154757",
+    "CLSA-2026-1796167411"
   ],
   "affected": [
     {
@@ -33,180 +22,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.security:spring-security-config",
         "purl": "pkg:maven/org.springframework.security/spring-security-config"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-core",
-        "purl": "pkg:maven/org.springframework.security/spring-security-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-crypto",
-        "purl": "pkg:maven/org.springframework.security/spring-security-crypto"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-ldap",
-        "purl": "pkg:maven/org.springframework.security/spring-security-ldap"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-rsocket",
-        "purl": "pkg:maven/org.springframework.security/spring-security-rsocket"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-saml2-service-provider",
-        "purl": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.4.6"
-            },
-            {
-              "fixed": "5.4.6-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.4.6"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.4.6",
-          "fixed_version": "5.4.6-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-web",
-        "purl": "pkg:maven/org.springframework.security/spring-security-web"
       },
       "ranges": [
         {

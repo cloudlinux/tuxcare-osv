@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1770352288",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:07Z",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot-loader (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot-loader to address 1 CVE. Fixed in 3.1.8-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-38807"
+  ],
+  "related": [
+    "CLSA-2026-1770336547"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.boot:spring-boot-loader",
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-loader"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.8"
+            },
+            {
+              "fixed": "3.1.8-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.8"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.8",
+          "fixed_version": "3.1.8-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

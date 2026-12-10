@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1790822372",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-01T16:37:19Z",
+  "summary": "TuxCare security update for org.apache.logging.log4j:log4j-core (3 CVEs)",
+  "details": "TuxCare rebuilt org.apache.logging.log4j:log4j-core to address 3 CVEs. Fixed in 2.13.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-34477",
+    "CVE-2026-34479",
+    "CVE-2026-34480"
+  ],
+  "related": [
+    "CLSA-2026-1790872639"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.logging.log4j:log4j-core",
+        "purl": "pkg:maven/org.apache.logging.log4j/log4j-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.13.3"
+            },
+            {
+              "fixed": "2.13.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.13.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.13.3",
+          "fixed_version": "2.13.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

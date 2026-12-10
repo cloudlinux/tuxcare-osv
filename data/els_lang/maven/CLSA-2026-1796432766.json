@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796432766",
-  "modified": "2026-12-05T14:34:53Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-05T02:06:06Z",
-  "summary": "TuxCare security update for org.apache.tika (2 CVEs)",
-  "details": "TuxCare rebuilt 2 org.apache.tika packages to address 2 CVEs. Fixed in 1.19.1-tuxcare.2.",
+  "summary": "TuxCare security update for org.apache.tika:tika (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tika:tika to address 1 CVE. Fixed in 1.19.1-tuxcare.2.",
   "upstream": [
-    "CVE-2020-1950",
-    "CVE-2022-30973"
+    "CVE-2020-1950"
+  ],
+  "related": [
+    "CLSA-2026-1796488571"
   ],
   "affected": [
     {
@@ -15,36 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tika:tika",
         "purl": "pkg:maven/org.apache.tika/tika"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.19.1"
-            },
-            {
-              "fixed": "1.19.1-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.19.1",
-        "1.19.1-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "1.19.1",
-          "fixed_version": "1.19.1-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tika:tika-core",
-        "purl": "pkg:maven/org.apache.tika/tika-core"
       },
       "ranges": [
         {

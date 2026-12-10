@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1778805965",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:31Z",
-  "summary": "TuxCare security update for org.springframework.boot (3 CVEs)",
-  "details": "TuxCare rebuilt 4 org.springframework.boot packages to address 3 CVEs. Fixed in 2.7.16-tuxcare.1.",
+  "summary": "TuxCare security update for org.springframework.boot (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.springframework.boot packages to address 1 CVE. Fixed in 2.7.16-tuxcare.1.",
   "upstream": [
-    "CVE-2023-34055",
-    "CVE-2025-22235",
-    "CVE-2026-22733"
+    "CVE-2025-22235"
+  ],
+  "related": [
+    "CLSA-2026-1778848712",
+    "CLSA-2026-1778886148"
   ],
   "affected": [
     {
@@ -43,66 +45,8 @@
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-actuator",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-actuator"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.7.16"
-            },
-            {
-              "fixed": "2.7.16-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.7.16"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.7.16",
-          "fixed_version": "2.7.16-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
         "purl": "pkg:maven/org.springframework.boot/spring-boot-actuator-autoconfigure"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.7.16"
-            },
-            {
-              "fixed": "2.7.16-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.7.16"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.7.16",
-          "fixed_version": "2.7.16-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.boot:spring-boot-starter-actuator",
-        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator"
       },
       "ranges": [
         {

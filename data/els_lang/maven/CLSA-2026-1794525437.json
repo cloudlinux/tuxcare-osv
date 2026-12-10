@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794525437",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-12T11:00:28Z",
+  "summary": "TuxCare security update for org.apache.hadoop:hadoop-yarn-server-common (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.hadoop:hadoop-yarn-server-common to address 1 CVE. Fixed in 2.6.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-33036"
+  ],
+  "related": [
+    "CLSA-2026-1794468922",
+    "CLSA-2026-1794477627"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.hadoop:hadoop-yarn-server-common",
+        "purl": "pkg:maven/org.apache.hadoop/hadoop-yarn-server-common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.0"
+            },
+            {
+              "fixed": "2.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.6.0",
+          "fixed_version": "2.6.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

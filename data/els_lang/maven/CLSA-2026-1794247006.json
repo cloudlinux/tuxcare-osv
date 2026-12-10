@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1794247006",
-  "modified": "2026-11-10T01:14:48Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-09T18:56:47Z",
-  "summary": "TuxCare security update for org.springframework.security (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework.security packages to address 3 CVEs. Fixed in 5.1.4.RELEASE-tuxcare.4.",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-core to address 1 CVE. Fixed in 5.1.4.RELEASE-tuxcare.4.",
   "upstream": [
-    "CVE-2024-22257",
-    "CVE-2025-22228",
-    "CVE-2026-47838"
+    "CVE-2024-22257"
+  ],
+  "related": [
+    "CLSA-2026-1794184952",
+    "CLSA-2026-1794226064"
   ],
   "affected": [
     {
@@ -16,70 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.security:spring-security-core",
         "purl": "pkg:maven/org.springframework.security/spring-security-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.1.4.RELEASE"
-            },
-            {
-              "fixed": "5.1.4.RELEASE-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.1.4.RELEASE",
-        "5.1.4.RELEASE-tuxcare.1",
-        "5.1.4.RELEASE-tuxcare.2",
-        "5.1.4.RELEASE-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.1.4.RELEASE",
-          "fixed_version": "5.1.4.RELEASE-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-crypto",
-        "purl": "pkg:maven/org.springframework.security/spring-security-crypto"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.1.4.RELEASE"
-            },
-            {
-              "fixed": "5.1.4.RELEASE-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.1.4.RELEASE",
-        "5.1.4.RELEASE-tuxcare.1",
-        "5.1.4.RELEASE-tuxcare.2",
-        "5.1.4.RELEASE-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.1.4.RELEASE",
-          "fixed_version": "5.1.4.RELEASE-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-web",
-        "purl": "pkg:maven/org.springframework.security/spring-security-web"
       },
       "ranges": [
         {

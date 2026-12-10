@@ -1,13 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1791954798",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-14T05:13:18Z",
-  "summary": "TuxCare security update for org.springframework.batch (2 CVEs)",
-  "details": "TuxCare rebuilt 2 org.springframework.batch packages to address 2 CVEs. Fixed in 5.1.3-tuxcare.6.",
+  "summary": "TuxCare security update for org.springframework.batch:spring-batch-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.batch:spring-batch-core to address 1 CVE. Fixed in 5.1.3-tuxcare.6.",
   "upstream": [
-    "CVE-2026-47875",
-    "CVE-2026-47881"
+    "CVE-2026-47875"
+  ],
+  "related": [
+    "CLSA-2026-1791987597"
   ],
   "affected": [
     {
@@ -15,40 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.batch:spring-batch-core",
         "purl": "pkg:maven/org.springframework.batch/spring-batch-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.1.3"
-            },
-            {
-              "fixed": "5.1.3-tuxcare.6"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.1.3",
-        "5.1.3-tuxcare.1",
-        "5.1.3-tuxcare.2",
-        "5.1.3-tuxcare.3",
-        "5.1.3-tuxcare.4",
-        "5.1.3-tuxcare.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.1.3",
-          "fixed_version": "5.1.3-tuxcare.6"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.batch:spring-batch-infrastructure",
-        "purl": "pkg:maven/org.springframework.batch/spring-batch-infrastructure"
       },
       "ranges": [
         {

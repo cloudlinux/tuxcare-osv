@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792089645",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-10-15T18:40:45Z",
-  "summary": "TuxCare security update for org.springframework.security (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework.security packages to address 3 CVEs. Fixed in 5.7.7-tuxcare.2.",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-core to address 1 CVE. Fixed in 5.7.7-tuxcare.2.",
   "upstream": [
-    "CVE-2026-47842",
-    "CVE-2026-59270",
     "CVE-2026-59276"
+  ],
+  "related": [
+    "CLSA-2026-1792063915",
+    "CLSA-2026-1792069358"
   ],
   "affected": [
     {
@@ -16,66 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.security:spring-security-core",
         "purl": "pkg:maven/org.springframework.security/spring-security-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.7.7"
-            },
-            {
-              "fixed": "5.7.7-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.7.7",
-        "5.7.7-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.7.7",
-          "fixed_version": "5.7.7-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-crypto",
-        "purl": "pkg:maven/org.springframework.security/spring-security-crypto"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.7.7"
-            },
-            {
-              "fixed": "5.7.7-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.7.7",
-        "5.7.7-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.7.7",
-          "fixed_version": "5.7.7-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-ldap",
-        "purl": "pkg:maven/org.springframework.security/spring-security-ldap"
       },
       "ranges": [
         {

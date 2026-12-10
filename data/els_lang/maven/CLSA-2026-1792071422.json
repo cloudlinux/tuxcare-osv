@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792071422",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-15T07:37:25Z",
+  "summary": "TuxCare security update for com.google.protobuf:protobuf-javalite (2 CVEs)",
+  "details": "TuxCare rebuilt com.google.protobuf:protobuf-javalite to address 2 CVEs. Fixed in 3.12.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-3509",
+    "CVE-2024-7254"
+  ],
+  "related": [
+    "CLSA-2026-1792049845"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.protobuf:protobuf-javalite",
+        "purl": "pkg:maven/com.google.protobuf/protobuf-javalite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.12.0"
+            },
+            {
+              "fixed": "3.12.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.12.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.12.0",
+          "fixed_version": "3.12.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

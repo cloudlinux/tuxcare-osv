@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1784829945",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:47Z",
+  "summary": "TuxCare security update for org.apache.logging.log4j:log4j-layout-template-json (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.logging.log4j:log4j-layout-template-json to address 1 CVE. Fixed in 2.18.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-34481"
+  ],
+  "related": [
+    "CLSA-2026-1784769542"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.logging.log4j:log4j-layout-template-json",
+        "purl": "pkg:maven/org.apache.logging.log4j/log4j-layout-template-json"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.18.0"
+            },
+            {
+              "fixed": "2.18.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.18.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.18.0",
+          "fixed_version": "2.18.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

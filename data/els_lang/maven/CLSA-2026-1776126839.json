@@ -1,15 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1776126839",
-  "modified": "2026-11-10T19:31:23Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:25Z",
-  "summary": "TuxCare security update for io.netty (4 CVEs)",
-  "details": "TuxCare rebuilt 3 io.netty packages to address 4 CVEs. Fixed in 4.1.48.Final-tuxcare.1.",
+  "summary": "TuxCare security update for io.netty:netty-codec (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty-codec to address 1 CVE. Fixed in 4.1.48.Final-tuxcare.1.",
   "upstream": [
-    "CVE-2021-21290",
-    "CVE-2021-37137",
-    "CVE-2025-24970",
-    "CVE-2025-67735"
+    "CVE-2021-37137"
+  ],
+  "related": [
+    "CLSA-2026-1776139589",
+    "CLSA-2026-1776193767"
   ],
   "affected": [
     {
@@ -17,64 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.netty:netty-codec",
         "purl": "pkg:maven/io.netty/netty-codec"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.48.Final"
-            },
-            {
-              "fixed": "4.1.48.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.48.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.48.Final",
-          "fixed_version": "4.1.48.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-http",
-        "purl": "pkg:maven/io.netty/netty-codec-http"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.48.Final"
-            },
-            {
-              "fixed": "4.1.48.Final-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.48.Final"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.48.Final",
-          "fixed_version": "4.1.48.Final-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-handler",
-        "purl": "pkg:maven/io.netty/netty-handler"
       },
       "ranges": [
         {

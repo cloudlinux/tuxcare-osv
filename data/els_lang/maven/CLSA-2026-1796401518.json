@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796401518",
-  "modified": "2026-12-05T14:34:53Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-04T17:25:19Z",
-  "summary": "TuxCare security update for org.apache.activemq (3 CVEs)",
-  "details": "TuxCare rebuilt 5 org.apache.activemq packages to address 3 CVEs. Fixed in 5.12.0-tuxcare.3.",
+  "summary": "TuxCare security update for org.apache.activemq (1 CVE)",
+  "details": "TuxCare rebuilt 3 org.apache.activemq packages to address 1 CVE. Fixed in 5.12.0-tuxcare.3.",
   "upstream": [
-    "CVE-2016-6810",
-    "CVE-2021-26117",
     "CVE-2026-39304"
+  ],
+  "related": [
+    "CLSA-2026-1796400453",
+    "CLSA-2026-1796405701"
   ],
   "affected": [
     {
@@ -47,68 +49,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.activemq:activemq-broker",
         "purl": "pkg:maven/org.apache.activemq/activemq-broker"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.12.0"
-            },
-            {
-              "fixed": "5.12.0-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.12.0",
-        "5.12.0-tuxcare.1",
-        "5.12.0-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.12.0",
-          "fixed_version": "5.12.0-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.activemq:activemq-client",
-        "purl": "pkg:maven/org.apache.activemq/activemq-client"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.12.0"
-            },
-            {
-              "fixed": "5.12.0-tuxcare.3"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.12.0",
-        "5.12.0-tuxcare.1",
-        "5.12.0-tuxcare.2"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.12.0",
-          "fixed_version": "5.12.0-tuxcare.3"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.activemq:activemq-parent",
-        "purl": "pkg:maven/org.apache.activemq/activemq-parent"
       },
       "ranges": [
         {

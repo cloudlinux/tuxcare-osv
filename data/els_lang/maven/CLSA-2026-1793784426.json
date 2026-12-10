@@ -1,15 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793784426",
-  "modified": "2026-11-04T14:39:35Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-04T10:27:06Z",
-  "summary": "TuxCare security update for org.springframework.cloud (4 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework.cloud packages to address 4 CVEs. Fixed in 3.2.12-tuxcare.1.",
+  "summary": "TuxCare security update for org.springframework.cloud:spring-cloud-function-adapter-aws (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.cloud:spring-cloud-function-adapter-aws to address 1 CVE. Fixed in 3.2.12-tuxcare.1.",
   "upstream": [
-    "CVE-2026-40989",
-    "CVE-2026-59298",
-    "CVE-2026-59299",
     "CVE-2026-59300"
+  ],
+  "related": [
+    "CLSA-2026-1793754245",
+    "CLSA-2026-1793814228"
   ],
   "affected": [
     {
@@ -17,64 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.cloud:spring-cloud-function-adapter-aws",
         "purl": "pkg:maven/org.springframework.cloud/spring-cloud-function-adapter-aws"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.2.12"
-            },
-            {
-              "fixed": "3.2.12-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.2.12"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.2.12",
-          "fixed_version": "3.2.12-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.cloud:spring-cloud-function-context",
-        "purl": "pkg:maven/org.springframework.cloud/spring-cloud-function-context"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "3.2.12"
-            },
-            {
-              "fixed": "3.2.12-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "3.2.12"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "3.2.12",
-          "fixed_version": "3.2.12-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.cloud:spring-cloud-function-web",
-        "purl": "pkg:maven/org.springframework.cloud/spring-cloud-function-web"
       },
       "ranges": [
         {

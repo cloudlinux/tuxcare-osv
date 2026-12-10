@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1795689635",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-26T23:28:17Z",
+  "summary": "TuxCare security update for io.micrometer:micrometer-registry-statsd (1 CVE)",
+  "details": "TuxCare rebuilt io.micrometer:micrometer-registry-statsd to address 1 CVE. Fixed in 1.14.12-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-59296"
+  ],
+  "related": [
+    "CLSA-2026-1795703309",
+    "CLSA-2026-1795732096"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.micrometer:micrometer-registry-statsd",
+        "purl": "pkg:maven/io.micrometer/micrometer-registry-statsd"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.14.12"
+            },
+            {
+              "fixed": "1.14.12-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.14.12"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.14.12",
+          "fixed_version": "1.14.12-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

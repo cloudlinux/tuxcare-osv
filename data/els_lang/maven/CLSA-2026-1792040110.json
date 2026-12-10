@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792040110",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-15T14:58:46Z",
+  "summary": "TuxCare security update for io.netty:netty-handler (2 CVEs)",
+  "details": "TuxCare rebuilt io.netty:netty-handler to address 2 CVEs. Fixed in 4.1.42.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-24970",
+    "CVE-2026-44249"
+  ],
+  "related": [
+    "CLSA-2026-1792026786",
+    "CLSA-2026-1792035363",
+    "CLSA-2026-1792058627",
+    "CLSA-2026-1792076326",
+    "CLSA-2026-1792096052"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty-handler",
+        "purl": "pkg:maven/io.netty/netty-handler"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.42.Final"
+            },
+            {
+              "fixed": "4.1.42.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.42.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.42.Final",
+          "fixed_version": "4.1.42.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

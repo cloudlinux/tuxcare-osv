@@ -1,17 +1,19 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1775003156",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:17Z",
-  "summary": "TuxCare security update for org.eclipse.jetty (6 CVEs)",
-  "details": "TuxCare rebuilt 2 org.eclipse.jetty packages to address 6 CVEs. Fixed in 8.2.0.v20160908-tuxcare.2.",
+  "summary": "TuxCare security update for org.eclipse.jetty:jetty-server (5 CVEs)",
+  "details": "TuxCare rebuilt org.eclipse.jetty:jetty-server to address 5 CVEs. Fixed in 8.2.0.v20160908-tuxcare.2.",
   "upstream": [
     "CVE-2017-7656",
     "CVE-2017-7657",
     "CVE-2017-7658",
     "CVE-2023-26048",
-    "CVE-2023-26049",
-    "CVE-2023-36479"
+    "CVE-2023-26049"
+  ],
+  "related": [
+    "CLSA-2026-1775017865"
   ],
   "affected": [
     {
@@ -19,36 +21,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.eclipse.jetty:jetty-server",
         "purl": "pkg:maven/org.eclipse.jetty/jetty-server"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "8.2.0.v20160908"
-            },
-            {
-              "fixed": "8.2.0.v20160908-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "8.2.0.v20160908",
-        "8.2.0.v20160908-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "8.2.0.v20160908",
-          "fixed_version": "8.2.0.v20160908-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.eclipse.jetty:jetty-servlets",
-        "purl": "pkg:maven/org.eclipse.jetty/jetty-servlets"
       },
       "ranges": [
         {

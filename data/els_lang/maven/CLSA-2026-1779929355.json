@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1779929355",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:34Z",
-  "summary": "TuxCare security update for io.netty (3 CVEs)",
-  "details": "TuxCare rebuilt 3 io.netty packages to address 3 CVEs. Fixed in 4.1.115.Final-tuxcare.6.",
+  "summary": "TuxCare security update for io.netty:netty-codec (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty-codec to address 1 CVE. Fixed in 4.1.115.Final-tuxcare.6.",
   "upstream": [
-    "CVE-2025-58057",
-    "CVE-2025-67735",
-    "CVE-2026-42579"
+    "CVE-2025-58057"
+  ],
+  "related": [
+    "CLSA-2026-1779928913",
+    "CLSA-2026-1780001309"
   ],
   "affected": [
     {
@@ -16,72 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "io.netty:netty-codec",
         "purl": "pkg:maven/io.netty/netty-codec"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.115.Final"
-            },
-            {
-              "fixed": "4.1.115.Final-tuxcare.6"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.115.Final",
-        "4.1.115.Final-tuxcare.1",
-        "4.1.115.Final-tuxcare.3",
-        "4.1.115.Final-tuxcare.4",
-        "4.1.115.Final-tuxcare.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.115.Final",
-          "fixed_version": "4.1.115.Final-tuxcare.6"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-dns",
-        "purl": "pkg:maven/io.netty/netty-codec-dns"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "4.1.115.Final"
-            },
-            {
-              "fixed": "4.1.115.Final-tuxcare.6"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "4.1.115.Final",
-        "4.1.115.Final-tuxcare.1",
-        "4.1.115.Final-tuxcare.3",
-        "4.1.115.Final-tuxcare.4",
-        "4.1.115.Final-tuxcare.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "4.1.115.Final",
-          "fixed_version": "4.1.115.Final-tuxcare.6"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "io.netty:netty-codec-http",
-        "purl": "pkg:maven/io.netty/netty-codec-http"
       },
       "ranges": [
         {

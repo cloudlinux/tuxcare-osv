@@ -1,61 +1,21 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1789677164",
-  "modified": "2026-10-15T08:16:08Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-09-17T20:32:44Z",
-  "summary": "TuxCare security update for 32 packages (16 CVEs)",
-  "details": "TuxCare rebuilt 32 packages to address 16 CVEs. Fixed in 7.0.70-tuxcare.4.",
+  "summary": "TuxCare security update for 27 packages (1 CVE)",
+  "details": "TuxCare rebuilt 27 packages to address 1 CVE. Fixed in 7.0.70-tuxcare.4.",
   "upstream": [
-    "CVE-2016-6796",
-    "CVE-2016-6816",
-    "CVE-2017-12615",
-    "CVE-2017-12616",
-    "CVE-2017-5647",
-    "CVE-2017-5664",
-    "CVE-2018-11784",
-    "CVE-2018-1304",
-    "CVE-2018-1305",
-    "CVE-2018-8014",
-    "CVE-2019-0221",
-    "CVE-2019-12418",
-    "CVE-2019-2684",
-    "CVE-2020-13935",
-    "CVE-2023-24998",
-    "CVE-2023-28708"
+    "CVE-2019-2684"
+  ],
+  "related": [
+    "CLSA-2026-1789609029",
+    "CLSA-2026-1789632110",
+    "CLSA-2026-1789633348",
+    "CLSA-2026-1789668492",
+    "CLSA-2026-1789677778"
   ],
   "affected": [
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat.embed:tomcat-embed-core",
-        "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.4"
-        }
-      }
-    },
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
@@ -187,38 +147,6 @@
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
-        "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat.extras:tomcat-extras-juli",
         "purl": "pkg:maven/org.apache.tomcat.extras/tomcat-extras-juli"
       },
@@ -283,38 +211,6 @@
     {
       "package": {
         "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat:tomcat-annotations-api",
         "purl": "pkg:maven/org.apache.tomcat/tomcat-annotations-api"
       },
@@ -349,38 +245,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat:tomcat-api",
         "purl": "pkg:maven/org.apache.tomcat/tomcat-api"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-catalina",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
       },
       "ranges": [
         {
@@ -509,38 +373,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat:tomcat-catalina-ws",
         "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina-ws"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "7.0.70"
-            },
-            {
-              "fixed": "7.0.70-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "7.0.70",
-        "7.0.70-tuxcare.1",
-        "7.0.70-tuxcare.2",
-        "7.0.70-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "7.0.70",
-          "fixed_version": "7.0.70-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-coyote",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
       },
       "ranges": [
         {

@@ -1,14 +1,17 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1783299707",
-  "modified": "2026-10-30T07:17:27Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:42Z",
-  "summary": "TuxCare security update for org.springframework (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework packages to address 3 CVEs. Fixed in 5.3.7-tuxcare.4.",
+  "summary": "TuxCare security update for org.springframework:spring-webflux (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-webflux to address 2 CVEs. Fixed in 5.3.7-tuxcare.4.",
   "upstream": [
     "CVE-2026-22740",
-    "CVE-2026-22745",
-    "CVE-2026-41838"
+    "CVE-2026-22745"
+  ],
+  "related": [
+    "CLSA-2026-1783317423",
+    "CLSA-2026-1783368966"
   ],
   "affected": [
     {
@@ -16,70 +19,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework:spring-webflux",
         "purl": "pkg:maven/org.springframework/spring-webflux"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.3.7"
-            },
-            {
-              "fixed": "5.3.7-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.3.7",
-        "5.3.7-tuxcare.1",
-        "5.3.7-tuxcare.2",
-        "5.3.7-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.3.7",
-          "fixed_version": "5.3.7-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-webmvc",
-        "purl": "pkg:maven/org.springframework/spring-webmvc"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "5.3.7"
-            },
-            {
-              "fixed": "5.3.7-tuxcare.4"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "5.3.7",
-        "5.3.7-tuxcare.1",
-        "5.3.7-tuxcare.2",
-        "5.3.7-tuxcare.3"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "5.3.7",
-          "fixed_version": "5.3.7-tuxcare.4"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework:spring-websocket",
-        "purl": "pkg:maven/org.springframework/spring-websocket"
       },
       "ranges": [
         {

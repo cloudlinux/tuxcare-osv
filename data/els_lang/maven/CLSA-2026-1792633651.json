@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792633651",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-22T16:56:37Z",
+  "summary": "TuxCare security update for org.springframework.integration:spring-integration-scripting (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.integration:spring-integration-scripting to address 1 CVE. Fixed in 5.3.2.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-59321"
+  ],
+  "related": [
+    "CLSA-2026-1792638703",
+    "CLSA-2026-1792685228",
+    "CLSA-2026-1792688197"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.integration:spring-integration-scripting",
+        "purl": "pkg:maven/org.springframework.integration/spring-integration-scripting"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.2.RELEASE"
+            },
+            {
+              "fixed": "5.3.2.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.2.RELEASE",
+        "5.3.2.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.2.RELEASE",
+          "fixed_version": "5.3.2.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

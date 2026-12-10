@@ -1,23 +1,26 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795909368",
-  "modified": "2026-11-30T13:51:43Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-11-29T00:42:49Z",
-  "summary": "TuxCare security update for 5 packages (12 CVEs)",
-  "details": "TuxCare rebuilt 5 packages to address 12 CVEs. Fixed in 9.0.69-tuxcare.1.",
+  "summary": "TuxCare security update for org.apache.tomcat.embed:tomcat-embed-core (9 CVEs)",
+  "details": "TuxCare rebuilt org.apache.tomcat.embed:tomcat-embed-core to address 9 CVEs. Fixed in 9.0.69-tuxcare.1.",
   "upstream": [
     "CVE-2023-24998",
-    "CVE-2023-28708",
     "CVE-2025-24813",
     "CVE-2025-52434",
     "CVE-2025-52520",
-    "CVE-2026-24733",
     "CVE-2026-25854",
-    "CVE-2026-29146",
     "CVE-2026-41284",
     "CVE-2026-41293",
     "CVE-2026-43514",
     "CVE-2026-65182"
+  ],
+  "related": [
+    "CLSA-2026-1795919885",
+    "CLSA-2026-1795929318",
+    "CLSA-2026-1795961322",
+    "CLSA-2026-1795974011"
   ],
   "affected": [
     {
@@ -25,122 +28,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat.embed:tomcat-embed-core",
         "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.69"
-            },
-            {
-              "fixed": "9.0.69-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.69"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.69",
-          "fixed_version": "9.0.69-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.69"
-            },
-            {
-              "fixed": "9.0.69-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.69"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.69",
-          "fixed_version": "9.0.69-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-catalina",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.69"
-            },
-            {
-              "fixed": "9.0.69-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.69"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.69",
-          "fixed_version": "9.0.69-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-coyote",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.69"
-            },
-            {
-              "fixed": "9.0.69-tuxcare.1"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.69"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.69",
-          "fixed_version": "9.0.69-tuxcare.1"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-tribes",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-tribes"
       },
       "ranges": [
         {

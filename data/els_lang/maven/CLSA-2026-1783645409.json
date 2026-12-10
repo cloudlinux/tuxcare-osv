@@ -1,13 +1,17 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1783645409",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-04T14:52:43Z",
-  "summary": "TuxCare security update for 4 packages (2 CVEs)",
-  "details": "TuxCare rebuilt 4 packages to address 2 CVEs. Fixed in 10.1.42-tuxcare.5.",
+  "summary": "TuxCare security update for 2 packages (2 CVEs)",
+  "details": "TuxCare rebuilt 2 packages to address 2 CVEs. Fixed in 10.1.42-tuxcare.5.",
   "upstream": [
     "CVE-2026-32990",
     "CVE-2026-42498"
+  ],
+  "related": [
+    "CLSA-2026-1783642562",
+    "CLSA-2026-1783666046"
   ],
   "affected": [
     {
@@ -48,72 +52,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat:tomcat",
         "purl": "pkg:maven/org.apache.tomcat/tomcat"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "10.1.42"
-            },
-            {
-              "fixed": "10.1.42-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "10.1.42",
-        "10.1.42-tuxcare.1",
-        "10.1.42-tuxcare.2",
-        "10.1.42-tuxcare.3",
-        "10.1.42-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "10.1.42",
-          "fixed_version": "10.1.42-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-catalina",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "10.1.42"
-            },
-            {
-              "fixed": "10.1.42-tuxcare.5"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "10.1.42",
-        "10.1.42-tuxcare.1",
-        "10.1.42-tuxcare.2",
-        "10.1.42-tuxcare.3",
-        "10.1.42-tuxcare.4"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "10.1.42",
-          "fixed_version": "10.1.42-tuxcare.5"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat:tomcat-coyote",
-        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
       },
       "ranges": [
         {

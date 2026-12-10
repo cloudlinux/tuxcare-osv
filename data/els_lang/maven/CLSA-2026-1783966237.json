@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1783966237",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-08-04T14:52:43Z",
+  "summary": "TuxCare security update for org.springframework.boot:spring-boot-starter-actuator (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.boot:spring-boot-starter-actuator to address 1 CVE. Fixed in 2.5.15-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-22733"
+  ],
+  "related": [
+    "CLSA-2026-1783904634",
+    "CLSA-2026-1783923239",
+    "CLSA-2026-1783949733",
+    "CLSA-2026-1783964781",
+    "CLSA-2026-1783982288"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.boot:spring-boot-starter-actuator",
+        "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.15"
+            },
+            {
+              "fixed": "2.5.15-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.5.15"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.5.15",
+          "fixed_version": "2.5.15-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

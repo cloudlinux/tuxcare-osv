@@ -1,14 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1786627230",
-  "modified": "2026-11-02T19:39:45Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-08-13T13:20:30Z",
-  "summary": "TuxCare security update for org.springframework.security (3 CVEs)",
-  "details": "TuxCare rebuilt 3 org.springframework.security packages to address 3 CVEs. Fixed in 6.2.8-tuxcare.2.",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-core to address 1 CVE. Fixed in 6.2.8-tuxcare.2.",
   "upstream": [
-    "CVE-2026-22732",
-    "CVE-2026-22746",
-    "CVE-2026-22748"
+    "CVE-2026-22746"
+  ],
+  "related": [
+    "CLSA-2026-1786586128",
+    "CLSA-2026-1786636640"
   ],
   "affected": [
     {
@@ -16,66 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.springframework.security:spring-security-core",
         "purl": "pkg:maven/org.springframework.security/spring-security-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.2.8"
-            },
-            {
-              "fixed": "6.2.8-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.2.8",
-        "6.2.8-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.2.8",
-          "fixed_version": "6.2.8-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-oauth2-jose",
-        "purl": "pkg:maven/org.springframework.security/spring-security-oauth2-jose"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "6.2.8"
-            },
-            {
-              "fixed": "6.2.8-tuxcare.2"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "6.2.8",
-        "6.2.8-tuxcare.1"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "6.2.8",
-          "fixed_version": "6.2.8-tuxcare.2"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.springframework.security:spring-security-web",
-        "purl": "pkg:maven/org.springframework.security/spring-security-web"
       },
       "ranges": [
         {

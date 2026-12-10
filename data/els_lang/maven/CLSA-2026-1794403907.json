@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1794403907",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-11-11T12:54:50Z",
+  "summary": "TuxCare security update for org.apache.solr:solr-parent (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.solr:solr-parent to address 2 CVEs. Fixed in 5.5.5-tuxcare.6.",
+  "upstream": [
+    "CVE-2021-44548",
+    "CVE-2024-45216"
+  ],
+  "related": [
+    "CLSA-2026-1794398089"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.solr:solr-parent",
+        "purl": "pkg:maven/org.apache.solr/solr-parent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.5.5"
+            },
+            {
+              "fixed": "5.5.5-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.5.5",
+        "5.5.5-tuxcare.1",
+        "5.5.5-tuxcare.2",
+        "5.5.5-tuxcare.3",
+        "5.5.5-tuxcare.4",
+        "5.5.5-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.5.5",
+          "fixed_version": "5.5.5-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

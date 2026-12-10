@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792039670",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-15T15:12:43Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-ldap (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-ldap to address 1 CVE. Fixed in 6.2.2-tuxcare.8.",
+  "upstream": [
+    "CVE-2026-59270"
+  ],
+  "related": [
+    "CLSA-2026-1792077038",
+    "CLSA-2026-1792077163"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-ldap",
+        "purl": "pkg:maven/org.springframework.security/spring-security-ldap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.2.2"
+            },
+            {
+              "fixed": "6.2.2-tuxcare.8"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.2.2",
+        "6.2.2-tuxcare.1",
+        "6.2.2-tuxcare.2",
+        "6.2.2-tuxcare.3",
+        "6.2.2-tuxcare.4",
+        "6.2.2-tuxcare.5",
+        "6.2.2-tuxcare.6",
+        "6.2.2-tuxcare.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.2.2",
+          "fixed_version": "6.2.2-tuxcare.8"
+        }
+      }
+    }
+  ]
+}

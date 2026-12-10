@@ -1,15 +1,15 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796265223",
-  "modified": "2026-12-05T07:33:14Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-03T03:33:44Z",
-  "summary": "TuxCare security update for org.apache.logging.log4j (4 CVEs)",
-  "details": "TuxCare rebuilt 2 org.apache.logging.log4j packages to address 4 CVEs. Fixed in 2.17.0-tuxcare.6.",
+  "summary": "TuxCare security update for org.apache.logging.log4j:log4j-api (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.logging.log4j:log4j-api to address 1 CVE. Fixed in 2.17.0-tuxcare.6.",
   "upstream": [
-    "CVE-2025-68161",
-    "CVE-2026-34477",
-    "CVE-2026-34480",
     "CVE-2026-49844"
+  ],
+  "related": [
+    "CLSA-2026-1796333976"
   ],
   "affected": [
     {
@@ -17,40 +17,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.logging.log4j:log4j-api",
         "purl": "pkg:maven/org.apache.logging.log4j/log4j-api"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "2.17.0"
-            },
-            {
-              "fixed": "2.17.0-tuxcare.6"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "2.17.0",
-        "2.17.0-tuxcare.1",
-        "2.17.0-tuxcare.2",
-        "2.17.0-tuxcare.3",
-        "2.17.0-tuxcare.4",
-        "2.17.0-tuxcare.5"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "2.17.0",
-          "fixed_version": "2.17.0-tuxcare.6"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.logging.log4j:log4j-core",
-        "purl": "pkg:maven/org.apache.logging.log4j/log4j-core"
       },
       "ranges": [
         {

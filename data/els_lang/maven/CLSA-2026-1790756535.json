@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1790756535",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-09-30T13:26:06Z",
+  "summary": "TuxCare security update for org.eclipse.jetty (4 CVEs)",
+  "details": "TuxCare rebuilt 2 org.eclipse.jetty packages to address 4 CVEs. Fixed in 9.4.65.tuxcare0001.",
+  "upstream": [
+    "CVE-2026-18660",
+    "CVE-2026-76182",
+    "CVE-2026-76184",
+    "CVE-2026-77711"
+  ],
+  "related": [
+    "CLSA-2026-1790763146",
+    "CLSA-2026-1790774766",
+    "CLSA-2026-1790811396"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.eclipse.jetty:jetty-proxy",
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-proxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.4.65"
+            },
+            {
+              "fixed": "9.4.65.tuxcare0001"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.4.65"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.4.65",
+          "fixed_version": "9.4.65.tuxcare0001"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.eclipse.jetty:jetty-server",
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.4.65"
+            },
+            {
+              "fixed": "9.4.65.tuxcare0001"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.4.65"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.4.65",
+          "fixed_version": "9.4.65.tuxcare0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,13 +1,16 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796366285",
-  "modified": "2026-12-05T14:34:53Z",
+  "modified": "2026-12-10T20:53:36Z",
   "published": "2026-12-04T07:38:06Z",
-  "summary": "TuxCare security update for 3 packages (2 CVEs)",
-  "details": "TuxCare rebuilt 3 packages to address 2 CVEs. Fixed in 9.0.39-tuxcare.8.",
+  "summary": "TuxCare security update for 2 packages (2 CVEs)",
+  "details": "TuxCare rebuilt 2 packages to address 2 CVEs. Fixed in 9.0.39-tuxcare.8.",
   "upstream": [
     "CVE-2021-25122",
     "CVE-2024-21733"
+  ],
+  "related": [
+    "CLSA-2026-1796369288"
   ],
   "affected": [
     {
@@ -15,42 +18,6 @@
         "ecosystem": "TuxCare:Maven",
         "name": "org.apache.tomcat.embed:tomcat-embed-core",
         "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.0.39"
-            },
-            {
-              "fixed": "9.0.39-tuxcare.8"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "9.0.39",
-        "9.0.39-tuxcare.1",
-        "9.0.39-tuxcare.2",
-        "9.0.39-tuxcare.3",
-        "9.0.39-tuxcare.4",
-        "9.0.39-tuxcare.5",
-        "9.0.39-tuxcare.6",
-        "9.0.39-tuxcare.7"
-      ],
-      "database_specific": {
-        "tuxcare": {
-          "base_version": "9.0.39",
-          "fixed_version": "9.0.39-tuxcare.8"
-        }
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "TuxCare:Maven",
-        "name": "org.apache.tomcat.experimental:tomcat-embed-programmatic",
-        "purl": "pkg:maven/org.apache.tomcat.experimental/tomcat-embed-programmatic"
       },
       "ranges": [
         {

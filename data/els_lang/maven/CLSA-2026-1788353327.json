@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1788353327",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-09-02T10:47:36Z",
+  "summary": "TuxCare security update for org.springframework:spring-websocket (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-websocket to address 1 CVE. Fixed in 6.0.11-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-41838"
+  ],
+  "related": [
+    "CLSA-2026-1788323823",
+    "CLSA-2026-1788346056",
+    "CLSA-2026-1788349776",
+    "CLSA-2026-1788362187",
+    "CLSA-2026-1788389653"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-websocket",
+        "purl": "pkg:maven/org.springframework/spring-websocket"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.11"
+            },
+            {
+              "fixed": "6.0.11-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.11"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.11",
+          "fixed_version": "6.0.11-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

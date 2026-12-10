@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1792067036",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-10-15T18:33:47Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-crypto (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-crypto to address 2 CVEs. Fixed in 5.6.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-22228",
+    "CVE-2026-47842"
+  ],
+  "related": [
+    "CLSA-2026-1792032860",
+    "CLSA-2026-1792047081",
+    "CLSA-2026-1792075986",
+    "CLSA-2026-1792089227"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-crypto",
+        "purl": "pkg:maven/org.springframework.security/spring-security-crypto"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.6.7"
+            },
+            {
+              "fixed": "5.6.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.6.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.6.7",
+          "fixed_version": "5.6.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

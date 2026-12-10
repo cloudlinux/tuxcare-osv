@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796428491",
+  "modified": "2026-12-10T20:53:36Z",
+  "published": "2026-12-04T07:20:53Z",
+  "summary": "TuxCare security update for org.springframework:spring-webmvc (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-webmvc to address 1 CVE. Fixed in 3.2.8.RELEASE-tuxcare.4.",
+  "upstream": [
+    "CVE-2025-41242"
+  ],
+  "related": [
+    "CLSA-2026-1796365252"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-webmvc",
+        "purl": "pkg:maven/org.springframework/spring-webmvc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.8.RELEASE"
+            },
+            {
+              "fixed": "3.2.8.RELEASE-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.8.RELEASE",
+        "3.2.8.RELEASE-tuxcare.1",
+        "3.2.8.RELEASE-tuxcare.2",
+        "3.2.8.RELEASE-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.8.RELEASE",
+          "fixed_version": "3.2.8.RELEASE-tuxcare.4"
+        }
+      }
+    }
+  ]
+}
