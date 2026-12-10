@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796836667",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T18:17:48Z",
+  "summary": "TuxCare security update for @babel/helpers (1 CVE)",
+  "details": "TuxCare rebuilt @babel/helpers to address 1 CVE. Fixed in 7.13.17-tuxcare.6.",
+  "upstream": [
+    "CVE-2025-27789"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@babel/helpers",
+        "purl": "pkg:npm/%40babel/helpers"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.13.17-tuxcare.0"
+            },
+            {
+              "fixed": "7.13.17-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.13.17"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.13.17",
+          "fixed_version": "7.13.17-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

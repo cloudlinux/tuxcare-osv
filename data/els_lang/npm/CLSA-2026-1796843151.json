@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796843151",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T20:05:52Z",
+  "summary": "TuxCare security update for papaparse (1 CVE)",
+  "details": "TuxCare rebuilt papaparse to address 1 CVE. Fixed in 4.6.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-36649"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "papaparse",
+        "purl": "pkg:npm/papaparse"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.6.0-tuxcare.0"
+            },
+            {
+              "fixed": "4.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.6.0",
+          "fixed_version": "4.6.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

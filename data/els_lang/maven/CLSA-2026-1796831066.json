@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796831066",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T16:44:27Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-elasticsearch (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-elasticsearch to address 1 CVE. Fixed in 5.4.13-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-123886"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-elasticsearch",
+        "purl": "pkg:maven/org.springframework.data/spring-data-elasticsearch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.4.13"
+            },
+            {
+              "fixed": "5.4.13-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.4.13",
+        "5.4.13-tuxcare.1",
+        "5.4.13-tuxcare.2",
+        "5.4.13-tuxcare.3",
+        "5.4.13-tuxcare.4",
+        "5.4.13-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.4.13",
+          "fixed_version": "5.4.13-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

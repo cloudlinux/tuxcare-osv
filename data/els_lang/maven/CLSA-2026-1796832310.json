@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796832310",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T17:05:11Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-mongodb (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-mongodb to address 1 CVE. Fixed in 4.4.13-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-59342"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-mongodb",
+        "purl": "pkg:maven/org.springframework.data/spring-data-mongodb"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.4.13"
+            },
+            {
+              "fixed": "4.4.13-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.4.13",
+        "4.4.13-tuxcare.1",
+        "4.4.13-tuxcare.2",
+        "4.4.13-tuxcare.3",
+        "4.4.13-tuxcare.4",
+        "4.4.13-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.4.13",
+          "fixed_version": "4.4.13-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

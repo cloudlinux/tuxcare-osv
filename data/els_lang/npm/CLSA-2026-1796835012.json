@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796835012",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T17:50:12Z",
+  "summary": "TuxCare security update for @babel/runtime (1 CVE)",
+  "details": "TuxCare rebuilt @babel/runtime to address 1 CVE. Fixed in 7.25.9-tuxcare.2.",
+  "upstream": [
+    "CVE-2025-27789"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@babel/runtime",
+        "purl": "pkg:npm/%40babel/runtime"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.25.9-tuxcare.0"
+            },
+            {
+              "fixed": "7.25.9-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.25.9"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.25.9",
+          "fixed_version": "7.25.9-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

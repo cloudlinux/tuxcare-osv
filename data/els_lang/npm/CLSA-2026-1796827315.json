@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796827315",
+  "modified": "2026-12-10T00:08:47Z",
+  "published": "2026-12-09T15:41:56Z",
+  "summary": "TuxCare security update for mongoose (1 CVE)",
+  "details": "TuxCare rebuilt mongoose to address 1 CVE. Fixed in 8.7.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-142596"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "mongoose",
+        "purl": "pkg:npm/mongoose"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.7.2-tuxcare.0"
+            },
+            {
+              "fixed": "8.7.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.7.2",
+        "8.7.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.7.2",
+          "fixed_version": "8.7.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
