@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796413103",
-  "summary": "tigervnc: Fix of 4 CVEs",
+  "summary": "tigervnc: Fix of 5 CVEs",
   "affected": [
     {
       "package": {
@@ -152,7 +152,7 @@
     "CVE-2026-109903"
   ],
   "published": "2026-12-04T19:38:25Z",
-  "modified": "2026-12-04T19:58:25Z",
+  "modified": "2026-12-10T14:50:17Z",
   "details": "- CVE-2026-109092: Xv ShmPutImage bounds check could wrap on a negative\n  image size or large offset (out-of-bounds read)\n- CVE-2026-109093: XTest FakeInput wrote DeviceValuator values into a\n  fixed stack array before validating the valuator range (stack buffer\n  overflow)\n- CVE-2026-109094: XRes QueryResourceBytes swap path did not guard the\n  numSpecs size calculation against integer overflow (out-of-bounds read\n  and write)\n- CVE-2026-109096: Xv PutImage did not reject a negative image size\n  returned by the adaptor (out-of-bounds read)\n- CVE-2026-109903: Xv QueryImageAttributes did not reject a negative image\n  size returned by the adaptor and reported it to the client as data_size\n- patches backported into the bundled xserver tree from the upstream\n  server-21.1-branch fixes",
   "references": [
     {
@@ -173,6 +173,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109096",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109903",
       "type": "ADVISORY"
     }
   ]

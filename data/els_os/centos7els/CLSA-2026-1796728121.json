@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796728121",
+  "summary": "Update of els-os-release",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "els-os-release",
+        "purl": "pkg:rpm/tuxcare/els-os-release?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.0-4.el7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-08T11:08:43Z",
+  "modified": "2026-12-10T15:35:10Z",
+  "details": "- Ship centos7-els-backports.repo with the backports and backports-debug\n  repositories disabled\n- Point [centos7-els] and [centos7-els-debug] at stable/; updates/ stays as\n  a server-side symlink to it",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1796728121.html",
+      "type": "ADVISORY"
+    }
+  ]
+}
