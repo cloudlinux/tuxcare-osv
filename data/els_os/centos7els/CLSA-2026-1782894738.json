@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1782894738",
-  "summary": "python: Fix of CVE-2007-4559",
+  "summary": "python: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -148,7 +148,7 @@
     "CVE-2007-4559"
   ],
   "published": "2026-07-01T08:32:21Z",
-  "modified": "2026-12-02T20:13:33Z",
+  "modified": "2026-12-10T11:46:24Z",
   "details": "- CVE-2007-4559: backport the PEP 706 tarfile extraction filters (filter=\n  argument, fully_trusted/tar/data filters, TarFile.extraction_filter). Opt-in:\n  the default is unchanged and remains vulnerable; pass filter='data' to block\n  the directory traversal.",
   "references": [
     {
@@ -157,6 +157,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2007-4559",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79824",
       "type": "ADVISORY"
     }
   ]

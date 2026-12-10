@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796903256",
+  "summary": "Update of shim",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "shim-aa64",
+        "purl": "pkg:rpm/tuxcare/shim-aa64?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "16.1-7.el9_8.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "shim-x64",
+        "purl": "pkg:rpm/tuxcare/shim-x64?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "16.1-7.el9_8.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-10T11:47:39Z",
+  "modified": "2026-12-10T11:47:55Z",
+  "details": "- Use the CloudLinux Microsoft-signed shim 16.1 for x86_64\n  (shim-unsigned-x64-16.1-2.el8.cloudlinux.1, rhboot/shim-review#555),\n  with mmx64.efi and fbx64.efi from the same CloudLinux build\n- Use both AlmaLinux and CloudLinux certs for checking images\n- Debrand to TuxCare\n- No SB support for aarch64 on TuxCare yet",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1796903256.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

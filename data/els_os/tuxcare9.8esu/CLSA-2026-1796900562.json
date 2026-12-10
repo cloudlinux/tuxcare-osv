@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796900562",
+  "summary": "mod_http2: Fix of 6 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "mod_http2",
+        "purl": "pkg:rpm/tuxcare/mod_http2?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.26-6.el9_8.2.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-137827",
+    "CVE-2026-138782",
+    "CVE-2026-141404",
+    "CVE-2026-137884",
+    "CVE-2026-58577",
+    "CVE-2026-138785"
+  ],
+  "published": "2026-12-10T11:02:44Z",
+  "modified": "2026-12-10T11:03:15Z",
+  "details": "- CVE-2026-137827: create secondary connections in h2_c2.c with a fallback for\n  APR < 1.6, backported from trunk\n- CVE-2026-138782: do not process a stream whose request has no method\n- CVE-2026-141404: discard DATA received for a stream with closed input\n- CVE-2026-137884: copy the data of MMAP buckets passed through a beam\n- CVE-2026-58577: clear the nghttp2 stream user data before stream cleanup\n- CVE-2026-138785: set a mutex on the workers pool allocator",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1796900562.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137884",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138782",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138785",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141404",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58577",
+      "type": "ADVISORY"
+    }
+  ]
+}
