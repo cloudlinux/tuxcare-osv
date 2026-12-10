@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796861747",
+  "modified": "2026-12-10T03:14:24Z",
+  "published": "2026-12-10T01:15:48Z",
+  "summary": "TuxCare security update for moment (2 CVEs)",
+  "details": "TuxCare rebuilt moment to address 2 CVEs. Fixed in 2.11.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2017-18214",
+    "CVE-2022-24785"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "moment",
+        "purl": "pkg:npm/moment"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.11.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.11.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.11.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.11.2",
+          "fixed_version": "2.11.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

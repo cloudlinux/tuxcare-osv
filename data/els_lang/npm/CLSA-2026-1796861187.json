@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796861187",
+  "modified": "2026-12-10T03:14:24Z",
+  "published": "2026-12-10T01:06:28Z",
+  "summary": "TuxCare security update for pbkdf2 (1 CVE)",
+  "details": "TuxCare rebuilt pbkdf2 to address 1 CVE. Fixed in 3.0.17-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-6545"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "pbkdf2",
+        "purl": "pkg:npm/pbkdf2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.17-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.17-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.17"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.17",
+          "fixed_version": "3.0.17-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
