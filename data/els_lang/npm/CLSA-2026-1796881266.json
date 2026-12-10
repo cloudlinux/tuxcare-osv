@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796881266",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T06:41:07Z",
+  "summary": "TuxCare security update for minimist (1 CVE)",
+  "details": "TuxCare rebuilt minimist to address 1 CVE. Fixed in 1.2.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-44906"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "minimist",
+        "purl": "pkg:npm/minimist"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.5-tuxcare.0"
+            },
+            {
+              "fixed": "1.2.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.2.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.2.5",
+          "fixed_version": "1.2.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

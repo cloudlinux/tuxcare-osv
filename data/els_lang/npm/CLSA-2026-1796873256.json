@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796873256",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T04:27:36Z",
+  "summary": "TuxCare security update for webpack-bundle-analyzer (1 CVE)",
+  "details": "TuxCare rebuilt webpack-bundle-analyzer to address 1 CVE. Fixed in 3.1.0-tuxcare.1.",
+  "upstream": [
+    "GHSA-pgr8-jg6h-8gw6"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "webpack-bundle-analyzer",
+        "purl": "pkg:npm/webpack-bundle-analyzer"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "3.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.0",
+          "fixed_version": "3.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

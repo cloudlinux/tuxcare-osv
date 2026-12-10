@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796915743",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T16:15:44Z",
+  "summary": "TuxCare security update for fast-xml-parser (1 CVE)",
+  "details": "TuxCare rebuilt fast-xml-parser to address 1 CVE. Fixed in 3.21.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-141469"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "fast-xml-parser",
+        "purl": "pkg:npm/fast-xml-parser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.21.1-tuxcare.0"
+            },
+            {
+              "fixed": "3.21.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.21.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.21.1",
+          "fixed_version": "3.21.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

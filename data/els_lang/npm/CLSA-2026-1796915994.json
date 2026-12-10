@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796915994",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T16:19:55Z",
+  "summary": "TuxCare security update for terser (1 CVE)",
+  "details": "TuxCare rebuilt terser to address 1 CVE. Fixed in 5.19.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-140012"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "terser",
+        "purl": "pkg:npm/terser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.19.2-tuxcare.0"
+            },
+            {
+              "fixed": "5.19.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.19.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.19.2",
+          "fixed_version": "5.19.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

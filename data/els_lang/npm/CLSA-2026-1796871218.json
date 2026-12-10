@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796871218",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T03:53:39Z",
+  "summary": "TuxCare security update for jszip (2 CVEs)",
+  "details": "TuxCare rebuilt jszip to address 2 CVEs. Fixed in 2.4.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-23413",
+    "CVE-2022-48285"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "jszip",
+        "purl": "pkg:npm/jszip"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.4.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.0",
+          "fixed_version": "2.4.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796885781",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T07:56:22Z",
+  "summary": "TuxCare security update for sha.js (1 CVE)",
+  "details": "TuxCare rebuilt sha.js to address 1 CVE. Fixed in 2.4.11-tuxcare.2.",
+  "upstream": [
+    "CVE-2025-9288"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "sha.js",
+        "purl": "pkg:npm/sha.js"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.11-tuxcare.0"
+            },
+            {
+              "fixed": "2.4.11-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.11"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.11",
+          "fixed_version": "2.4.11-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

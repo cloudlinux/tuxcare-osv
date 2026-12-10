@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796880580",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T06:29:41Z",
+  "summary": "TuxCare security update for serve-static (1 CVE)",
+  "details": "TuxCare rebuilt serve-static to address 1 CVE. Fixed in 1.15.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-43800"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "serve-static",
+        "purl": "pkg:npm/serve-static"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.15.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.15.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.15.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.15.0",
+          "fixed_version": "1.15.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

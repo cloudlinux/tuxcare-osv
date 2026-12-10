@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796882336",
+  "modified": "2026-12-10T19:27:26Z",
+  "published": "2026-12-10T06:58:56Z",
+  "summary": "TuxCare security update for qs (2 CVEs)",
+  "details": "TuxCare rebuilt qs to address 2 CVEs. Fixed in 6.5.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-24999",
+    "CVE-2025-15284"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "qs",
+        "purl": "pkg:npm/qs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.5.2-tuxcare.0"
+            },
+            {
+              "fixed": "6.5.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.5.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.5.2",
+          "fixed_version": "6.5.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
