@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797004074",
+  "modified": "2026-12-11T20:26:07Z",
+  "published": "2026-12-11T16:47:55Z",
+  "summary": "TuxCare security update for hono (3 CVEs)",
+  "details": "TuxCare rebuilt hono to address 3 CVEs. Fixed in 4.12.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-126355",
+    "CVE-2026-126356",
+    "CVE-2026-126357"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "hono",
+        "purl": "pkg:npm/hono"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.12.7-tuxcare.0"
+            },
+            {
+              "fixed": "4.12.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.12.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.12.7",
+          "fixed_version": "4.12.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
