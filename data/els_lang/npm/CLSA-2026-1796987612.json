@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796987612",
+  "modified": "2026-12-11T14:32:49Z",
+  "published": "2026-12-11T12:13:33Z",
+  "summary": "TuxCare security update for systeminformation (1 CVE)",
+  "details": "TuxCare rebuilt systeminformation to address 1 CVE. Fixed in 5.31.5-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-116576"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "systeminformation",
+        "purl": "pkg:npm/systeminformation"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.31.5-tuxcare.0"
+            },
+            {
+              "fixed": "5.31.5-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.31.5",
+        "5.31.5-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.31.5",
+          "fixed_version": "5.31.5-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

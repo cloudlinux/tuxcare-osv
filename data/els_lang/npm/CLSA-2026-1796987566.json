@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796987566",
+  "modified": "2026-12-11T14:32:49Z",
+  "published": "2026-12-11T12:12:46Z",
+  "summary": "TuxCare security update for serialize-javascript (1 CVE)",
+  "details": "TuxCare rebuilt serialize-javascript to address 1 CVE. Fixed in 7.0.2-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-115754"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "serialize-javascript",
+        "purl": "pkg:npm/serialize-javascript"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.2-tuxcare.0"
+            },
+            {
+              "fixed": "7.0.2-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.0.2",
+        "7.0.2-tuxcare.1",
+        "7.0.2-tuxcare.2",
+        "7.0.2-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.0.2",
+          "fixed_version": "7.0.2-tuxcare.4"
+        }
+      }
+    }
+  ]
+}
