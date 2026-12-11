@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795540433",
-  "summary": "Fix CVE(s): Fix of CVE-2026-44173",
+  "summary": "Fix CVE(s): CVE-2026-107818, CVE-2026-44173",
   "affected": [
     {
       "package": {
@@ -485,14 +485,19 @@
     }
   ],
   "upstream": [
+    "CVE-2026-107818",
     "CVE-2026-44173"
   ],
   "published": "2026-11-24T17:13:55Z",
-  "modified": "2026-11-24T17:15:34Z",
-  "details": "   * SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromText\n     - debian/patches/MDEV-40409.patch: check the thread stack before\n       parsing each nested collection\n     - MDEV-40409\n   * SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromWKB\n     - debian/patches/MDEV-40540.patch: check the thread stack before\n       reading each nested collection\n     - MDEV-40540\n   * SECURITY UPDATE: unbounded recursion on nested parentheses in ExtractValue\n     XPath expressions\n     - debian/patches/MDEV-39750.patch: check the thread stack before\n       parsing each parenthesized expression\n     - MDEV-39750\n   * SECURITY UPDATE: galera_recovery ran the server with --wsrep_recover as\n     root at service start\n     - debian/patches/MDEV-40629-galera-recovery-as-mysql.patch: drop\n       PermissionsStartOnly and run galera_recovery inside ExecStart as the\n       mysql user, keep only the run directory and debian-start steps\n       privileged\n     - MDEV-40629",
+  "modified": "2026-12-10T18:46:50Z",
+  "details": "* SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromText\n     - debian/patches/MDEV-40409.patch: check the thread stack before\n       parsing each nested collection\n     - MDEV-40409\n   * SECURITY UPDATE: stack overrun on deeply nested GeometryCollection in\n     ST_GeomFromWKB\n     - debian/patches/MDEV-40540.patch: check the thread stack before\n       reading each nested collection\n     - MDEV-40540\n   * SECURITY UPDATE: unbounded recursion on nested parentheses in ExtractValue\n     XPath expressions\n     - debian/patches/MDEV-39750.patch: check the thread stack before\n       parsing each parenthesized expression\n     - MDEV-39750\n   * SECURITY UPDATE: galera_recovery ran the server with --wsrep_recover as\n     root at service start\n     - debian/patches/MDEV-40629-galera-recovery-as-mysql.patch: drop\n       PermissionsStartOnly and run galera_recovery inside ExecStart as the\n       mysql user, keep only the run directory and debian-start steps\n       privileged\n     - MDEV-40629",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1795540433.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107818",
       "type": "ADVISORY"
     },
     {
