@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1796964193",
+  "modified": "2026-12-11T07:43:59Z",
+  "published": "2026-12-11T05:43:13Z",
+  "summary": "TuxCare security update for org.springframework:spring-expression (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-expression to address 1 CVE. Fixed in 4.3.6.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-41852"
+  ],
+  "related": [
+    "CLSA-2026-1796962998"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-expression",
+        "purl": "pkg:maven/org.springframework/spring-expression"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.6.RELEASE"
+            },
+            {
+              "fixed": "4.3.6.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.3.6.RELEASE",
+        "4.3.6.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.3.6.RELEASE",
+          "fixed_version": "4.3.6.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
