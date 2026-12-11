@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1792935277",
-  "summary": "openssh: Fix of 4 CVEs",
+  "summary": "openssh: Fix of 7 CVEs",
   "affected": [
     {
       "package": {
@@ -150,8 +150,8 @@
     "CVE-2026-106553",
     "CVE-2026-106583"
   ],
-  "published": "2026-10-25T13:34:48Z",
-  "modified": "2026-10-25T13:34:48Z",
+  "published": "2026-10-25T13:34:38Z",
+  "modified": "2026-12-11T09:53:45Z",
   "details": "- CVE-2026-106585: a compressed packet could inflate far beyond the maximum\n  packet size and exhaust memory; reject it once the decompressed payload\n  reaches PACKET_MAX_SIZE. Backport upstream commit e0f85d83.\n- CVE-2026-106555: sshd kept GSSAPI client state from a partially completed\n  authentication attempt and could reuse it in a later attempt; reset it before\n  each attempt. Backport upstream commits 670510d1 and d549f99d.\n- CVE-2026-106553: sshd stored delegated GSSAPI credentials even when GSSAPI\n  user authorization had not succeeded; store them only after it succeeds.\n  Backport upstream commit 6f9cd19a.\n- CVE-2026-106583: ssh(1) accepted '$' and '\\' in a command-line user name,\n  allowing injection via shell-expanded commands; reject both characters.\n  Backport upstream commit 0c4c9a7b.",
   "references": [
     {
@@ -172,6 +172,18 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106585",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110924",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110925",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110927",
       "type": "ADVISORY"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796816847",
-  "summary": "Fix CVE(s): CVE-2018-10392, CVE-2018-10393",
+  "summary": "Fix CVE(s): CVE-2017-14160, CVE-2018-10392, CVE-2018-10393",
   "affected": [
     {
       "package": {
@@ -85,16 +85,20 @@
     }
   ],
   "upstream": [
+    "CVE-2017-14160",
     "CVE-2018-10392",
-    "CVE-2018-10393",
-    "CVE-2017-14160"
+    "CVE-2018-10393"
   ],
   "published": "2026-12-09T11:47:29Z",
-  "modified": "2026-12-09T11:47:55Z",
+  "modified": "2026-12-11T08:49:58Z",
   "details": "* SECURITY UPDATE: invalid channel count accepted by the encoder\n     - debian/patches/CVE-2018-10392.patch: reject a channel count outside\n       1..255 in vorbis_encode_setup_init() in lib/vorbisenc.c\n     - CVE-2018-10392\n   * SECURITY UPDATE: out-of-bounds read at very low sample rates\n     - debian/patches/CVE-2018-10393.patch: bound the array indexes in\n       bark_noise_hybridmp() in lib/psy.c\n     - CVE-2018-10393, CVE-2017-14160",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796816847.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-14160",
       "type": "ADVISORY"
     },
     {
