@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797016217",
+  "modified": "2026-12-12T02:20:32Z",
+  "published": "2026-12-11T20:10:18Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-r2dbc (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-r2dbc to address 1 CVE. Fixed in 1.4.10-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-41697"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-r2dbc",
+        "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.10"
+            },
+            {
+              "fixed": "1.4.10-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.10",
+        "1.4.10-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.10",
+          "fixed_version": "1.4.10-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

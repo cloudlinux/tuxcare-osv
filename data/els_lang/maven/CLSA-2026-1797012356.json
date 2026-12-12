@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797012356",
+  "modified": "2026-12-12T02:20:32Z",
+  "published": "2026-12-11T19:05:57Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-keyvalue (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-keyvalue to address 1 CVE. Fixed in 2.7.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-41719"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-keyvalue",
+        "purl": "pkg:maven/org.springframework.data/spring-data-keyvalue"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.2"
+            },
+            {
+              "fixed": "2.7.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.2",
+          "fixed_version": "2.7.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
