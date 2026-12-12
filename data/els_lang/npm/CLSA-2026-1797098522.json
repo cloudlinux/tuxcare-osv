@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797098522",
+  "modified": "2026-12-12T19:57:50Z",
+  "published": "2026-12-12T19:02:03Z",
+  "summary": "TuxCare security update for smol-toml (1 CVE)",
+  "details": "TuxCare rebuilt smol-toml to address 1 CVE. Fixed in 1.6.0-tuxcare.1.",
+  "upstream": [
+    "GHSA-v3rj-xjv7-4jmq"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "smol-toml",
+        "purl": "pkg:npm/smol-toml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.6.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.6.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.6.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.6.0",
+          "fixed_version": "1.6.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
