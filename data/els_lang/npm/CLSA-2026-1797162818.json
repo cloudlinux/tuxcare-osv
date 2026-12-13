@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797162818",
+  "modified": "2026-12-13T13:57:45Z",
+  "published": "2026-12-13T12:53:38Z",
+  "summary": "TuxCare security update for domutils (2 CVEs)",
+  "details": "TuxCare rebuilt domutils to address 2 CVEs. Fixed in 3.2.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-145158",
+    "CVE-2026-145166"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "domutils",
+        "purl": "pkg:npm/domutils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "3.2.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.2",
+        "3.2.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.2",
+          "fixed_version": "3.2.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
