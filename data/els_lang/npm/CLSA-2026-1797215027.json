@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797215027",
+  "modified": "2026-12-14T09:43:21Z",
+  "published": "2026-12-14T03:23:47Z",
+  "summary": "TuxCare security update for @azure/identity (1 CVE)",
+  "details": "TuxCare rebuilt @azure/identity to address 1 CVE. Fixed in 2.1.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-35255"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@azure/identity",
+        "purl": "pkg:npm/%40azure/identity"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.0",
+          "fixed_version": "2.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797208616",
+  "modified": "2026-12-14T09:43:21Z",
+  "published": "2026-12-14T01:36:57Z",
+  "summary": "TuxCare security update for @nestjs/common (1 CVE)",
+  "details": "TuxCare rebuilt @nestjs/common to address 1 CVE. Fixed in 9.3.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-29409"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@nestjs/common",
+        "purl": "pkg:npm/%40nestjs/common"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.3.2-tuxcare.0"
+            },
+            {
+              "fixed": "9.3.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.3.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.3.2",
+          "fixed_version": "9.3.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

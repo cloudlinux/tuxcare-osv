@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797233201",
+  "modified": "2026-12-14T09:43:21Z",
+  "published": "2026-12-14T08:26:41Z",
+  "summary": "TuxCare security update for vue-i18n (1 CVE)",
+  "details": "TuxCare rebuilt vue-i18n to address 1 CVE. Fixed in 11.4.27-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-144409"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "vue-i18n",
+        "purl": "pkg:npm/vue-i18n"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.4.27-tuxcare.0"
+            },
+            {
+              "fixed": "11.4.27-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "11.4.27"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "11.4.27",
+          "fixed_version": "11.4.27-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

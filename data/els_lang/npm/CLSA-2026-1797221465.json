@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797221465",
+  "modified": "2026-12-14T09:43:21Z",
+  "published": "2026-12-14T05:11:05Z",
+  "summary": "TuxCare security update for parse-url (5 CVEs)",
+  "details": "TuxCare rebuilt parse-url to address 5 CVEs. Fixed in 6.0.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-0722",
+    "CVE-2022-2216",
+    "CVE-2022-2217",
+    "CVE-2022-2218",
+    "CVE-2022-2900"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "parse-url",
+        "purl": "pkg:npm/parse-url"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0-tuxcare.0"
+            },
+            {
+              "fixed": "6.0.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.0",
+          "fixed_version": "6.0.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
