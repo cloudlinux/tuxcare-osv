@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796988910",
-  "summary": "Update of cyrus-sasl2",
+  "summary": "Fix CVE(s): CVE-2026-107161",
   "affected": [
     {
       "package": {
@@ -228,11 +228,15 @@
     "CVE-2026-107161"
   ],
   "published": "2026-12-11T11:35:12Z",
-  "modified": "2026-12-11T11:35:40Z",
+  "modified": "2026-12-14T08:42:43Z",
   "details": "* SECURITY UPDATE: heap buffer overflow in the DIGEST-MD5 plugin\n     - debian/patches/CVE-2026-107161.patch: recompute the buffer size after\n       quoting a value in add_to_challenge() in plugins/digestmd5.c\n     - CVE-2026-107161",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1796988910.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107161",
       "type": "ADVISORY"
     }
   ]

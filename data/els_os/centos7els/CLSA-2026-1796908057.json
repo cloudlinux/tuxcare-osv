@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796908057",
-  "summary": "httpd: Fix of 4 CVEs",
+  "summary": "httpd: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -171,7 +171,7 @@
     "CVE-2026-140065"
   ],
   "published": "2026-12-10T13:07:40Z",
-  "modified": "2026-12-10T13:08:43Z",
+  "modified": "2026-12-14T11:43:33Z",
   "details": "- CVE-2026-128881: mod_authn_socache: take the cache mutex when retrieving\n  entries\n- CVE-2026-130902: htcacheclean: add the -u option to specify the user to run as\n- CVE-2026-135118: mod_ldap: only use a cached DN comparison entry if its DN\n  matches\n- CVE-2026-140065: mod_ssl: apply a per-directory SSLVerifyDepth to every\n  request, not only on new verification",
   "references": [
     {
@@ -192,6 +192,14 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140065",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73636",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73637",
       "type": "ADVISORY"
     }
   ]
