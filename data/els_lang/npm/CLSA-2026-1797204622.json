@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797204622",
+  "modified": "2026-12-14T01:39:45Z",
+  "published": "2026-12-14T00:30:22Z",
+  "summary": "TuxCare security update for postcss (1 CVE)",
+  "details": "TuxCare rebuilt postcss to address 1 CVE. Fixed in 8.4.29-tuxcare.2.",
+  "upstream": [
+    "CVE-2023-44270"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "postcss",
+        "purl": "pkg:npm/postcss"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.4.29-tuxcare.0"
+            },
+            {
+              "fixed": "8.4.29-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.4.29",
+        "8.4.29-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.4.29",
+          "fixed_version": "8.4.29-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

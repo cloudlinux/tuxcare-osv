@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797167787",
+  "modified": "2026-12-14T01:39:45Z",
+  "published": "2026-12-13T19:06:55Z",
+  "summary": "TuxCare security update for org.apache.activemq:activemq-client (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.activemq:activemq-client to address 2 CVEs. Fixed in 5.15.4-tuxcare.3.",
+  "upstream": [
+    "CVE-2019-0222",
+    "CVE-2026-53917"
+  ],
+  "related": [
+    "CLSA-2026-1797124374",
+    "CLSA-2026-1797154303",
+    "CLSA-2026-1797182331",
+    "CLSA-2026-1797185214",
+    "CLSA-2026-1797200858"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.activemq:activemq-client",
+        "purl": "pkg:maven/org.apache.activemq/activemq-client"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.15.4"
+            },
+            {
+              "fixed": "5.15.4-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.15.4",
+        "5.15.4-tuxcare.1",
+        "5.15.4-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.15.4",
+          "fixed_version": "5.15.4-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

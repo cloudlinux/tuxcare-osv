@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797204521",
+  "modified": "2026-12-14T01:39:45Z",
+  "published": "2026-12-14T00:28:42Z",
+  "summary": "TuxCare security update for @nestjs/core (1 CVE)",
+  "details": "TuxCare rebuilt @nestjs/core to address 1 CVE. Fixed in 10.3.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-35515"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@nestjs/core",
+        "purl": "pkg:npm/%40nestjs/core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.3.2-tuxcare.0"
+            },
+            {
+              "fixed": "10.3.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.3.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.3.2",
+          "fixed_version": "10.3.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
