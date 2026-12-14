@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797253965",
+  "modified": "2026-12-14T19:55:12Z",
+  "published": "2026-12-14T14:12:46Z",
+  "summary": "TuxCare security update for ng-packagr (1 CVE)",
+  "details": "TuxCare rebuilt ng-packagr to address 1 CVE. Fixed in 5.7.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-7735"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ng-packagr",
+        "purl": "pkg:npm/ng-packagr"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.7.0-tuxcare.0"
+            },
+            {
+              "fixed": "5.7.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.7.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.7.0",
+          "fixed_version": "5.7.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

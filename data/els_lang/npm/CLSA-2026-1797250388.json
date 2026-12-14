@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797250388",
+  "modified": "2026-12-14T19:55:12Z",
+  "published": "2026-12-14T13:13:08Z",
+  "summary": "TuxCare security update for storybook (1 CVE)",
+  "details": "TuxCare rebuilt storybook to address 1 CVE. Fixed in 7.6.17-tuxcare.3.",
+  "upstream": [
+    "CVE-2025-68429"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "storybook",
+        "purl": "pkg:npm/storybook"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.17-tuxcare.0"
+            },
+            {
+              "fixed": "7.6.17-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.6.17"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.6.17",
+          "fixed_version": "7.6.17-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

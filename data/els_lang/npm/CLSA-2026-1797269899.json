@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797269899",
+  "modified": "2026-12-14T19:55:12Z",
+  "published": "2026-12-14T18:38:20Z",
+  "summary": "TuxCare security update for @angular/router (2 CVEs)",
+  "details": "TuxCare rebuilt @angular/router to address 2 CVEs. Fixed in 21.1.0-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-101896",
+    "CVE-2026-111752"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@angular/router",
+        "purl": "pkg:npm/%40angular/router"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "21.1.0-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "21.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "21.1.0",
+          "fixed_version": "21.1.0-tuxcare.5"
+        }
+      }
+    }
+  ]
+}
