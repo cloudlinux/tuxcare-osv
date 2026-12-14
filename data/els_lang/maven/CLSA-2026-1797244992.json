@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797244992",
+  "modified": "2026-12-14T13:42:50Z",
+  "published": "2026-12-14T11:43:12Z",
+  "summary": "TuxCare security update for commons-beanutils:commons-beanutils (1 CVE)",
+  "details": "TuxCare rebuilt commons-beanutils:commons-beanutils to address 1 CVE. Fixed in 1.7.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2014-0114"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "commons-beanutils:commons-beanutils",
+        "purl": "pkg:maven/commons-beanutils/commons-beanutils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7.0"
+            },
+            {
+              "fixed": "1.7.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.7.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.7.0",
+          "fixed_version": "1.7.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
