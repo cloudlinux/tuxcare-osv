@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797354171",
+  "modified": "2026-12-15T19:47:04Z",
+  "published": "2026-12-15T18:02:52Z",
+  "summary": "TuxCare security update for com.fasterxml.jackson.dataformat:jackson-dataformat-cbor (1 CVE)",
+  "details": "TuxCare rebuilt com.fasterxml.jackson.dataformat:jackson-dataformat-cbor to address 1 CVE. Fixed in 2.15.3-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-106554"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor",
+        "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.15.3"
+            },
+            {
+              "fixed": "2.15.3-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.15.3",
+        "2.15.3-tuxcare.1",
+        "2.15.3-tuxcare.2",
+        "2.15.3-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.15.3",
+          "fixed_version": "2.15.3-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

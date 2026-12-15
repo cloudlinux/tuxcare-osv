@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797345758",
+  "modified": "2026-12-15T19:47:04Z",
+  "published": "2026-12-15T15:42:39Z",
+  "summary": "TuxCare security update for property-expr (1 CVE)",
+  "details": "TuxCare rebuilt property-expr to address 1 CVE. Fixed in 1.5.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-7707"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "property-expr",
+        "purl": "pkg:npm/property-expr"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.5.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.5.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.5.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.5.1",
+          "fixed_version": "1.5.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

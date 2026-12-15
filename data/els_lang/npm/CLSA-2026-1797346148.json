@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797346148",
+  "modified": "2026-12-15T19:47:04Z",
+  "published": "2026-12-15T15:49:08Z",
+  "summary": "TuxCare security update for mongodb (1 CVE)",
+  "details": "TuxCare rebuilt mongodb to address 1 CVE. Fixed in 7.7.0-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-119179"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "mongodb",
+        "purl": "pkg:npm/mongodb"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.0-tuxcare.0"
+            },
+            {
+              "fixed": "7.7.0-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.7.0",
+        "7.7.0-tuxcare.1",
+        "7.7.0-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.7.0",
+          "fixed_version": "7.7.0-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
