@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797333289",
+  "summary": "Update of els-os-release",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "els-os-release",
+        "purl": "pkg:deb/tuxcare/els-os-release?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.0-6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-15T11:14:51Z",
+  "modified": "2026-12-15T11:15:04Z",
+  "details": "* Trust the TuxCare signing key on Ubuntu 16.04 and 18.04 ELS, next to\n     the CloudLinux key\n   * Build the keyrings from the keys kept in the source tree, check their\n     fingerprints at build time, and drop wget from Build-Depends",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1797333289.html",
+      "type": "ADVISORY"
+    }
+  ]
+}
