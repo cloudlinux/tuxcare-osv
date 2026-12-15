@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797338679",
+  "summary": "Fix CVE(s): CVE-2026-129975",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgpgme-dev",
+        "purl": "pkg:deb/tuxcare/libgpgme-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgpgme11",
+        "purl": "pkg:deb/tuxcare/libgpgme11?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgpgmepp-dev",
+        "purl": "pkg:deb/tuxcare/libgpgmepp-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgpgmepp-doc",
+        "purl": "pkg:deb/tuxcare/libgpgmepp-doc?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgpgmepp6",
+        "purl": "pkg:deb/tuxcare/libgpgmepp6?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libqgpgme7",
+        "purl": "pkg:deb/tuxcare/libqgpgme7?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "python-gpg",
+        "purl": "pkg:deb/tuxcare/python-gpg?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "python3-gpg",
+        "purl": "pkg:deb/tuxcare/python3-gpg?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0-1ubuntu2+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-129975"
+  ],
+  "published": "2026-12-15T12:44:41Z",
+  "modified": "2026-12-15T12:45:20Z",
+  "details": "* SECURITY UPDATE: double free in status/colon line reading after realloc\n     - debian/patches/CVE-2026-129975.patch: assign the realloc'ed buffer\n       to the context immediately in read_status() and read_colon_line()\n       in src/engine-gpg.c (upstream commit 14499348).\n     - CVE-2026-129975\n   * Fix test-suite failures caused by expired test keys, so the package\n     builds again (test-only changes):\n     - debian/patches/qt-Use-tofu-conflict-test-keys-without-expiry.patch:\n       upstream commit 66376f3e (LP: #1813581).\n     - debian/patches/python-key-expiration-test-date.patch: upstream\n       commit 46da79e3, t-callbacks.py key expired on 2020-12-31.",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1797338679.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129975",
+      "type": "ADVISORY"
+    }
+  ]
+}

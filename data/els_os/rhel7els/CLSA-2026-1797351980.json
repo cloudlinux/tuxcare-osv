@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797351980",
+  "summary": "Update of dnsmasq",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:RHEL:7",
+        "name": "dnsmasq",
+        "purl": "pkg:rpm/tuxcare/dnsmasq?distro=rhel-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.76-17.0.5.el7_9.99.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:RHEL:7",
+        "name": "dnsmasq-utils",
+        "purl": "pkg:rpm/tuxcare/dnsmasq-utils?distro=rhel-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.76-17.0.5.el7_9.99.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-15T16:26:22Z",
+  "modified": "2026-12-15T16:26:40Z",
+  "details": "- Rebase onto Oracle Linux 7 dnsmasq-2.76-17.0.5.el7_9.3\n- Replace the TuxCare DHCPv6 relay, helper.c CLID and client subnet fixes\n  with the vendor's identical Patch1001, Patch1004 and Patch1005",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/rhel7els/CLSA-2026-1797351980.html",
+      "type": "ADVISORY"
+    }
+  ]
+}
