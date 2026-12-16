@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797438537",
+  "modified": "2026-12-16T20:11:38Z",
+  "published": "2026-12-16T17:28:57Z",
+  "summary": "TuxCare security update for org.springframework.ldap:spring-ldap-core (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.ldap:spring-ldap-core to address 2 CVEs. Fixed in 3.0.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-41720",
+    "CVE-2026-59368"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ldap:spring-ldap-core",
+        "purl": "pkg:maven/org.springframework.ldap/spring-ldap-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.5"
+            },
+            {
+              "fixed": "3.0.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.5",
+          "fixed_version": "3.0.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

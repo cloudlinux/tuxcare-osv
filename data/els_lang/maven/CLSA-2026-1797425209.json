@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797425209",
+  "modified": "2026-12-16T20:11:38Z",
+  "published": "2026-12-16T13:46:50Z",
+  "summary": "TuxCare security update for io.micrometer (1 CVE)",
+  "details": "TuxCare rebuilt 2 io.micrometer packages to address 1 CVE. Fixed in 1.10.4-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-40984"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.micrometer:micrometer-core",
+        "purl": "pkg:maven/io.micrometer/micrometer-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.10.4"
+            },
+            {
+              "fixed": "1.10.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.10.4",
+        "1.10.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.10.4",
+          "fixed_version": "1.10.4-tuxcare.2"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.micrometer:micrometer-jetty11",
+        "purl": "pkg:maven/io.micrometer/micrometer-jetty11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.10.4"
+            },
+            {
+              "fixed": "1.10.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.10.4",
+        "1.10.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.10.4",
+          "fixed_version": "1.10.4-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
