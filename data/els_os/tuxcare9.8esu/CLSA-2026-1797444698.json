@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797444698",
+  "summary": "gnome-settings-daemon: Fix of CVE-2024-38394",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "gnome-settings-daemon",
+        "purl": "pkg:rpm/tuxcare/gnome-settings-daemon?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.0.1-24.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "gnome-settings-daemon-devel",
+        "purl": "pkg:rpm/tuxcare/gnome-settings-daemon-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "40.0.1-24.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2024-38394"
+  ],
+  "published": "2026-12-16T18:11:38Z",
+  "modified": "2026-12-16T18:12:09Z",
+  "details": "- CVE-2024-38394: device authorization bypass in on_usbguard_signal()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1797444698.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38394",
+      "type": "ADVISORY"
+    }
+  ]
+}
