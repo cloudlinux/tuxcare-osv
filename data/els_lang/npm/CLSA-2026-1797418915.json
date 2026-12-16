@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797418915",
+  "modified": "2026-12-16T14:14:53Z",
+  "published": "2026-12-16T12:01:56Z",
+  "summary": "TuxCare security update for lodash (3 CVEs)",
+  "details": "TuxCare rebuilt lodash to address 3 CVEs. Fixed in 0.9.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2018-3721",
+    "CVE-2019-10744",
+    "CVE-2021-23337"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "lodash",
+        "purl": "pkg:npm/lodash"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.2-tuxcare.0"
+            },
+            {
+              "fixed": "0.9.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.9.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.9.2",
+          "fixed_version": "0.9.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

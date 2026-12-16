@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797418207",
+  "modified": "2026-12-16T14:14:53Z",
+  "published": "2026-12-16T12:34:28Z",
+  "summary": "TuxCare security update for org.apache.hadoop:hadoop-main (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.hadoop:hadoop-main to address 2 CVEs. Fixed in 2.7.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2018-8009",
+    "CVE-2018-8029"
+  ],
+  "related": [
+    "CLSA-2026-1797420867"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.hadoop:hadoop-main",
+        "purl": "pkg:maven/org.apache.hadoop/hadoop-main"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.7.2"
+            },
+            {
+              "fixed": "2.7.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.7.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.7.2",
+          "fixed_version": "2.7.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797420172",
+  "modified": "2026-12-16T14:14:53Z",
+  "published": "2026-12-16T00:05:34Z",
+  "summary": "TuxCare security update for org.springframework.integration:spring-integration-jdbc (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.integration:spring-integration-jdbc to address 1 CVE. Fixed in 5.5.15-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-59383"
+  ],
+  "related": [
+    "CLSA-2026-1797375934",
+    "CLSA-2026-1797387151",
+    "CLSA-2026-1797409967",
+    "CLSA-2026-1797413622",
+    "CLSA-2026-1797420403",
+    "CLSA-2026-1797420467"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.integration:spring-integration-jdbc",
+        "purl": "pkg:maven/org.springframework.integration/spring-integration-jdbc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.5.15"
+            },
+            {
+              "fixed": "5.5.15-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.5.15"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.5.15",
+          "fixed_version": "5.5.15-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
