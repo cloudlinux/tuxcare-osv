@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797413834",
+  "modified": "2026-12-17T03:59:49Z",
+  "published": "2026-12-16T21:48:42Z",
+  "summary": "TuxCare security update for org.apache.kafka:connect-runtime (4 CVEs)",
+  "details": "TuxCare rebuilt org.apache.kafka:connect-runtime to address 4 CVEs. Fixed in 3.5.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-110952",
+    "CVE-2026-111108",
+    "CVE-2026-115644",
+    "CVE-2026-116593"
+  ],
+  "related": [
+    "CLSA-2026-1797389826",
+    "CLSA-2026-1797417238",
+    "CLSA-2026-1797449460",
+    "CLSA-2026-1797454121"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:connect-runtime",
+        "purl": "pkg:maven/org.apache.kafka/connect-runtime"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.2"
+            },
+            {
+              "fixed": "3.5.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.5.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.5.2",
+          "fixed_version": "3.5.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
