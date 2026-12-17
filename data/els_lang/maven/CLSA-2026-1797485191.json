@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797485191",
+  "modified": "2026-12-17T09:22:55Z",
+  "published": "2026-12-17T06:26:32Z",
+  "summary": "TuxCare security update for com.fasterxml.jackson.core:jackson-core (2 CVEs)",
+  "details": "TuxCare rebuilt com.fasterxml.jackson.core:jackson-core to address 2 CVEs. Fixed in 2.9.9-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-68494",
+    "GHSA-72hv-8253-57qq"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.fasterxml.jackson.core:jackson-core",
+        "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.9.9"
+            },
+            {
+              "fixed": "2.9.9-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.9.9",
+        "2.9.9-tuxcare.1",
+        "2.9.9-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.9.9",
+          "fixed_version": "2.9.9-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

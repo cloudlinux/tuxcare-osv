@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797486270",
+  "modified": "2026-12-17T09:22:55Z",
+  "published": "2026-12-17T05:06:51Z",
+  "summary": "TuxCare security update for org.apache.kafka:kafka-raft (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.kafka:kafka-raft to address 1 CVE. Fixed in 3.0.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-83525"
+  ],
+  "related": [
+    "CLSA-2026-1797480410",
+    "CLSA-2026-1797485936"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:kafka-raft",
+        "purl": "pkg:maven/org.apache.kafka/kafka-raft"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.2"
+            },
+            {
+              "fixed": "3.0.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.2",
+          "fixed_version": "3.0.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

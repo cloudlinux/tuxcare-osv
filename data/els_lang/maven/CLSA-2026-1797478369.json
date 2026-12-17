@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797478369",
+  "modified": "2026-12-17T09:22:55Z",
+  "published": "2026-12-17T04:32:49Z",
+  "summary": "TuxCare security update for org.springframework:spring-beans (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework:spring-beans to address 2 CVEs. Fixed in 4.3.13.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-22970",
+    "CVE-2025-41249"
+  ],
+  "related": [
+    "CLSA-2026-1797484085",
+    "CLSA-2026-1797484168",
+    "CLSA-2026-1797484599",
+    "CLSA-2026-1797484665",
+    "CLSA-2026-1797485715",
+    "CLSA-2026-1797486148"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-beans",
+        "purl": "pkg:maven/org.springframework/spring-beans"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.13.RELEASE"
+            },
+            {
+              "fixed": "4.3.13.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.3.13.RELEASE",
+        "4.3.13.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.3.13.RELEASE",
+          "fixed_version": "4.3.13.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

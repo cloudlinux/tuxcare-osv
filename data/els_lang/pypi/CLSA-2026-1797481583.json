@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797481583",
+  "modified": "2026-12-17T09:22:55Z",
+  "published": "2026-12-17T05:26:24Z",
+  "summary": "TuxCare security update for protobuf (1 CVE)",
+  "details": "TuxCare rebuilt protobuf to address 1 CVE. Fixed in 3.17.0+tuxcare.2.",
+  "upstream": [
+    "CVE-2025-4565"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:PyPI",
+        "name": "protobuf",
+        "purl": "pkg:pypi/protobuf"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.17.0"
+            },
+            {
+              "fixed": "3.17.0+tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.17.0",
+        "3.17.0.post1+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.17.0",
+          "fixed_version": "3.17.0+tuxcare.2"
+        }
+      }
+    }
+  ]
+}
