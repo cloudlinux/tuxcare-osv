@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797447192",
+  "summary": "espeak-ng: Fix of CVE-2023-49994",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "espeak-ng",
+        "purl": "pkg:rpm/tuxcare/espeak-ng?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.50-9.el9_6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "espeak-ng-devel",
+        "purl": "pkg:rpm/tuxcare/espeak-ng-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.50-9.el9_6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "espeak-ng-doc",
+        "purl": "pkg:rpm/tuxcare/espeak-ng-doc?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.50-9.el9_6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "espeak-ng-vim",
+        "purl": "pkg:rpm/tuxcare/espeak-ng-vim?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.50-9.el9_6.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2023-49994"
+  ],
+  "published": "2026-12-16T18:53:14Z",
+  "modified": "2026-12-16T18:53:49Z",
+  "details": "- CVE-2023-49994: initialize x and guard a NULL pitch_env in\n  AdvanceParameters, and clamp wdata.pitch to the 25 Hz minimum at the\n  start of WavegenFill2, preventing a divide-by-zero in PeaksToHarmspect",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1797447192.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-49994",
+      "type": "ADVISORY"
+    }
+  ]
+}
