@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797507351",
+  "modified": "2026-12-17T15:11:52Z",
+  "published": "2026-12-17T07:10:35Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat-catalina (3 CVEs)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat-catalina to address 3 CVEs. Fixed in 9.0.71-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-28708",
+    "CVE-2025-52520",
+    "CVE-2026-55956"
+  ],
+  "related": [
+    "CLSA-2026-1797487835",
+    "CLSA-2026-1797505553",
+    "CLSA-2026-1797505667",
+    "CLSA-2026-1797505744"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-catalina",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-catalina"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.71"
+            },
+            {
+              "fixed": "9.0.71-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.0.71"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.0.71",
+          "fixed_version": "9.0.71-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

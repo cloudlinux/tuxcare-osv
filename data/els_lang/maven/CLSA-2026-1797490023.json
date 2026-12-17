@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797490023",
+  "modified": "2026-12-17T15:11:52Z",
+  "published": "2026-12-17T07:47:04Z",
+  "summary": "TuxCare security update for org.springframework:spring-jms (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-jms to address 1 CVE. Fixed in 3.2.16.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-41855"
+  ],
+  "related": [
+    "CLSA-2026-1797504289",
+    "CLSA-2026-1797505996"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-jms",
+        "purl": "pkg:maven/org.springframework/spring-jms"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.16.RELEASE"
+            },
+            {
+              "fixed": "3.2.16.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.16.RELEASE",
+        "3.2.16.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.16.RELEASE",
+          "fixed_version": "3.2.16.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
