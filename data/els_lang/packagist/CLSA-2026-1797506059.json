@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797506059",
+  "modified": "2026-12-18T05:25:23Z",
+  "published": "2026-12-17T12:14:20Z",
+  "summary": "TuxCare security update for symfony/psr-http-message-bridge (1 CVE)",
+  "details": "TuxCare rebuilt symfony/psr-http-message-bridge to address 1 CVE. Fixed in v1.2.0-p3+tuxcare.",
+  "upstream": [
+    "CVE-2026-149647"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "symfony/psr-http-message-bridge",
+        "purl": "pkg:composer/symfony/psr-http-message-bridge"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "v1.2.0"
+            },
+            {
+              "fixed": "v1.2.0-p3+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "v1.2.0",
+        "v1.2.0-p1+tuxcare",
+        "v1.2.0-p2+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "v1.2.0",
+          "fixed_version": "v1.2.0-p3+tuxcare"
+        }
+      }
+    }
+  ]
+}

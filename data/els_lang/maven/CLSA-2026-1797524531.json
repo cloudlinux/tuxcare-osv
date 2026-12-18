@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797524531",
+  "modified": "2026-12-18T05:25:23Z",
+  "published": "2026-12-17T17:22:12Z",
+  "summary": "TuxCare security update for 2 packages (2 CVEs)",
+  "details": "TuxCare rebuilt 2 packages to address 2 CVEs. Fixed in 9.0.16-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-13935",
+    "CVE-2024-23672"
+  ],
+  "related": [
+    "CLSA-2026-1797500684",
+    "CLSA-2026-1797514614",
+    "CLSA-2026-1797519496",
+    "CLSA-2026-1797527076"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
+        "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.16"
+            },
+            {
+              "fixed": "9.0.16-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.0.16"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.0.16",
+          "fixed_version": "9.0.16-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-websocket",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-websocket"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.16"
+            },
+            {
+              "fixed": "9.0.16-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.0.16"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.0.16",
+          "fixed_version": "9.0.16-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

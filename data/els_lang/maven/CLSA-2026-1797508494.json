@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797508494",
+  "modified": "2026-12-18T05:25:23Z",
+  "published": "2026-12-17T12:54:55Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-commons (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-commons to address 1 CVE. Fixed in 2.2.13.RELEASE-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-41711"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-commons",
+        "purl": "pkg:maven/org.springframework.data/spring-data-commons"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.13.RELEASE"
+            },
+            {
+              "fixed": "2.2.13.RELEASE-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.13.RELEASE"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.13.RELEASE",
+          "fixed_version": "2.2.13.RELEASE-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
