@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797581508",
+  "summary": "gstreamer1-plugins-good: Fix of 4 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "gstreamer1-plugins-good",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-good?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.18.4-6.el9_2.tuxcare.els25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "gstreamer1-plugins-good-gtk",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-good-gtk?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.18.4-6.el9_2.tuxcare.els25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "gstreamer1-plugins-good-qt",
+        "purl": "pkg:rpm/tuxcare/gstreamer1-plugins-good-qt?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.18.4-6.el9_2.tuxcare.els25"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-125712"
+  ],
+  "published": "2026-12-18T08:11:50Z",
+  "modified": "2026-12-18T08:12:25Z",
+  "details": "- CVE-2026-125712: rtpmanager: stop processing an SDES packet when\n  gst_rtcp_packet_sdes_get_entry() rejects a malformed entry instead of using\n  uninitialized values; required by the gstreamer1-plugins-base fix\n- rtpsession: ignore SDES PRIV entries whose prefix length exceeds the entry",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1797581508.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125712",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73471",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73472",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73473",
+      "type": "ADVISORY"
+    }
+  ]
+}
