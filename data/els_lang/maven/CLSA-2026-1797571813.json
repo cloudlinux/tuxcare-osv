@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797571813",
+  "modified": "2026-12-18T21:31:46Z",
+  "published": "2026-12-18T06:30:14Z",
+  "summary": "TuxCare security update for org.springframework (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.springframework packages to address 1 CVE. Fixed in 3.2.9.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-22965"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-beans",
+        "purl": "pkg:maven/org.springframework/spring-beans"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.9.RELEASE"
+            },
+            {
+              "fixed": "3.2.9.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.9.RELEASE",
+        "3.2.9.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.9.RELEASE",
+          "fixed_version": "3.2.9.RELEASE-tuxcare.2"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-webmvc",
+        "purl": "pkg:maven/org.springframework/spring-webmvc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.9.RELEASE"
+            },
+            {
+              "fixed": "3.2.9.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.9.RELEASE",
+        "3.2.9.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.9.RELEASE",
+          "fixed_version": "3.2.9.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
