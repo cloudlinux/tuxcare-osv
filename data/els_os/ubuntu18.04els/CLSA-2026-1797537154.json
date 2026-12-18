@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797537154",
+  "summary": "Fix CVE(s): CVE-2026-9672",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgd-dev",
+        "purl": "pkg:deb/tuxcare/libgd-dev?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.5-4ubuntu0.5+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgd-tools",
+        "purl": "pkg:deb/tuxcare/libgd-tools?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.5-4ubuntu0.5+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "libgd3",
+        "purl": "pkg:deb/tuxcare/libgd3?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.5-4ubuntu0.5+tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-9672"
+  ],
+  "published": "2026-12-17T19:52:35Z",
+  "modified": "2026-12-17T19:53:03Z",
+  "details": "* SECURITY UPDATE: uninitialized memory use in the GIF LZW decoder\n     - debian/patches/CVE-2026-9672.patch: zero the LZW tables and state\n       and stop at the end code in src/gd_gif_in.c\n     - CVE-2026-9672",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1797537154.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9672",
+      "type": "ADVISORY"
+    }
+  ]
+}
