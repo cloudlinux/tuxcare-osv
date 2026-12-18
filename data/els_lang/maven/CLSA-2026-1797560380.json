@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797560380",
+  "modified": "2026-12-18T14:42:00Z",
+  "published": "2026-12-18T03:19:41Z",
+  "summary": "TuxCare security update for org.ow2.asm:asm (1 CVE)",
+  "details": "TuxCare rebuilt org.ow2.asm:asm to address 1 CVE. Fixed in 5.0.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-110260"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.ow2.asm:asm",
+        "purl": "pkg:maven/org.ow2.asm/asm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.3"
+            },
+            {
+              "fixed": "5.0.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.0.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.0.3",
+          "fixed_version": "5.0.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
