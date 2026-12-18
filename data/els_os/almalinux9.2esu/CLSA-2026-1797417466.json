@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797417466",
-  "summary": "ignition: Fix of CVE-2025-61726",
+  "summary": "ignition: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -68,7 +68,7 @@
     "CVE-2025-61726"
   ],
   "published": "2026-12-16T10:37:49Z",
-  "modified": "2026-12-16T10:38:28Z",
+  "modified": "2026-12-18T16:53:26Z",
   "details": "- CVE-2025-61726: re-enable the net/url query-parameter limit in the ignition\n  and ignition-validate binaries with a //go:debug urlmaxqueryparams=10000\n  directive, go.mod declares go 1.18 so golang defaulted urlmaxqueryparams to 0",
   "references": [
     {
@@ -77,6 +77,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61726",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
       "type": "ADVISORY"
     }
   ]

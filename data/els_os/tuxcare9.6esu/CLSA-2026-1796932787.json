@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796932787",
-  "summary": "ignition: Fix of 5 CVEs",
+  "summary": "ignition: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -92,11 +92,15 @@
     "CVE-2026-97053"
   ],
   "published": "2026-12-10T19:59:50Z",
-  "modified": "2026-12-10T20:00:33Z",
+  "modified": "2026-12-18T16:58:42Z",
   "details": "- Rebuild with golang 1.25.7-1.el9_6.tuxcare.els26 for CVE-2026-97044\n  CVE-2026-97047 CVE-2026-97048 CVE-2026-97049 CVE-2026-97053\n- CVE-2026-97044: backport the Punycode label length limit (x/net\n  c10e83e1e278) to the vendored golang.org/x/net idna package",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1796932787.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
       "type": "ADVISORY"
     },
     {
