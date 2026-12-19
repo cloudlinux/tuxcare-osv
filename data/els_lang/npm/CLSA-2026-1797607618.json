@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797607618",
+  "modified": "2026-12-19T09:12:37Z",
+  "published": "2026-12-18T16:26:59Z",
+  "summary": "TuxCare security update for follow-redirects (2 CVEs)",
+  "details": "TuxCare rebuilt follow-redirects to address 2 CVEs. Fixed in 1.15.3-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-111755",
+    "CVE-2026-111756"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "follow-redirects",
+        "purl": "pkg:npm/follow-redirects"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.15.3-tuxcare.0"
+            },
+            {
+              "fixed": "1.15.3-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.15.3",
+        "1.15.3-tuxcare.1",
+        "1.15.3-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.15.3",
+          "fixed_version": "1.15.3-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

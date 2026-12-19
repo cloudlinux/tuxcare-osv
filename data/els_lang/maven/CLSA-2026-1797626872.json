@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797626872",
+  "modified": "2026-12-19T09:12:37Z",
+  "published": "2026-12-18T21:47:53Z",
+  "summary": "TuxCare security update for org.springframework.integration:spring-integration-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.integration:spring-integration-core to address 1 CVE. Fixed in 4.1.9.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2020-5413"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.integration:spring-integration-core",
+        "purl": "pkg:maven/org.springframework.integration/spring-integration-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.9.RELEASE"
+            },
+            {
+              "fixed": "4.1.9.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.9.RELEASE",
+        "4.1.9.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.9.RELEASE",
+          "fixed_version": "4.1.9.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

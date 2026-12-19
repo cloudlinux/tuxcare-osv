@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797616050",
+  "modified": "2026-12-19T09:12:37Z",
+  "published": "2026-12-18T09:36:11Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat-coyote (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat-coyote to address 2 CVEs. Fixed in 7.0.52-tuxcare.2.",
+  "upstream": [
+    "CVE-2023-45648",
+    "CVE-2026-24880"
+  ],
+  "related": [
+    "CLSA-2026-1797570253",
+    "CLSA-2026-1797582970",
+    "CLSA-2026-1797587418"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-coyote",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.52"
+            },
+            {
+              "fixed": "7.0.52-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.0.52",
+        "7.0.52-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.0.52",
+          "fixed_version": "7.0.52-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

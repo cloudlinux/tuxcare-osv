@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797604264",
+  "modified": "2026-12-19T09:12:37Z",
+  "published": "2026-12-18T15:31:04Z",
+  "summary": "TuxCare security update for org.apache.maven:maven-core (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.maven:maven-core to address 1 CVE. Fixed in 2.0.11-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-26291"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.maven:maven-core",
+        "purl": "pkg:maven/org.apache.maven/maven-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.11"
+            },
+            {
+              "fixed": "2.0.11-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.11"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.11",
+          "fixed_version": "2.0.11-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

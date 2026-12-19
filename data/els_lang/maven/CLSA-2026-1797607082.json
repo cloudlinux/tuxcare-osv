@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797607082",
+  "modified": "2026-12-19T09:12:37Z",
+  "published": "2026-12-18T16:18:03Z",
+  "summary": "TuxCare security update for org.springframework:spring-oxm (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework:spring-oxm to address 1 CVE. Fixed in 3.0.6.RELEASE-tuxcare.3.",
+  "upstream": [
+    "CVE-2013-7315"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-oxm",
+        "purl": "pkg:maven/org.springframework/spring-oxm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.6.RELEASE"
+            },
+            {
+              "fixed": "3.0.6.RELEASE-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.6.RELEASE",
+        "3.0.6.RELEASE-tuxcare.1",
+        "3.0.6.RELEASE-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.6.RELEASE",
+          "fixed_version": "3.0.6.RELEASE-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
