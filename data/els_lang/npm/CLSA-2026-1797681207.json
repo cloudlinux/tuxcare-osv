@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797681207",
+  "modified": "2026-12-19T15:34:45Z",
+  "published": "2026-12-19T12:53:28Z",
+  "summary": "TuxCare security update for glob-parent (2 CVEs)",
+  "details": "TuxCare rebuilt glob-parent to address 2 CVEs. Fixed in 5.1.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-28469",
+    "CVE-2021-35065"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "glob-parent",
+        "purl": "pkg:npm/glob-parent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1.1-tuxcare.0"
+            },
+            {
+              "fixed": "5.1.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.1.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.1.1",
+          "fixed_version": "5.1.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

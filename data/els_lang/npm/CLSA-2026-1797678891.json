@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797678891",
+  "modified": "2026-12-19T15:34:45Z",
+  "published": "2026-12-19T12:14:52Z",
+  "summary": "TuxCare security update for tar (6 CVEs)",
+  "details": "TuxCare rebuilt tar to address 6 CVEs. Fixed in 6.1.11-tuxcare.3.",
+  "upstream": [
+    "CVE-2024-28863",
+    "CVE-2026-140118",
+    "CVE-2026-140119",
+    "CVE-2026-140230",
+    "CVE-2026-140251",
+    "CVE-2026-140252"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "tar",
+        "purl": "pkg:npm/tar"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.11-tuxcare.0"
+            },
+            {
+              "fixed": "6.1.11-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.1.11",
+        "6.1.11-tuxcare.1",
+        "6.1.11-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.1.11",
+          "fixed_version": "6.1.11-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
