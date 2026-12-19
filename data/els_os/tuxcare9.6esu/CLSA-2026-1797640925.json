@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797640925",
+  "summary": "osbuild-composer: Fix of 3 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "osbuild-composer",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "132.2-3.el9_6.alma.1.tuxcare.els18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "osbuild-composer-core",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-core?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "132.2-3.el9_6.alma.1.tuxcare.els18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "osbuild-composer-tests",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-tests?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "132.2-3.el9_6.alma.1.tuxcare.els18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "osbuild-composer-worker",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-worker?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "132.2-3.el9_6.alma.1.tuxcare.els18"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-33814",
+    "CVE-2026-78659",
+    "CVE-2026-78660"
+  ],
+  "published": "2026-12-19T00:42:07Z",
+  "modified": "2026-12-19T00:42:46Z",
+  "details": "- CVE-2026-33814: vendored x/net http2 hang in processSettingsNoWrite()\n- CVE-2026-78659: vendored x/net http2 Trailer DoS in readMetaFrame()\n- CVE-2026-78660: vendored x/net http2 smuggling in handleResponse()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1797640925.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33814",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78659",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78660",
+      "type": "ADVISORY"
+    }
+  ]
+}

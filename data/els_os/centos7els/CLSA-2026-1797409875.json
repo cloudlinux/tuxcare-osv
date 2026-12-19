@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797409875",
+  "summary": "libXi: Fix of 3 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "libXi",
+        "purl": "pkg:rpm/tuxcare/libXi?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.9-1.0.1.el7.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "libXi-devel",
+        "purl": "pkg:rpm/tuxcare/libXi-devel?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.9-1.0.1.el7.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-93541",
+    "CVE-2026-93542",
+    "CVE-2026-93543"
+  ],
+  "published": "2026-12-16T08:31:17Z",
+  "modified": "2026-12-19T00:20:25Z",
+  "details": "- Rebase to 1.7.9-1.0.1.el7\n- Fix CVE-2026-93541: out-of-bounds read in XQueryDeviceState() on a\n  ValuatorClass reply from a malicious X server\n- Fix CVE-2026-93542: out-of-bounds read in XI2 class parsing via\n  size_classes() and copy_classes()\n- Fix CVE-2026-93543: out-of-bounds read in the XI2 class parser\n- Drop our two XGetDeviceControl() patches; the vendor's 1004 and 1005\n  now carry the same fixes",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1797409875.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93541",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93542",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93543",
+      "type": "ADVISORY"
+    }
+  ]
+}

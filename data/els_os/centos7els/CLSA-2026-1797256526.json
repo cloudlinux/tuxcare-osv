@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797256526",
+  "summary": "postgresql-odbc: Fix of 4 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "postgresql-odbc",
+        "purl": "pkg:rpm/tuxcare/postgresql-odbc?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "09.03.0100-2.el7.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-120057",
+    "CVE-2026-120058",
+    "CVE-2026-120061",
+    "CVE-2026-120065"
+  ],
+  "published": "2026-12-14T13:55:28Z",
+  "modified": "2026-12-19T00:21:26Z",
+  "details": "- CVE-2026-120057: fix the large-object read overflow by bounding the reply to\n  the caller's buffer size\n- CVE-2026-120058: fix the column count underflow and mismatch by rejecting a\n  changed count on a later FETCH and keyset results with fewer columns than\n  key fields\n- CVE-2026-120061: fix out-of-bounds writes in {fn} escape parameter handling\n  and the escape body copy\n- CVE-2026-120065: fix the SQL injection by escaping double quotes and '%' in\n  the server-supplied row-identifier column name",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1797256526.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120057",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120058",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120061",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120065",
+      "type": "ADVISORY"
+    }
+  ]
+}
