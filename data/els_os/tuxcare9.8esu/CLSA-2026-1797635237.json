@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797635237",
+  "summary": "osbuild-composer: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "osbuild-composer",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "165.1-5.el9_8.alma.1.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "osbuild-composer-core",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-core?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "165.1-5.el9_8.alma.1.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "osbuild-composer-tests",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-tests?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "165.1-5.el9_8.alma.1.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "osbuild-composer-worker",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-worker?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "165.1-5.el9_8.alma.1.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-78659",
+    "CVE-2026-78660"
+  ],
+  "published": "2026-12-18T23:07:19Z",
+  "modified": "2026-12-18T23:07:59Z",
+  "details": "- CVE-2026-78659: memory exhaustion in x/net http2 readMetaFrame()\n- CVE-2026-78660: response smuggling in x/net http2 handleResponse()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1797635237.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78659",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78660",
+      "type": "ADVISORY"
+    }
+  ]
+}
