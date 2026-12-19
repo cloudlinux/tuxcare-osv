@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797700895",
+  "modified": "2026-12-19T20:13:47Z",
+  "published": "2026-12-19T18:21:36Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-rest-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-rest-core to address 1 CVE. Fixed in 2.6.23.RELEASE-tuxcare.2.",
+  "upstream": [
+    "CVE-2021-22047"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-rest-core",
+        "purl": "pkg:maven/org.springframework.data/spring-data-rest-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.23.RELEASE"
+            },
+            {
+              "fixed": "2.6.23.RELEASE-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.6.23.RELEASE",
+        "2.6.23.RELEASE-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.6.23.RELEASE",
+          "fixed_version": "2.6.23.RELEASE-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
