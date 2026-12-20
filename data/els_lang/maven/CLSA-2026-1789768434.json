@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1789768434",
+  "modified": "2026-12-20T06:21:24Z",
+  "published": "2026-09-18T10:48:49Z",
+  "summary": "TuxCare security update for org.springframework.data:spring-data-rest-webmvc (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.data:spring-data-rest-webmvc to address 1 CVE. Fixed in 3.6.10-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-47849"
+  ],
+  "related": [
+    "CLSA-2026-1789728529"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.data:spring-data-rest-webmvc",
+        "purl": "pkg:maven/org.springframework.data/spring-data-rest-webmvc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.6.10"
+            },
+            {
+              "fixed": "3.6.10-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.6.10"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.6.10",
+          "fixed_version": "3.6.10-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
