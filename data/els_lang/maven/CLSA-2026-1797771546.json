@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797771546",
+  "modified": "2026-12-20T20:20:47Z",
+  "published": "2026-12-20T13:59:07Z",
+  "summary": "TuxCare security update for com.google.code.gson:gson (1 CVE)",
+  "details": "TuxCare rebuilt com.google.code.gson:gson to address 1 CVE. Fixed in 2.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-25647"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.code.gson:gson",
+        "purl": "pkg:maven/com.google.code.gson/gson"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5"
+            },
+            {
+              "fixed": "2.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.5",
+          "fixed_version": "2.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
