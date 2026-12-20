@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797742583",
+  "modified": "2026-12-20T08:55:55Z",
+  "published": "2026-12-20T05:56:24Z",
+  "summary": "TuxCare security update for org.apache.shiro:shiro-core (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.shiro:shiro-core to address 1 CVE. Fixed in 1.4.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-11989"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.shiro:shiro-core",
+        "purl": "pkg:maven/org.apache.shiro/shiro-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.2"
+            },
+            {
+              "fixed": "1.4.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.2",
+          "fixed_version": "1.4.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

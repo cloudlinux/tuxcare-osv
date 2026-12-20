@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797727894",
+  "modified": "2026-12-20T08:55:55Z",
+  "published": "2026-12-20T01:51:35Z",
+  "summary": "TuxCare security update for org.apache.solr:solr-core (5 CVEs)",
+  "details": "TuxCare rebuilt org.apache.solr:solr-core to address 5 CVEs. Fixed in 5.5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2017-3164",
+    "CVE-2019-0192",
+    "CVE-2019-0193",
+    "CVE-2019-17558",
+    "CVE-2025-24814"
+  ],
+  "related": [
+    "CLSA-2026-1797742822",
+    "CLSA-2026-1797743739"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.solr:solr-core",
+        "purl": "pkg:maven/org.apache.solr/solr-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.5.0"
+            },
+            {
+              "fixed": "5.5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.5.0",
+          "fixed_version": "5.5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
