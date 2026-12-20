@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797764682",
+  "modified": "2026-12-20T15:23:00Z",
+  "published": "2026-12-20T12:04:43Z",
+  "summary": "TuxCare security update for org.apache.httpcomponents.core5:httpcore5 (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.httpcomponents.core5:httpcore5 to address 1 CVE. Fixed in 5.4.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-54399"
+  ],
+  "related": [
+    "CLSA-2026-1797739215"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.httpcomponents.core5:httpcore5",
+        "purl": "pkg:maven/org.apache.httpcomponents.core5/httpcore5"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.4.2"
+            },
+            {
+              "fixed": "5.4.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.4.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.4.2",
+          "fixed_version": "5.4.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
