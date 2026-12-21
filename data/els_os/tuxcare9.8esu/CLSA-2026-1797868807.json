@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797868807",
+  "summary": "pki-servlet-engine: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "pki-servlet-4.0-api",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-4.0-api?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.3.tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "pki-servlet-engine",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-engine?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.3.tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-135902",
+    "CVE-2026-137918"
+  ],
+  "published": "2026-12-21T16:00:09Z",
+  "modified": "2026-12-21T16:00:36Z",
+  "details": "- CVE-2026-135902: fix RequestFilterValve authentication bypass\n- CVE-2026-137918: fix HTTP/2 queued stream leak on stream reset",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1797868807.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135902",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137918",
+      "type": "ADVISORY"
+    }
+  ]
+}

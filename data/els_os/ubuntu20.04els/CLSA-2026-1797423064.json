@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797423064",
-  "summary": "Fix CVE(s): CVE-2026-136270, CVE-2026-146838",
+  "summary": "Fix of 5 CVEs",
   "affected": [
     {
       "package": {
@@ -329,7 +329,7 @@
     "CVE-2026-146838"
   ],
   "published": "2026-12-16T12:11:06Z",
-  "modified": "2026-12-16T12:12:10Z",
+  "modified": "2026-12-21T13:23:11Z",
   "details": "* SECURITY UPDATE: printf directive injection via OUTPUT_CHARSET in\n     setuid/setgid programs\n     - debian/patches/CVE-2026-136270.patch: add OUTPUT_CHARSET to\n       UNSECURE_ENVVARS in sysdeps/generic/unsecvars.h and read it with\n       __libc_secure_getenv in intl/dcigettext.c\n     - CVE-2026-136270\n   * SECURITY UPDATE: buffer overflow in wcrtomb/wcsrtombs with the CP1255\n     charset (MB_CUR_MAX too small)\n     - debian/patches/CVE-2026-146838.patch: set mb_cur_max to 3 for\n       CP1255 and to 2 for CP1258 in localedata/charmaps\n     - CVE-2026-146838",
   "references": [
     {
@@ -342,6 +342,18 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84243",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86805",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95818",
       "type": "ADVISORY"
     }
   ]

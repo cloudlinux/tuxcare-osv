@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797022474",
-  "summary": "mysql: Fix of 3 CVEs",
+  "summary": "mysql: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -170,7 +170,7 @@
     "CVE-2026-101679"
   ],
   "published": "2026-12-11T20:54:37Z",
-  "modified": "2026-12-15T12:07:14Z",
+  "modified": "2026-12-21T14:44:51Z",
   "details": "- CVE-2026-101796: Check row event bounds and field sizes when a replica\n  unpacks rows and when mysqlbinlog -v prints them (Bug#39784720,\n  Bug#39319907); fix user variable event name handling in mysqlbinlog\n  (Bug#39905157).\n- CVE-2026-101797: Fix mysqldump stack buffer overflows in quote_for_like() and\n  quote_name() on long server-supplied names (Bug#39905165, Bug#39832202).\n- CVE-2026-101679: Validate temporal payload lengths in the libmysql binary row\n  reader to avoid an out-of-bounds read.",
   "references": [
     {
@@ -179,6 +179,18 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101679",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101770",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101771",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101772",
       "type": "ADVISORY"
     },
     {
