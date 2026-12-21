@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797865568",
+  "modified": "2026-12-21T21:32:54Z",
+  "published": "2026-12-21T16:06:08Z",
+  "summary": "TuxCare security update for fast-uri (11 CVEs)",
+  "details": "TuxCare rebuilt fast-uri to address 11 CVEs. Fixed in 2.2.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-110095",
+    "CVE-2026-110306",
+    "CVE-2026-110725",
+    "CVE-2026-16221",
+    "CVE-2026-18446",
+    "CVE-2026-6321",
+    "CVE-2026-6322",
+    "CVE-2026-75931",
+    "CVE-2026-75975",
+    "CVE-2026-84292",
+    "CVE-2026-86472"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "fast-uri",
+        "purl": "pkg:npm/fast-uri"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.2.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.0",
+          "fixed_version": "2.2.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

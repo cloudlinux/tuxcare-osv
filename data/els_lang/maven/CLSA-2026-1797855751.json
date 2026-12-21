@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797855751",
+  "modified": "2026-12-21T21:32:54Z",
+  "published": "2026-12-21T13:22:32Z",
+  "summary": "TuxCare security update for 2 packages (1 CVE)",
+  "details": "TuxCare rebuilt 2 packages to address 1 CVE. Fixed in 2.3.9-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-12603"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.sun.xml.bind:jaxb-impl",
+        "purl": "pkg:maven/com.sun.xml.bind/jaxb-impl"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.9"
+            },
+            {
+              "fixed": "2.3.9-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.9"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.9",
+          "fixed_version": "2.3.9-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.glassfish.jaxb:jaxb-runtime",
+        "purl": "pkg:maven/org.glassfish.jaxb/jaxb-runtime"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.9"
+            },
+            {
+              "fixed": "2.3.9-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.9"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.9",
+          "fixed_version": "2.3.9-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

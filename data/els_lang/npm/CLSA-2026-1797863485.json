@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797863485",
+  "modified": "2026-12-21T21:32:54Z",
+  "published": "2026-12-21T15:31:26Z",
+  "summary": "TuxCare security update for jquery-validation (4 CVEs)",
+  "details": "TuxCare rebuilt jquery-validation to address 4 CVEs. Fixed in 1.19.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-21252",
+    "CVE-2021-43306",
+    "CVE-2022-31147",
+    "CVE-2025-3573"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "jquery-validation",
+        "purl": "pkg:npm/jquery-validation"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.19.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.19.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.19.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.19.1",
+          "fixed_version": "1.19.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
