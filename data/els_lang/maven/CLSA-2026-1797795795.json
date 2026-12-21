@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797795795",
+  "modified": "2026-12-21T09:58:36Z",
+  "published": "2026-12-20T20:43:16Z",
+  "summary": "TuxCare security update for org.apache.xmlgraphics:xmlgraphics-commons (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.xmlgraphics:xmlgraphics-commons to address 1 CVE. Fixed in 2.3-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-11988"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.xmlgraphics:xmlgraphics-commons",
+        "purl": "pkg:maven/org.apache.xmlgraphics/xmlgraphics-commons"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3"
+            },
+            {
+              "fixed": "2.3-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3",
+          "fixed_version": "2.3-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

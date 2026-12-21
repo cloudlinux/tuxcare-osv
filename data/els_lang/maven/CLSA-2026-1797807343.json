@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797807343",
+  "modified": "2026-12-21T09:58:36Z",
+  "published": "2026-12-20T23:55:43Z",
+  "summary": "TuxCare security update for org.jdom:jdom2 (1 CVE)",
+  "details": "TuxCare rebuilt org.jdom:jdom2 to address 1 CVE. Fixed in 2.0.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-33813"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jdom:jdom2",
+        "purl": "pkg:maven/org.jdom/jdom2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.4"
+            },
+            {
+              "fixed": "2.0.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.4",
+          "fixed_version": "2.0.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
