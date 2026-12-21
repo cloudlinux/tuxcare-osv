@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797854872",
+  "summary": "xorg-x11-server: Fix of 5 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xdmx",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xdmx?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xephyr",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xephyr?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xnest",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xnest?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xorg",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xorg?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xvfb",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xvfb?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-Xwayland",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-Xwayland?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-common",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-common?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-devel",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-devel?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "xorg-x11-server-source",
+        "purl": "pkg:rpm/tuxcare/xorg-x11-server-source?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.4-99.el7_9.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-109092",
+    "CVE-2026-109093",
+    "CVE-2026-109903",
+    "CVE-2026-109096",
+    "CVE-2026-109094",
+    "CVE-2026-109091"
+  ],
+  "published": "2026-12-21T12:07:54Z",
+  "modified": "2026-12-21T12:08:49Z",
+  "details": "- CVE-2026-109092: fix integer overflow in XvShmPutImage shared-memory\n  bounds check\n- CVE-2026-109093: fix stack buffer overflow from XTestFakeInput valuator range\n- CVE-2026-109903: reject negative image size in XvQueryImageAttributes\n- CVE-2026-109096: reject negative image size in XvPutImage\n- CVE-2026-109094: fix integer overflow in byte-swapped\n  XResQueryResourceBytes\n- Partial fix for CVE-2026-109091: bound EDID range descriptors in the\n  monitor-set path (upstream d88f0f7fd); the RandR probe path has no\n  upstream fix yet",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1797854872.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109092",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109093",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109094",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109096",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109903",
+      "type": "ADVISORY"
+    }
+  ]
+}
