@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797529057",
-  "summary": "Fix of 13 CVEs",
+  "summary": "php: Fix of 13 CVEs",
   "affected": [
     {
       "package": {
@@ -760,7 +760,7 @@
     "CVE-2026-150630"
   ],
   "published": "2026-12-17T17:37:39Z",
-  "modified": "2026-12-17T17:40:03Z",
+  "modified": "2026-12-18T18:10:53Z",
   "details": "* SECURITY UPDATE: SQL injection with gb18030 in mysqlnd escaping\n     - debian/patches/CVE-2026-151070.patch: fix SQL injection with gb18030 in mysqlnd escaping\n     - CVE-2026-151070\n   * SECURITY UPDATE: unbounded recursion in ext/soap schema attribute ref fix-up\n     - debian/patches/CVE-2026-151055.patch: reject self-referential schema attribute ref fix-up in ext/soap\n     - CVE-2026-151055\n   * SECURITY UPDATE: XSS in FPM status.html\n     - debian/patches/CVE-2026-150387.patch: fix XSS in FPM status.html via innerHTML\n     - CVE-2026-150387\n   * SECURITY UPDATE: Apache ErrorDocument reentry\n     - debian/patches/CVE-2026-151113.patch: defer Apache ErrorDocument reentry\n     - CVE-2026-151113\n   * SECURITY UPDATE: multibyte shell escaping\n     - debian/patches/CVE-2026-128988.patch: fix multibyte shell escaping\n     - CVE-2026-128988\n     - debian/patches/CVE-2026-128988.patch: fix multibyte shell escaping (same patch as CVE-2026-128988)\n     - CVE-2026-150185\n   * SECURITY UPDATE: request temp files left on disk after abnormal request end\n     - debian/patches/CVE-2024-8928.patch: remove request temp files left on disk when the request ends abnormally\n     - CVE-2024-8928\n   * SECURITY UPDATE: unbounded recursion in ext/soap schema group fix-up\n     - debian/patches/CVE-2026-151056.patch: reject self-referential schema group and attributeGroup fix-up\n     - CVE-2026-151056\n   * SECURITY UPDATE: heap over-reads in mysqlnd packet parsers\n     - debian/patches/CVE-2026-151083.patch: fix heap over-reads in mysqlnd packet parsers\n     - CVE-2026-151083\n   * SECURITY UPDATE: Firebird BLOB over-read\n     - debian/patches/CVE-2026-151112.patch: truncate Firebird BLOBs to the bytes actually read\n     - CVE-2026-151112\n   * SECURITY UPDATE: OPcache hash entry race\n     - debian/patches/CVE-2026-150690.patch: make OPcache hash entry publication and indirection atomic\n     - CVE-2026-150690\n   * SECURITY UPDATE: session ID path traversal in files handler\n     - debian/patches/CVE-2026-150728.patch: validate the session ID before building a files handler path\n     - CVE-2026-150728\n   * SECURITY UPDATE: use-after-free after Apache include bailout\n     - debian/patches/CVE-2026-150630.patch: stop the Apache request after an include bailout\n     - CVE-2026-150630",
   "references": [
     {

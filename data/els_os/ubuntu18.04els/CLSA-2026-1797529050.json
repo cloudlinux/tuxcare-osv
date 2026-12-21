@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797529050",
-  "summary": "Fix of 13 CVEs",
+  "summary": "php: Fix of 13 CVEs",
   "affected": [
     {
       "package": {
@@ -780,7 +780,7 @@
     "CVE-2026-150630"
   ],
   "published": "2026-12-17T17:37:33Z",
-  "modified": "2026-12-17T17:39:05Z",
+  "modified": "2026-12-18T18:10:53Z",
   "details": "* SECURITY UPDATE: Infinite recursion in SOAP schema attribute fix-up\n     - debian/patches/CVE-2026-151055.patch: infinite recursion in SOAP schema attribute fix-up\n     - CVE-2026-151055\n   * SECURITY UPDATE: XSS in FPM status.html\n     - debian/patches/CVE-2026-150387.patch: escape FPM status.html output instead of using innerHTML\n     - CVE-2026-150387\n   * SECURITY UPDATE: Multibyte shell argument escaping\n     - debian/patches/CVE-2026-128988.patch: handle multibyte characters correctly in shell argument escaping\n     - CVE-2026-128988\n     - debian/patches/CVE-2026-128988.patch: handle multibyte characters correctly in shell argument escaping\n     - CVE-2026-150185\n   * SECURITY UPDATE: Request temporary files left on disk\n     - debian/patches/CVE-2024-8928.patch: remove request temporary files and uploads\n       when the request ends abnormally or the process is killed on a hard limit\n     - CVE-2024-8928\n   * SECURITY UPDATE: Unbounded recursion in SOAP schema group fix-up\n     - debian/patches/CVE-2026-151056.patch: reject self-referential schema group and attributeGroup fix-up in SOAP\n     - CVE-2026-151056\n   * SECURITY UPDATE: Heap over-reads in mysqlnd packet parsers\n     - debian/patches/CVE-2026-151083.patch: check packet bounds in mysqlnd packet parsers\n     - CVE-2026-151083\n   * SECURITY UPDATE: Firebird BLOB over-read\n     - debian/patches/CVE-2026-151112.patch: truncate Firebird BLOBs to the bytes actually read\n     - CVE-2026-151112\n   * SECURITY UPDATE: Apache ErrorDocument reentry\n     - debian/patches/CVE-2026-151113.patch: defer Apache ErrorDocument reentry\n     - CVE-2026-151113\n   * SECURITY UPDATE: SQL injection with gb18030 in mysqlnd escaping\n     - debian/patches/CVE-2026-151070.patch: fix mysqlnd escaping for the gb18030 charset\n     - CVE-2026-151070\n   * SECURITY UPDATE: OPcache hash entry race\n     - debian/patches/CVE-2026-150690.patch: make OPcache hash entry publication and indirection atomic\n     - CVE-2026-150690\n   * SECURITY UPDATE: Session ID path validation\n     - debian/patches/CVE-2026-150728.patch: validate the session ID before building a files handler path\n     - CVE-2026-150728\n   * SECURITY UPDATE: Apache request continues after include bailout\n     - debian/patches/CVE-2026-150630.patch: stop the Apache request after an include bailout\n     - CVE-2026-150630",
   "references": [
     {
