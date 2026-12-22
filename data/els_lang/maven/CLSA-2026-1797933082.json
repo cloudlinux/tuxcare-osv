@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797933082",
+  "modified": "2026-12-22T17:03:22Z",
+  "published": "2026-12-22T10:51:23Z",
+  "summary": "TuxCare security update for 2 packages (1 CVE)",
+  "details": "TuxCare rebuilt 2 packages to address 1 CVE. Fixed in 8.5.31-tuxcare.7.",
+  "upstream": [
+    "CVE-2022-42252"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat.embed:tomcat-embed-core",
+        "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.31"
+            },
+            {
+              "fixed": "8.5.31-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.5.31",
+        "8.5.31-tuxcare.1",
+        "8.5.31-tuxcare.2",
+        "8.5.31-tuxcare.3",
+        "8.5.31-tuxcare.4",
+        "8.5.31-tuxcare.5",
+        "8.5.31-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.5.31",
+          "fixed_version": "8.5.31-tuxcare.7"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-coyote",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-coyote"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.31"
+            },
+            {
+              "fixed": "8.5.31-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "8.5.31",
+        "8.5.31-tuxcare.1",
+        "8.5.31-tuxcare.2",
+        "8.5.31-tuxcare.3",
+        "8.5.31-tuxcare.4",
+        "8.5.31-tuxcare.5",
+        "8.5.31-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "8.5.31",
+          "fixed_version": "8.5.31-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

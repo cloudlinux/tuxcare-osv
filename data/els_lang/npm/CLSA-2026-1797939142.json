@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797939142",
+  "modified": "2026-12-22T17:03:22Z",
+  "published": "2026-12-22T12:32:23Z",
+  "summary": "TuxCare security update for joi (7 CVEs)",
+  "details": "TuxCare rebuilt joi to address 7 CVEs. Fixed in 17.4.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-118772",
+    "CVE-2026-122131",
+    "CVE-2026-48038",
+    "CVE-2026-84367",
+    "CVE-2026-84368",
+    "CVE-2026-90771",
+    "CVE-2026-92599"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "joi",
+        "purl": "pkg:npm/joi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.4.2-tuxcare.0"
+            },
+            {
+              "fixed": "17.4.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "17.4.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "17.4.2",
+          "fixed_version": "17.4.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
