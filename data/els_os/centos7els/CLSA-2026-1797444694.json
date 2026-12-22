@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797444694",
+  "summary": "libXi: Fix of 4 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "libXi",
+        "purl": "pkg:rpm/tuxcare/libXi?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.9-1.0.1.el7.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:7",
+        "name": "libXi-devel",
+        "purl": "pkg:rpm/tuxcare/libXi-devel?distro=centos-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.9-1.0.1.el7.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-94282"
+  ],
+  "published": "2026-12-16T18:11:36Z",
+  "modified": "2026-12-22T02:08:02Z",
+  "details": "- Fix CVE-2026-94282: out-of-bounds read in XI2 enter, leave and focus\n  event conversion via a button mask longer than the received event\n- Fix an out-of-bounds write in XI 1.x valuator event conversion when the X\n  server reports more valuators than XValuatorStatus holds\n- Copy the whole XI2 key class keycode array instead of a quarter of it, and\n  check the keycode count against the class length",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos7els/CLSA-2026-1797444694.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93544",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93545",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94281",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94282",
+      "type": "ADVISORY"
+    }
+  ]
+}
