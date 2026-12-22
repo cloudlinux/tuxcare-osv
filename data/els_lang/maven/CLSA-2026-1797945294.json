@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797945294",
+  "modified": "2026-12-22T20:54:32Z",
+  "published": "2026-12-22T14:14:55Z",
+  "summary": "TuxCare security update for com.fasterxml.jackson.core:jackson-databind (1 CVE)",
+  "details": "TuxCare rebuilt com.fasterxml.jackson.core:jackson-databind to address 1 CVE. Fixed in 2.3.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2020-36185"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.fasterxml.jackson.core:jackson-databind",
+        "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.1"
+            },
+            {
+              "fixed": "2.3.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.1",
+        "2.3.1-tuxcare.1",
+        "2.3.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.1",
+          "fixed_version": "2.3.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

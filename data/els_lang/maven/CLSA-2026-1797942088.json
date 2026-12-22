@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797942088",
+  "modified": "2026-12-22T20:54:32Z",
+  "published": "2026-12-22T13:21:29Z",
+  "summary": "TuxCare security update for com.squareup.okio:okio (1 CVE)",
+  "details": "TuxCare rebuilt com.squareup.okio:okio to address 1 CVE. Fixed in 1.13.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-3635"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.squareup.okio:okio",
+        "purl": "pkg:maven/com.squareup.okio/okio"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.13.0"
+            },
+            {
+              "fixed": "1.13.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.13.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.13.0",
+          "fixed_version": "1.13.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797950026",
+  "modified": "2026-12-22T20:54:32Z",
+  "published": "2026-12-22T15:33:46Z",
+  "summary": "TuxCare security update for http-proxy-middleware (2 CVEs)",
+  "details": "TuxCare rebuilt http-proxy-middleware to address 2 CVEs. Fixed in 4.2.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-140102",
+    "CVE-2026-140103"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "http-proxy-middleware",
+        "purl": "pkg:npm/http-proxy-middleware"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.2.0-tuxcare.0"
+            },
+            {
+              "fixed": "4.2.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.2.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.2.0",
+          "fixed_version": "4.2.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

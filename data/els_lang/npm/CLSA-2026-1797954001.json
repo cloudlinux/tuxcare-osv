@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797954001",
+  "modified": "2026-12-22T20:54:32Z",
+  "published": "2026-12-22T16:40:02Z",
+  "summary": "TuxCare security update for @intlify/shared (3 CVEs)",
+  "details": "TuxCare rebuilt @intlify/shared to address 3 CVEs. Fixed in 9.14.5-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-144406",
+    "CVE-2026-144407",
+    "CVE-2026-144408"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@intlify/shared",
+        "purl": "pkg:npm/%40intlify/shared"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.14.5-tuxcare.0"
+            },
+            {
+              "fixed": "9.14.5-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.14.5",
+        "9.14.5-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.14.5",
+          "fixed_version": "9.14.5-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
