@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1795175205",
-  "summary": "squid: Fix of CVE-2026-61642",
+  "summary": "squid: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -28,11 +28,15 @@
     "CVE-2026-61642"
   ],
   "published": "2026-11-20T11:46:48Z",
-  "modified": "2026-11-20T11:47:12Z",
+  "modified": "2026-12-22T12:12:45Z",
   "details": "- CVE-2026-61642: Squid accepted the prohibited bare Transfer-Encoding:\n  identity header, enabling HTTP request smuggling via message framing\n  disagreement",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/centos8.5els/CLSA-2026-1795175205.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54574",
       "type": "ADVISORY"
     },
     {

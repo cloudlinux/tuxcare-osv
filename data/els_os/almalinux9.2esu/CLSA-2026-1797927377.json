@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797927377",
+  "summary": "osbuild-composer: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "osbuild-composer",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "76-2.el9_2.2.alma.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "osbuild-composer-core",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-core?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "76-2.el9_2.2.alma.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "osbuild-composer-dnf-json",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-dnf-json?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "76-2.el9_2.2.alma.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "osbuild-composer-tests",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-tests?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "76-2.el9_2.2.alma.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "osbuild-composer-worker",
+        "purl": "pkg:rpm/tuxcare/osbuild-composer-worker?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "76-2.el9_2.2.alma.tuxcare.els20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-65637",
+    "CVE-2026-116591"
+  ],
+  "published": "2026-12-22T08:16:20Z",
+  "modified": "2026-12-22T08:17:01Z",
+  "details": "- CVE-2025-65637: denial of service in vendored logrus writerScanner()\n- CVE-2026-116591: reject wrapped FSE counts and oversized Huffman weight\n  tables in the vendored klauspost/compress zstd decoder",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1797927377.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-65637",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116591",
+      "type": "ADVISORY"
+    }
+  ]
+}
