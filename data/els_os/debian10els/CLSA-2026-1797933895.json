@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797933895",
-  "summary": "Fix of 22 CVEs",
+  "summary": "Fix of 23 CVEs",
   "affected": [
     {
       "package": {
@@ -850,7 +850,7 @@
     "CVE-2026-99794"
   ],
   "published": "2026-12-22T10:04:57Z",
-  "modified": "2026-12-22T10:07:54Z",
+  "modified": "2026-12-23T04:46:42Z",
   "details": "* Bump kernel ABI to 40: ship the ELS kernel as 4.19.0-40-*, distinct from\n     the prior 4.19.0-39.\n   * CVE-2025-40303\n     - btrfs: ensure no dirty metadata is written back for an fs with\n       errors {CVE-2025-40303}\n   * CVE-2026-143490\n     - vhost: reject used ring batches larger than the ring\n       {CVE-2026-143490}\n   * CVE-2026-64378\n     - writeback: fix race between cgroup_writeback_umount() and\n       inode_switch_wbs() {CVE-2026-64378}\n   * CVE-2026-93799\n     - wifi: iwlwifi: mvm: validate sta_id in BA window status notif\n       {CVE-2026-93799}\n   * CVE-2026-98401\n     - net: iptunnel: fix stale transport header during tunnel\n       decapsulation {CVE-2026-98401}\n   * CVE-2026-99218\n     - coredump: hold RCU while releasing parked threads {CVE-2026-99218}\n   * CVE-2026-99224\n     - keys: Protect the type name while describing a key\n       {CVE-2026-99224}\n   * CVE-2026-99236\n     - tracing: Reject incomplete event filter expressions\n       {CVE-2026-99236}\n   * CVE-2026-99272\n     - smb: client: validate the data area in SMB2_read()\n       {CVE-2026-99272}\n   * CVE-2026-99283\n     - netfilter: conntrack: tcp: use UNACK timeout for non-closing RST\n       packets {CVE-2026-99283}\n     - netfilter: conntrack: always lower timeout for non-closing RST\n       packets {CVE-2026-99283}\n   * CVE-2026-99292\n     - smb: client: fix slab-out-of-bounds write in id_mode_to_cifs_acl()\n       {CVE-2026-99292}\n   * CVE-2026-99296\n     - libceph: bound mon_command ack decode to front len\n       {CVE-2026-99296}\n   * CVE-2026-99302\n     - nvmet-rdma: reject short connection requests {CVE-2026-99302}\n   * CVE-2026-99313\n     - HID: logitech-hidpp: fix race condition when accessing stale stack\n       pointer {CVE-2026-99313}\n   * CVE-2026-99317\n     - ALSA: hwdep: Serialize DSP load requests {CVE-2026-99317}\n   * CVE-2026-99379\n     - smb: client: validate SMB1 EA list bounds before parsing\n       {CVE-2026-99379}\n   * CVE-2026-99387\n     - smb: client: bound POSIX lock data area by response length\n       {CVE-2026-99387}\n   * CVE-2026-99429\n     - ocfs2: pin refcount trees before dropping the lookup lock\n       {CVE-2026-99429}\n   * CVE-2026-99454\n     - staging: rtl8723bs: fix protected RX frame validation in decrypt\n       path {CVE-2026-99454}\n   * CVE-2026-99528\n     - SUNRPC: fix netns use-after-free in write_gssp() {CVE-2026-99528}\n   * CVE-2026-99582\n     - sctp: re-point retained control chunks on association migration\n       {CVE-2026-99582}\n   * CVE-2026-99583\n     - sctp: hold shkey across socket migration {CVE-2026-99583}\n   * CVE-2026-99794\n     - Bluetooth: L2CAP: Reject signalling responses in invalid states\n       {CVE-2026-99794}",
   "references": [
     {
@@ -863,6 +863,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143490",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64378",
       "type": "ADVISORY"
     },
     {
