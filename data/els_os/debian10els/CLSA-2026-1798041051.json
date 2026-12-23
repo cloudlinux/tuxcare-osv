@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798041051",
+  "summary": "Fix CVE(s): CVE-2026-115939, CVE-2026-120137",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "sa-compile",
+        "purl": "pkg:deb/tuxcare/sa-compile?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.2-1+deb10u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "spamassassin",
+        "purl": "pkg:deb/tuxcare/spamassassin?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.2-1+deb10u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:10",
+        "name": "spamc",
+        "purl": "pkg:deb/tuxcare/spamc?distro=debian-10"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.2-1+deb10u3+tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-115939",
+    "CVE-2026-120137"
+  ],
+  "published": "2026-12-23T15:50:53Z",
+  "modified": "2026-12-23T15:51:32Z",
+  "details": "* SECURITY UPDATE: excessive scan time from crafted message content\n     - debian/patches/CVE-2026-115939.patch: cap the header fields,\n       rendered text and URIs taken per message (new admin settings\n       body_total_scan_size, rawbody_total_scan_size) in\n       lib/Mail/SpamAssassin.pm and lib/Mail/SpamAssassin/.\n     - CVE-2026-115939\n   * SECURITY UPDATE: excessive scan time from a crafted HTML style\n     - debian/patches/CVE-2026-120137.patch: collapse whitespace in style\n       values in text_style() and trim colour values in linear time in\n       name_to_rgb() in lib/Mail/SpamAssassin/HTML.pm.\n     - CVE-2026-120137",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1798041051.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115939",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120137",
+      "type": "ADVISORY"
+    }
+  ]
+}
