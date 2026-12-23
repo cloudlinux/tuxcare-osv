@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797973148",
+  "modified": "2026-12-23T07:47:05Z",
+  "published": "2026-12-22T21:59:09Z",
+  "summary": "TuxCare security update for nanoid (2 CVEs)",
+  "details": "TuxCare rebuilt nanoid to address 2 CVEs. Fixed in 3.1.20-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-67213",
+    "CVE-2026-67214"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "nanoid",
+        "purl": "pkg:npm/nanoid"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.20-tuxcare.0"
+            },
+            {
+              "fixed": "3.1.20-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.20",
+        "3.1.20-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.20",
+          "fixed_version": "3.1.20-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797991711",
+  "modified": "2026-12-23T07:47:05Z",
+  "published": "2026-12-23T03:08:32Z",
+  "summary": "TuxCare security update for tough-cookie (3 CVEs)",
+  "details": "TuxCare rebuilt tough-cookie to address 3 CVEs. Fixed in 1.1.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2016-1000232",
+    "CVE-2017-15010",
+    "CVE-2023-26136"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "tough-cookie",
+        "purl": "pkg:npm/tough-cookie"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.0",
+          "fixed_version": "1.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

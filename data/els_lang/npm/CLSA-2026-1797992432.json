@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797992432",
+  "modified": "2026-12-23T07:47:05Z",
+  "published": "2026-12-23T03:20:32Z",
+  "summary": "TuxCare security update for showdown (2 CVEs)",
+  "details": "TuxCare rebuilt showdown to address 2 CVEs. Fixed in 1.9.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-59710",
+    "CVE-2026-59711"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "showdown",
+        "purl": "pkg:npm/showdown"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.9.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.9.1",
+        "1.9.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.9.1",
+          "fixed_version": "1.9.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
