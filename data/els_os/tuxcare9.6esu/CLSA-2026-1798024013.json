@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798024013",
+  "summary": "jackson-core: Fix of CVE-2026-142547",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "pki-jackson-core",
+        "purl": "pkg:rpm/tuxcare/pki-jackson-core?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.19.1-1.el9_6.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-142547"
+  ],
+  "published": "2026-12-23T11:06:55Z",
+  "modified": "2026-12-23T11:07:23Z",
+  "details": "- CVE-2026-142547: hash flooding in ByteQuadsCanonicalizer.calcHash()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798024013.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142547",
+      "type": "ADVISORY"
+    }
+  ]
+}

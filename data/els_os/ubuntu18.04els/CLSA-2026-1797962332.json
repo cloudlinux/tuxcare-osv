@@ -88,7 +88,7 @@
     "CVE-2026-154197"
   ],
   "published": "2026-12-22T17:58:54Z",
-  "modified": "2026-12-22T17:59:26Z",
+  "modified": "2026-12-23T08:15:49Z",
   "details": "* SECURITY UPDATE: device-mapper table injection through spaces in the\n     LUKS cipher specification (ELSCVE-313301)\n     - debian/patches/CVE-2026-154197.patch: reject LUKS1 cipher name/mode\n       and LUKS2 segment, integrity and keyslot area encryption strings that\n       contain characters outside the cipher specification set, and check\n       the cipher again before it is written into the dm-crypt table, in\n       lib/libdevmapper.c, lib/luks1/keymanage.c, lib/luks2/*.c and\n       lib/utils_crypt.{c,h}.\n     - CVE-2026-154197",
   "references": [
     {

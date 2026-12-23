@@ -391,7 +391,7 @@
     "CVE-2026-154253"
   ],
   "published": "2026-12-22T13:41:06Z",
-  "modified": "2026-12-22T13:42:39Z",
+  "modified": "2026-12-23T08:10:26Z",
   "details": "* SECURITY UPDATE: denial of service via oversized PDU lengths\n     - debian/patches/CVE-2026-120375.patch: limit the PDU size of the\n       tstream readers, the gensec tstream and the Kerberos client in\n       libcli/util/tstream.c, source4/auth/gensec/gensec_tstream.c,\n       source4/lib/stream/packet.c and their callers.\n     - CVE-2026-120375\n   * SECURITY UPDATE: heap overflow via oversized LDAP PDU length\n     - debian/patches/CVE-2026-135113.patch: check the LDAP packet size\n       before the buffer grows in source4/ldap_server/ldap_server.c and\n       reject oversized packets in source3/lib/util_tsock.c.\n     - CVE-2026-135113\n   * SECURITY UPDATE: double free of LDAP filter elements\n     - debian/patches/CVE-2026-142149.patch: do not free the caller's\n       value in ldap_decode_ndr_GUID() in libcli/ldap/ldap_ndr.c.\n     - CVE-2026-142149\n   * SECURITY UPDATE: buffer overflow in stringprep normalization\n     - debian/patches/CVE-2026-154253.patch: bound the normalization\n       writes and check the allocation sizes in\n       source4/heimdal/lib/wind/stringprep.c and normalize.c.\n     - CVE-2026-154253",
   "references": [
     {
