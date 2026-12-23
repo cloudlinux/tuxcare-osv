@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798025131",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T12:25:32Z",
+  "summary": "TuxCare security update for @humanfs/node (1 CVE)",
+  "details": "TuxCare rebuilt @humanfs/node to address 1 CVE. Fixed in 0.16.6-tuxcare.1.",
+  "upstream": [
+    "GHSA-p498-v437-472g"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@humanfs/node",
+        "purl": "pkg:npm/%40humanfs/node"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.16.6-tuxcare.0"
+            },
+            {
+              "fixed": "0.16.6-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.16.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.16.6",
+          "fixed_version": "0.16.6-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

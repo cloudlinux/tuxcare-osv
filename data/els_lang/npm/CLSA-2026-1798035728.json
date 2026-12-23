@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798035728",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T15:22:08Z",
+  "summary": "TuxCare security update for @opentelemetry/exporter-prometheus (1 CVE)",
+  "details": "TuxCare rebuilt @opentelemetry/exporter-prometheus to address 1 CVE. Fixed in 0.201.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-44902"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@opentelemetry/exporter-prometheus",
+        "purl": "pkg:npm/%40opentelemetry/exporter-prometheus"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.201.1-tuxcare.0"
+            },
+            {
+              "fixed": "0.201.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.201.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.201.1",
+          "fixed_version": "0.201.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

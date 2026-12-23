@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798024059",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T12:07:39Z",
+  "summary": "TuxCare security update for morris.js (1 CVE)",
+  "details": "TuxCare rebuilt morris.js to address 1 CVE. Fixed in 0.5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2017-16022"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "morris.js",
+        "purl": "pkg:npm/morris.js"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.5.0-tuxcare.0"
+            },
+            {
+              "fixed": "0.5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.5.0",
+          "fixed_version": "0.5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

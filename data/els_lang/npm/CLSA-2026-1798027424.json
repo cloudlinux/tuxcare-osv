@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798027424",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T13:03:45Z",
+  "summary": "TuxCare security update for immutable (3 CVEs)",
+  "details": "TuxCare rebuilt immutable to address 3 CVEs. Fixed in 4.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-29063",
+    "CVE-2026-59879",
+    "CVE-2026-59880"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "immutable",
+        "purl": "pkg:npm/immutable"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "4.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.2.2",
+          "fixed_version": "4.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

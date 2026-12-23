@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798045178",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T13:54:38Z",
+  "summary": "TuxCare security update for io.micrometer:micrometer-core (3 CVEs)",
+  "details": "TuxCare rebuilt io.micrometer:micrometer-core to address 3 CVEs. Fixed in 1.14.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-40984",
+    "CVE-2026-59295",
+    "CVE-2026-59296"
+  ],
+  "related": [
+    "CLSA-2026-1798022361",
+    "CLSA-2026-1798030477"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.micrometer:micrometer-core",
+        "purl": "pkg:maven/io.micrometer/micrometer-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.14.7"
+            },
+            {
+              "fixed": "1.14.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.14.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.14.7",
+          "fixed_version": "1.14.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

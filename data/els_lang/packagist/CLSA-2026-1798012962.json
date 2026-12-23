@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798012962",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T09:02:43Z",
+  "summary": "TuxCare security update for laravel/framework (3 CVEs)",
+  "details": "TuxCare rebuilt laravel/framework to address 3 CVEs. Fixed in 9.52.21-p6+tuxcare.",
+  "upstream": [
+    "CVE-2026-142625",
+    "CVE-2026-142645",
+    "CVE-2026-142647"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "laravel/framework",
+        "purl": "pkg:composer/laravel/framework"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.52.21"
+            },
+            {
+              "fixed": "9.52.21-p6+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.52.21",
+        "9.52.21-p1+tuxcare",
+        "9.52.21-p2+tuxcare",
+        "9.52.21-p3+tuxcare",
+        "9.52.21-p4+tuxcare",
+        "9.52.21-p5+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.52.21",
+          "fixed_version": "9.52.21-p6+tuxcare"
+        }
+      }
+    }
+  ]
+}

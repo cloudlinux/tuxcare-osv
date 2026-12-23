@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798016208",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T09:56:49Z",
+  "summary": "TuxCare security update for symfony/http-foundation (4 CVEs)",
+  "details": "TuxCare rebuilt symfony/http-foundation to address 4 CVEs. Fixed in v5.4.48-p1+tuxcare.",
+  "upstream": [
+    "CVE-2026-108082",
+    "CVE-2026-149603",
+    "CVE-2026-150267",
+    "CVE-2026-151222"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "symfony/http-foundation",
+        "purl": "pkg:composer/symfony/http-foundation"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "v5.4.48"
+            },
+            {
+              "fixed": "v5.4.48-p1+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "v5.4.48"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "v5.4.48",
+          "fixed_version": "v5.4.48-p1+tuxcare"
+        }
+      }
+    }
+  ]
+}

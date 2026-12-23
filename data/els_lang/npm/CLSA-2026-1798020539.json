@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798020539",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T11:09:00Z",
+  "summary": "TuxCare security update for loader-utils (3 CVEs)",
+  "details": "TuxCare rebuilt loader-utils to address 3 CVEs. Fixed in 2.0.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-37599",
+    "CVE-2022-37601",
+    "CVE-2022-37603"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "loader-utils",
+        "purl": "pkg:npm/loader-utils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.0.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.0.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.0.2",
+          "fixed_version": "2.0.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

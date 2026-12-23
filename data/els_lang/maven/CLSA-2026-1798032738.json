@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798032738",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T14:32:19Z",
+  "summary": "TuxCare security update for org.yaml:snakeyaml (2 CVEs)",
+  "details": "TuxCare rebuilt org.yaml:snakeyaml to address 2 CVEs. Fixed in 1.16-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-25857",
+    "CVE-2022-38752"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.yaml:snakeyaml",
+        "purl": "pkg:maven/org.yaml/snakeyaml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.16"
+            },
+            {
+              "fixed": "1.16-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.16"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.16",
+          "fixed_version": "1.16-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798022062",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T11:34:23Z",
+  "summary": "TuxCare security update for http-proxy (1 CVE)",
+  "details": "TuxCare rebuilt http-proxy to address 1 CVE. Fixed in 1.18.0-tuxcare.1.",
+  "upstream": [
+    "GHSA-6x33-pw7p-hmpq"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "http-proxy",
+        "purl": "pkg:npm/http-proxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.18.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.18.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.18.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.18.0",
+          "fixed_version": "1.18.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

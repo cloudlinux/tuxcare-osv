@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798027081",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T12:58:02Z",
+  "summary": "TuxCare security update for extend (1 CVE)",
+  "details": "TuxCare rebuilt extend to address 1 CVE. Fixed in 3.0.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2018-16492"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "extend",
+        "purl": "pkg:npm/extend"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.1-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.1",
+          "fixed_version": "3.0.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

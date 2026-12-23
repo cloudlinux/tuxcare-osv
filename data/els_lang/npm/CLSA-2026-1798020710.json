@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798020710",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T11:11:51Z",
+  "summary": "TuxCare security update for eventsource (1 CVE)",
+  "details": "TuxCare rebuilt eventsource to address 1 CVE. Fixed in 1.0.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-1650"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "eventsource",
+        "purl": "pkg:npm/eventsource"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.7-tuxcare.0"
+            },
+            {
+              "fixed": "1.0.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.0.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.0.7",
+          "fixed_version": "1.0.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

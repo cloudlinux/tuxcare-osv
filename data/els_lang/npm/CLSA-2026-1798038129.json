@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798038129",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T16:02:10Z",
+  "summary": "TuxCare security update for min-document (1 CVE)",
+  "details": "TuxCare rebuilt min-document to address 1 CVE. Fixed in 2.19.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-57352"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "min-document",
+        "purl": "pkg:npm/min-document"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.19.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.19.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.19.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.19.0",
+          "fixed_version": "2.19.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

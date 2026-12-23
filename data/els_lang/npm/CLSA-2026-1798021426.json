@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798021426",
+  "modified": "2026-12-23T20:22:09Z",
+  "published": "2026-12-23T11:23:46Z",
+  "summary": "TuxCare security update for color-string (1 CVE)",
+  "details": "TuxCare rebuilt color-string to address 1 CVE. Fixed in 1.5.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-29060"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "color-string",
+        "purl": "pkg:npm/color-string"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.5.4-tuxcare.0"
+            },
+            {
+              "fixed": "1.5.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.5.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.5.4",
+          "fixed_version": "1.5.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
