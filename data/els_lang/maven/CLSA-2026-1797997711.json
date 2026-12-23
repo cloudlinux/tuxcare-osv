@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797997711",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T04:48:32Z",
+  "summary": "TuxCare security update for org.apache.poi:poi (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.poi:poi to address 1 CVE. Fixed in 3.2-FINAL-tuxcare.2.",
+  "upstream": [
+    "CVE-2014-9527"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.poi:poi",
+        "purl": "pkg:maven/org.apache.poi/poi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2-FINAL"
+            },
+            {
+              "fixed": "3.2-FINAL-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2-FINAL",
+        "3.2-FINAL-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2-FINAL",
+          "fixed_version": "3.2-FINAL-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

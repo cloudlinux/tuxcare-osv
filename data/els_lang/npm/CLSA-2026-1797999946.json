@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797999946",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T05:25:47Z",
+  "summary": "TuxCare security update for markdown-it (2 CVEs)",
+  "details": "TuxCare rebuilt markdown-it to address 2 CVEs. Fixed in 6.0.4-tuxcare.3.",
+  "upstream": [
+    "CVE-2022-21670",
+    "CVE-2026-48988"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "markdown-it",
+        "purl": "pkg:npm/markdown-it"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.4-tuxcare.0"
+            },
+            {
+              "fixed": "6.0.4-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.4",
+        "6.0.4-tuxcare.1",
+        "6.0.4-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.4",
+          "fixed_version": "6.0.4-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

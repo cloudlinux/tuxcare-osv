@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798002862",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T06:14:23Z",
+  "summary": "TuxCare security update for jws (1 CVE)",
+  "details": "TuxCare rebuilt jws to address 1 CVE. Fixed in 3.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-65945"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "jws",
+        "purl": "pkg:npm/jws"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "3.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.2",
+          "fixed_version": "3.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798014226",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T09:23:48Z",
+  "summary": "TuxCare security update for browserslist (2 CVEs)",
+  "details": "TuxCare rebuilt browserslist to address 2 CVEs. Fixed in 4.22.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-73088",
+    "CVE-2026-73089"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "browserslist",
+        "purl": "pkg:npm/browserslist"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.22.1-tuxcare.0"
+            },
+            {
+              "fixed": "4.22.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.22.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.22.1",
+          "fixed_version": "4.22.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

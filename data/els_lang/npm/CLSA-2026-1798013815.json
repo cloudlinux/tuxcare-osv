@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798013815",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T09:16:56Z",
+  "summary": "TuxCare security update for ssri (1 CVE)",
+  "details": "TuxCare rebuilt ssri to address 1 CVE. Fixed in 6.0.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-27290"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ssri",
+        "purl": "pkg:npm/ssri"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.1-tuxcare.0"
+            },
+            {
+              "fixed": "6.0.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.1",
+          "fixed_version": "6.0.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797995251",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T02:50:38Z",
+  "summary": "TuxCare security update for org.apache.kafka:connect (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.kafka:connect to address 1 CVE. Fixed in 3.2.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-25194"
+  ],
+  "related": [
+    "CLSA-2026-1797988012",
+    "CLSA-2026-1797988807",
+    "CLSA-2026-1797990638",
+    "CLSA-2026-1797997800"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.kafka:connect",
+        "purl": "pkg:maven/org.apache.kafka/connect"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.0"
+            },
+            {
+              "fixed": "3.2.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.0",
+          "fixed_version": "3.2.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

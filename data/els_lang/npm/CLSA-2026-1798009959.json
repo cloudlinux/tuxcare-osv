@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798009959",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T08:12:40Z",
+  "summary": "TuxCare security update for http-cache-semantics (2 CVEs)",
+  "details": "TuxCare rebuilt http-cache-semantics to address 2 CVEs. Fixed in 4.1.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-25881",
+    "CVE-2026-93750"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "http-cache-semantics",
+        "purl": "pkg:npm/http-cache-semantics"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "4.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.0",
+          "fixed_version": "4.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

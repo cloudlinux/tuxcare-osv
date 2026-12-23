@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798006581",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T07:16:22Z",
+  "summary": "TuxCare security update for object-path (3 CVEs)",
+  "details": "TuxCare rebuilt object-path to address 3 CVEs. Fixed in 0.9.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-15256",
+    "CVE-2021-23434",
+    "CVE-2021-3805"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "object-path",
+        "purl": "pkg:npm/object-path"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.2-tuxcare.0"
+            },
+            {
+              "fixed": "0.9.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.9.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.9.2",
+          "fixed_version": "0.9.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

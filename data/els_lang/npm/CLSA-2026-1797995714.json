@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797995714",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T04:15:15Z",
+  "summary": "TuxCare security update for effect (1 CVE)",
+  "details": "TuxCare rebuilt effect to address 1 CVE. Fixed in 3.21.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-121707"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "effect",
+        "purl": "pkg:npm/effect"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.21.0-tuxcare.0"
+            },
+            {
+              "fixed": "3.21.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.21.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.21.0",
+          "fixed_version": "3.21.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

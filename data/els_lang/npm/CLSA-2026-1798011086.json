@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798011086",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T08:31:26Z",
+  "summary": "TuxCare security update for body-parser (2 CVEs)",
+  "details": "TuxCare rebuilt body-parser to address 2 CVEs. Fixed in 2.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-111181",
+    "CVE-2026-12590"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "body-parser",
+        "purl": "pkg:npm/body-parser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.2",
+          "fixed_version": "2.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

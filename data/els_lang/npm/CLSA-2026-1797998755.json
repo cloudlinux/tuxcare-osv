@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1797998755",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T05:05:56Z",
+  "summary": "TuxCare security update for css-what (3 CVEs)",
+  "details": "TuxCare rebuilt css-what to address 3 CVEs. Fixed in 5.1.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-141399",
+    "CVE-2026-141400",
+    "CVE-2026-141401"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "css-what",
+        "purl": "pkg:npm/css-what"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "5.1.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.1.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.1.0",
+          "fixed_version": "5.1.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

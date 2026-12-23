@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798003227",
+  "modified": "2026-12-23T15:42:09Z",
+  "published": "2026-12-23T06:20:28Z",
+  "summary": "TuxCare security update for @braintree/sanitize-url (1 CVE)",
+  "details": "TuxCare rebuilt @braintree/sanitize-url to address 1 CVE. Fixed in 5.0.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-48345"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@braintree/sanitize-url",
+        "purl": "pkg:npm/%40braintree/sanitize-url"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.2-tuxcare.0"
+            },
+            {
+              "fixed": "5.0.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.0.2",
+        "5.0.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.0.2",
+          "fixed_version": "5.0.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
