@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798109989",
+  "summary": "cpio: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "cpio",
+        "purl": "pkg:rpm/tuxcare/cpio?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.13-16.el9.tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-126820",
+    "CVE-2026-126831"
+  ],
+  "published": "2026-12-24T10:59:51Z",
+  "modified": "2026-12-24T11:00:17Z",
+  "details": "- CVE-2026-126820: out-of-bounds read while parsing numeric header fields\n- CVE-2026-126831: stack buffer overflow when writing ustar user and group\n  names of 32 characters and more; such names are now left out of the header,\n  and unterminated names in an archive are ignored",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798109989.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126820",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126831",
+      "type": "ADVISORY"
+    }
+  ]
+}

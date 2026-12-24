@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798108060",
+  "summary": "krb5: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-devel",
+        "purl": "pkg:rpm/tuxcare/krb5-devel?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-libs",
+        "purl": "pkg:rpm/tuxcare/krb5-libs?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-pkinit",
+        "purl": "pkg:rpm/tuxcare/krb5-pkinit?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-server",
+        "purl": "pkg:rpm/tuxcare/krb5-server?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-server-ldap",
+        "purl": "pkg:rpm/tuxcare/krb5-server-ldap?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-tests",
+        "purl": "pkg:rpm/tuxcare/krb5-tests?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "krb5-workstation",
+        "purl": "pkg:rpm/tuxcare/krb5-workstation?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "libkadm5",
+        "purl": "pkg:rpm/tuxcare/libkadm5?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-8.el9_6.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-131917",
+    "CVE-2026-155441",
+    "CVE-2026-144716",
+    "CVE-2026-144713"
+  ],
+  "published": "2026-12-24T10:27:43Z",
+  "modified": "2026-12-24T10:28:34Z",
+  "details": "- CVE-2026-131917: kpasswd: do not reply to requests without a valid AP-REQ and KRB-PRIV (upstream fix, unchanged)\n- CVE-2026-155441: kadmind: avoid an invalid free in the kpasswd server (regression of the CVE-2026-131917 fix in 1.22.4, MIT fix)\n- CVE-2026-144716: kadmind: check the full service name and realm when matching kiprop clients\n- CVE-2026-144713 follow-up: auth_to_local: apply the zero byte check to the first component of name/REALM@REALM principals too",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798108060.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131917",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144716",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798110759",
+  "summary": "webkit2gtk3: Fix of 3 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "webkit2gtk3",
+        "purl": "pkg:rpm/tuxcare/webkit2gtk3?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.3-1.el9_8.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "webkit2gtk3-devel",
+        "purl": "pkg:rpm/tuxcare/webkit2gtk3-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.3-1.el9_8.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "webkit2gtk3-jsc",
+        "purl": "pkg:rpm/tuxcare/webkit2gtk3-jsc?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.3-1.el9_8.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "webkit2gtk3-jsc-devel",
+        "purl": "pkg:rpm/tuxcare/webkit2gtk3-jsc-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.54.3-1.el9_8.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-112702",
+    "CVE-2026-113949",
+    "CVE-2026-146739"
+  ],
+  "published": "2026-12-24T11:12:41Z",
+  "modified": "2026-12-24T11:13:14Z",
+  "details": "- CVE-2026-112702: type confusion on stream builtin results in WebCore\n- CVE-2026-113949: streams builtins exposed internal objects to script\n- CVE-2026-146739: UXSS via a dropped javascript: URL in DragController",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798110759.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112702",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113949",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146739",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1798051767",
-  "summary": "Fix CVE(s): CVE-2026-86414, CVE-2026-92389",
+  "summary": "Fix CVE(s): CVE-2026-86414, CVE-2026-87864, CVE-2026-92389",
   "affected": [
     {
       "package": {
@@ -166,10 +166,11 @@
   ],
   "upstream": [
     "CVE-2026-86414",
+    "CVE-2026-87864",
     "CVE-2026-92389"
   ],
   "published": "2026-12-23T18:49:30Z",
-  "modified": "2026-12-23T18:50:21Z",
+  "modified": "2026-12-24T11:46:26Z",
   "details": "* SECURITY UPDATE: TFTP direction confusion in tftp_send_first()\n     - debian/patches/CVE-2026-92389.patch: verify the transfer direction\n       in lib/tftp.c.\n     - CVE-2026-92389",
   "references": [
     {
@@ -178,6 +179,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86414",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87864",
       "type": "ADVISORY"
     },
     {

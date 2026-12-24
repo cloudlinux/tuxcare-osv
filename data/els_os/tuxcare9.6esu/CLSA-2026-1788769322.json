@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1788769322",
-  "summary": "python3.9: Fix of CVE-2026-11940",
+  "summary": "python3.9: Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -167,8 +167,8 @@
   "upstream": [
     "CVE-2026-11940"
   ],
-  "published": "2026-09-07T08:22:13Z",
-  "modified": "2026-12-02T02:22:07Z",
+  "published": "2026-09-07T08:22:05Z",
+  "modified": "2026-12-24T10:54:42Z",
   "details": "- CVE-2026-11940: validate the hardlink-extraction fallback target against the\n  name the link is recreated at in tarfile's makelink_with_filter(), so a\n  crafted archive can no longer smuggle a symlink stored at a deeper name out\n  of the destination directory, and route the extraction filter through\n  TarFile.extract() so single-member extraction is covered by that check and\n  not only extractall()",
   "references": [
     {
@@ -177,6 +177,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11940",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4360",
       "type": "ADVISORY"
     }
   ]

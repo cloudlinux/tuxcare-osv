@@ -169,7 +169,7 @@
     "CVE-2026-137918"
   ],
   "published": "2026-12-23T05:26:37Z",
-  "modified": "2026-12-23T05:27:19Z",
+  "modified": "2026-12-24T08:05:54Z",
   "details": "- CVE-2026-135902: when a RequestFilterValve with invalidAuthenticationWhenDeny\n  lets a denied request through to be authenticated, force pre-emptive\n  authentication for it and deny the request if the authenticator, or the\n  JASPIC module, cannot authenticate it, so a denied client can no longer\n  reach a resource without a security constraint by sending no or a foreign\n  Authorization header (upstream tomcat 9.0.125 and a 9.0.x follow-up)\n- CVE-2026-137918: remove an HTTP/2 stream that is reset or closed while it\n  waits for an execution slot from the queue of streams waiting to be\n  processed, and keep counting a reset stream that still has queued work\n  towards maxConcurrentStreams, so reset streams can no longer pile up in the\n  queue without limit (upstream tomcat 9.0.125)",
   "references": [
     {
