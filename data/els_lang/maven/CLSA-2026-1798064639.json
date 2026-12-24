@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798064639",
+  "modified": "2026-12-24T10:00:14Z",
+  "published": "2026-12-23T23:24:00Z",
+  "summary": "TuxCare security update for org.wildfly.security:wildfly-elytron (2 CVEs)",
+  "details": "TuxCare rebuilt org.wildfly.security:wildfly-elytron to address 2 CVEs. Fixed in 1.10.3.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-3642",
+    "CVE-2022-3143"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.wildfly.security:wildfly-elytron",
+        "purl": "pkg:maven/org.wildfly.security/wildfly-elytron"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.10.3.Final"
+            },
+            {
+              "fixed": "1.10.3.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.10.3.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.10.3.Final",
+          "fixed_version": "1.10.3.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
