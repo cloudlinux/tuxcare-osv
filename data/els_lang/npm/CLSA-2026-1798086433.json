@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798086433",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T05:27:14Z",
+  "summary": "TuxCare security update for semver (1 CVE)",
+  "details": "TuxCare rebuilt semver to address 1 CVE. Fixed in 7.6.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-137201"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "semver",
+        "purl": "pkg:npm/semver"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.2-tuxcare.0"
+            },
+            {
+              "fixed": "7.6.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.6.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.6.2",
+          "fixed_version": "7.6.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

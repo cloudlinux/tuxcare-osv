@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798076886",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T02:48:07Z",
+  "summary": "TuxCare security update for picomatch (3 CVEs)",
+  "details": "TuxCare rebuilt picomatch to address 3 CVEs. Fixed in 2.2.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-138148",
+    "CVE-2026-33671",
+    "CVE-2026-33672"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "picomatch",
+        "purl": "pkg:npm/picomatch"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.1-tuxcare.0"
+            },
+            {
+              "fixed": "2.2.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.1",
+          "fixed_version": "2.2.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

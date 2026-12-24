@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798083050",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T04:30:51Z",
+  "summary": "TuxCare security update for nuxt (6 CVEs)",
+  "details": "TuxCare rebuilt nuxt to address 6 CVEs. Fixed in 4.5.2-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-114130",
+    "CVE-2026-114132",
+    "CVE-2026-114133",
+    "CVE-2026-128071",
+    "CVE-2026-128075",
+    "CVE-2026-147610"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "nuxt",
+        "purl": "pkg:npm/nuxt"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5.2-tuxcare.0"
+            },
+            {
+              "fixed": "4.5.2-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.5.2",
+        "4.5.2-tuxcare.1",
+        "4.5.2-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.5.2",
+          "fixed_version": "4.5.2-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

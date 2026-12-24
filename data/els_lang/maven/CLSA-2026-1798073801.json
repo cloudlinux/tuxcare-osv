@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798073801",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T01:56:41Z",
+  "summary": "TuxCare security update for org.json:json (2 CVEs)",
+  "details": "TuxCare rebuilt org.json:json to address 2 CVEs. Fixed in 20201115-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-45688",
+    "CVE-2023-5072"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.json:json",
+        "purl": "pkg:maven/org.json/json"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "20201115"
+            },
+            {
+              "fixed": "20201115-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "20201115"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "20201115",
+          "fixed_version": "20201115-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

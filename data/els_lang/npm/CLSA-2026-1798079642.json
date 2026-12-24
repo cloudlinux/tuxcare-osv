@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798079642",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T03:34:03Z",
+  "summary": "TuxCare security update for @remix-run/server-runtime (1 CVE)",
+  "details": "TuxCare rebuilt @remix-run/server-runtime to address 1 CVE. Fixed in 2.17.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-22030"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@remix-run/server-runtime",
+        "purl": "pkg:npm/%40remix-run/server-runtime"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.17.5-tuxcare.0"
+            },
+            {
+              "fixed": "2.17.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.17.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.17.5",
+          "fixed_version": "2.17.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

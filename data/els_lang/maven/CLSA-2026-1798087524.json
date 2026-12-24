@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798087524",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T05:45:24Z",
+  "summary": "TuxCare security update for org.jboss.xnio:xnio-all (1 CVE)",
+  "details": "TuxCare rebuilt org.jboss.xnio:xnio-all to address 1 CVE. Fixed in 3.8.6.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-0084"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jboss.xnio:xnio-all",
+        "purl": "pkg:maven/org.jboss.xnio/xnio-all"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.8.6.Final"
+            },
+            {
+              "fixed": "3.8.6.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.8.6.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.8.6.Final",
+          "fixed_version": "3.8.6.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

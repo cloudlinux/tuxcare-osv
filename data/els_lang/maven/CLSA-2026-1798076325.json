@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798076325",
+  "modified": "2026-12-24T23:32:51Z",
+  "published": "2026-12-24T02:38:46Z",
+  "summary": "TuxCare security update for org.json:json (1 CVE)",
+  "details": "TuxCare rebuilt org.json:json to address 1 CVE. Fixed in 20220320-tuxcare.1.",
+  "upstream": [
+    "CVE-2022-45688"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.json:json",
+        "purl": "pkg:maven/org.json/json"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "20220320"
+            },
+            {
+              "fixed": "20220320-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "20220320"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "20220320",
+          "fixed_version": "20220320-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
