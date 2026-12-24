@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798125292",
+  "summary": "Fix CVE(s): CVE-2026-137115",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libservlet3.0-java",
+        "purl": "pkg:deb/tuxcare/libservlet3.0-java?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libservlet3.0-java-doc",
+        "purl": "pkg:deb/tuxcare/libservlet3.0-java-doc?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "libtomcat7-java",
+        "purl": "pkg:deb/tuxcare/libtomcat7-java?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7",
+        "purl": "pkg:deb/tuxcare/tomcat7?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7-admin",
+        "purl": "pkg:deb/tuxcare/tomcat7-admin?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7-common",
+        "purl": "pkg:deb/tuxcare/tomcat7-common?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7-docs",
+        "purl": "pkg:deb/tuxcare/tomcat7-docs?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7-examples",
+        "purl": "pkg:deb/tuxcare/tomcat7-examples?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:16.04",
+        "name": "tomcat7-user",
+        "purl": "pkg:deb/tuxcare/tomcat7-user?distro=ubuntu-16.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.68-1ubuntu0.4+tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-137115"
+  ],
+  "published": "2026-12-24T15:14:54Z",
+  "modified": "2026-12-24T15:15:21Z",
+  "details": "* SECURITY UPDATE: denial of service via AsyncContext.dispatch() that fails\n     on a non-container thread\n     - debian/patches/CVE-2026-137115.patch: complete the request if the\n       dispatch fails, handle an exception during async processing as an error\n       and delay complete() and dispatch() of a non-container thread without\n       blocking it in\n       java/org/apache/catalina/connector/CoyoteAdapter.java,\n       java/org/apache/catalina/core/AsyncContextImpl.java,\n       java/org/apache/catalina/security/SecurityClassLoad.java,\n       java/org/apache/coyote/AsyncStateMachine.java,\n       java/org/apache/coyote/Request.java\n     - CVE-2026-137115",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1798125292.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137115",
+      "type": "ADVISORY"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1796906297",
-  "summary": "httpd: Fix of 2 CVEs",
+  "summary": "httpd: Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -196,7 +196,7 @@
     "CVE-2026-140065"
   ],
   "published": "2026-12-10T12:38:19Z",
-  "modified": "2026-12-10T12:39:07Z",
+  "modified": "2026-12-24T15:11:38Z",
   "details": "- CVE-2026-137827: copy address objects for HTTP/2 secondary connections and\n  mod_remoteip PROXY protocol clients into the proper pools\n- CVE-2026-121991: mod_ssl: link the request to the SSL only while its access\n  checks run and refuse client certificates sent outside the handshake or\n  access checks\n- CVE-2026-130807: mod_ssl: defer freeing the SSL object to the connection pool\n  cleanup so HTTP/2 worker threads do not use freed memory\n- CVE-2026-128881: mod_authn_socache: take the cache mutex when retrieving\n  entries\n- CVE-2026-136280: mpm_event: serialize removal from the deferred lingering\n  close chain\n- CVE-2026-130902: htcacheclean: add the -u option to run as a specified user\n  and drop privileges\n- CVE-2026-135118: mod_ldap: only use a cached DN comparison entry if its DN\n  matches\n- CVE-2026-106165: mod_ssl: do not use the master connection's SSL object from\n  an HTTP/2 worker thread\n- CVE-2026-140065: mod_ssl: apply a per-directory SSLVerifyDepth to every\n  request",
   "references": [
     {
@@ -209,6 +209,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137827",
       "type": "ADVISORY"
     }
   ]

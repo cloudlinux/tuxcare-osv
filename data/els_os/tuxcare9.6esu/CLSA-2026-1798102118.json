@@ -309,7 +309,7 @@
     "CVE-2026-53613"
   ],
   "published": "2026-12-24T08:48:40Z",
-  "modified": "2026-12-24T08:49:54Z",
+  "modified": "2026-12-24T16:16:01Z",
   "details": "- CVE-2026-53615: libblkid: fix missing bounds checks in the parser of DOS\n  extended partitions, where a 32-bit overflow let a crafted disk image\n  register partitions at arbitrary sectors; data partitions and links outside\n  of the extended partition are ignored\n- CVE-2026-53613: libmount: fix TOCTOU on the mount point of a non-root mount\n  from fstab that allowed the user to redirect the mount to any directory by\n  swapping a path component for a symlink; the mount point is opened without\n  following symlinks and mount(2) gets this file descriptor\n  For non-root users a symlink in the mount point path of an fstab entry is\n  refused now, and so is an entry that needs more than one mount(2) call, as\n  bind with the flags of the user option or a propagation flag",
   "references": [
     {

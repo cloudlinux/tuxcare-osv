@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798134340",
+  "summary": "cockpit-files: Fix of CVE-2026-91205",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "cockpit-files",
+        "purl": "pkg:rpm/tuxcare/cockpit-files?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "16-1.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-91205"
+  ],
+  "published": "2026-12-24T17:45:42Z",
+  "modified": "2026-12-24T17:46:03Z",
+  "details": "- CVE-2026-91205: symlink race in chown of create_directory()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798134340.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91205",
+      "type": "ADVISORY"
+    }
+  ]
+}

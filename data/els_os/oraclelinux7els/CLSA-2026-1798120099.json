@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798120099",
+  "summary": "Update of ninja-build",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "ninja-build",
+        "purl": "pkg:rpm/tuxcare/ninja-build?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.2-3.el7.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-24T13:48:20Z",
+  "modified": "2026-12-24T13:48:31Z",
+  "details": "- Build for CentOS 7, CloudLinux 7, RHEL 7 and Oracle Linux 7 ELS on\n  x86_64, i686 and aarch64 (ELS-3532): on i686, where EPEL 7 is gone,\n  build in bootstrap mode (no tests and no manual; the lexer sources ship\n  pre-generated, so re2c is not needed)\n- Define _rpmmacrodir and rpmmacrodir when epel-rpm-macros is not installed",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1798120099.html",
+      "type": "ADVISORY"
+    }
+  ]
+}
