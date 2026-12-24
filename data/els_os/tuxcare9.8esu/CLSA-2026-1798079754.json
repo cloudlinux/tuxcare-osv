@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798079754",
+  "summary": "libgphoto2: Fix of 2 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "libgphoto2",
+        "purl": "pkg:rpm/tuxcare/libgphoto2?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.27-3.el9.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "libgphoto2-devel",
+        "purl": "pkg:rpm/tuxcare/libgphoto2-devel?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.27-3.el9.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-120452",
+    "CVE-2026-120451"
+  ],
+  "published": "2026-12-24T02:35:56Z",
+  "modified": "2026-12-24T02:36:32Z",
+  "details": "- CVE-2026-120452: heap out-of-bounds access in jl2005bcd_decompress()\n- CVE-2026-120451: stack and heap buffer overflow in jl2005c_init()",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798079754.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120451",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120452",
+      "type": "ADVISORY"
+    }
+  ]
+}

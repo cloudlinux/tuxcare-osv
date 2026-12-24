@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798080644",
+  "summary": "tomcat: Fix of 6 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat",
+        "purl": "pkg:rpm/tuxcare/tomcat?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-admin-webapps",
+        "purl": "pkg:rpm/tuxcare/tomcat-admin-webapps?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-docs-webapp",
+        "purl": "pkg:rpm/tuxcare/tomcat-docs-webapp?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-el-2.2-api",
+        "purl": "pkg:rpm/tuxcare/tomcat-el-2.2-api?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-javadoc",
+        "purl": "pkg:rpm/tuxcare/tomcat-javadoc?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-jsp-2.2-api",
+        "purl": "pkg:rpm/tuxcare/tomcat-jsp-2.2-api?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-jsvc",
+        "purl": "pkg:rpm/tuxcare/tomcat-jsvc?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-lib",
+        "purl": "pkg:rpm/tuxcare/tomcat-lib?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-servlet-3.0-api",
+        "purl": "pkg:rpm/tuxcare/tomcat-servlet-3.0-api?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tomcat-webapps",
+        "purl": "pkg:rpm/tuxcare/tomcat-webapps?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0.76-16.el7_9.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-24733",
+    "CVE-2026-116600",
+    "CVE-2026-118436",
+    "CVE-2026-121649",
+    "CVE-2026-135329",
+    "CVE-2026-136450"
+  ],
+  "published": "2026-12-24T02:50:46Z",
+  "modified": "2026-12-24T02:51:38Z",
+  "details": "- CVE-2026-24733: reject HTTP/0.9 requests that use a method other than GET\n- CVE-2026-116600: clean up WebSocket sessions and encoders when opening a connection fails\n- CVE-2026-118436: always close the standard input of CGI scripts\n- CVE-2026-121649: keep the Cache-Control directives set before ExpiresFilter\n- CVE-2026-135329: close the AJP connection after an error so an unread request body is not processed as a new request\n- CVE-2026-136450: do not copy WEB-INF and META-INF with WebDAV COPY",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1798080644.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116600",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118436",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121649",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135329",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136450",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24733",
+      "type": "ADVISORY"
+    }
+  ]
+}

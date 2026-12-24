@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798076830",
+  "summary": "Fix of 5 CVEs",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libnode-dev",
+        "purl": "pkg:deb/tuxcare/libnode-dev?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.22.12~dfsg-1~deb11u8+tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "libnode72",
+        "purl": "pkg:deb/tuxcare/libnode72?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.22.12~dfsg-1~deb11u8+tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "nodejs",
+        "purl": "pkg:deb/tuxcare/nodejs?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.22.12~dfsg-1~deb11u8+tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Debian:11",
+        "name": "nodejs-doc",
+        "purl": "pkg:deb/tuxcare/nodejs-doc?distro=debian-11"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.22.12~dfsg-1~deb11u8+tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2023-32002",
+    "CVE-2023-32006",
+    "CVE-2023-30581",
+    "CVE-2023-23918",
+    "CVE-2025-59466",
+    "CVE-2026-105483"
+  ],
+  "published": "2026-12-24T01:47:12Z",
+  "modified": "2026-12-24T01:48:01Z",
+  "details": "* SECURITY UPDATE: policy: handle Module.constructor and main.extensions bypass\n     - debian/patches/CVE-2023-32002.patch: policy: handle Module.constructor and main.extensions bypass\n     - CVE-2023-32002\n     - CVE-2023-32006\n   * SECURITY UPDATE: policy: handle mainModule.__proto__ bypass\n     - debian/patches/CVE-2023-30581.patch: policy: handle mainModule.__proto__ bypass\n     - CVE-2023-30581\n     - CVE-2023-23918\n   * SECURITY UPDATE: src: rethrow stack overflow exceptions in async_hooks\n     - debian/patches/CVE-2025-59466.patch: src: rethrow stack overflow exceptions in async_hooks\n     - CVE-2025-59466\n   * SECURITY UPDATE: tls: reject non-canonical IP addresses\n     - debian/patches/CVE-2026-105483.patch: tls: reject non-canonical IP addresses\n     - CVE-2026-105483",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1798076830.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30581",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32002",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32006",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59466",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105483",
+      "type": "ADVISORY"
+    }
+  ]
+}
