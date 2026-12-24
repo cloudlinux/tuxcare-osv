@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798066423",
+  "summary": "busybox: Fix of CVE-2026-124737",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "busybox",
+        "purl": "pkg:rpm/tuxcare/busybox?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.15.1-21.el6_6.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "busybox-petitboot",
+        "purl": "pkg:rpm/tuxcare/busybox-petitboot?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.15.1-21.el6_6.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-124737"
+  ],
+  "published": "2026-12-23T22:53:46Z",
+  "modified": "2026-12-23T22:54:20Z",
+  "details": "- CVE-2026-124737: fix heap overflow in the tftp client after the block size fallback",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux6els/CLSA-2026-1798066423.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124737",
+      "type": "ADVISORY"
+    }
+  ]
+}

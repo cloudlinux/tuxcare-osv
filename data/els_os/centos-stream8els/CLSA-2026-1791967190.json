@@ -147,8 +147,8 @@
   "upstream": [
     "CVE-2026-19445"
   ],
-  "published": "2026-10-14T10:05:51Z",
-  "modified": "2026-10-14T10:05:51Z",
+  "published": "2026-10-14T08:39:51Z",
+  "modified": "2026-10-14T10:06:14Z",
   "details": "- CVE-2026-19445: fix a use-after-free in the SNI servername callback by taking\n  the SSLContext from the live socket, with a strong reference, instead of the\n  borrowed pointer registered on the SSL_CTX, and by unregistering the callback\n  in context_dealloc, so a context released after the callback has switched the\n  connection to another context can no longer be reached through the\n  connection's session_ctx",
   "references": [
     {

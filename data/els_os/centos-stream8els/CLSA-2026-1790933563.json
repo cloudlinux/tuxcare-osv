@@ -108,8 +108,8 @@
     "CVE-2026-84782",
     "CVE-2026-35189"
   ],
-  "published": "2026-10-02T09:33:10Z",
-  "modified": "2026-10-02T09:33:10Z",
+  "published": "2026-10-02T09:32:51Z",
+  "modified": "2026-10-02T09:33:52Z",
   "details": "- CVE-2026-84782: reset s->init_off to 0 in dtls1_retransmit_message() and skip\n  retransmission in dtls1_handle_timeout() while a handshake write is still\n  parked mid-flight, so a DTLS retransmit is no longer sent from the stale\n  offset left behind by an unrelated suspended write\n- CVE-2026-35189: defer building the full nameRelativeToCRLIssuer distribution\n  point name out of setup_dp() at certificate parse time into the CRL matching\n  code, so a certificate carrying many relative CRL distribution points no\n  longer duplicates the issuer name once per entry on every parse",
   "references": [
     {

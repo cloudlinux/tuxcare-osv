@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1798040905",
-  "summary": "Fix CVE(s): CVE-2026-135902, CVE-2026-136989, CVE-2026-137918",
+  "summary": "Fix CVE(s): CVE-2026-133868, CVE-2026-135902, CVE-2026-136989, CVE-2026-137918",
   "affected": [
     {
       "package": {
@@ -165,17 +165,21 @@
     }
   ],
   "upstream": [
+    "CVE-2026-133868",
     "CVE-2026-135902",
     "CVE-2026-136989",
-    "CVE-2026-137918",
-    "CVE-2026-133868"
+    "CVE-2026-137918"
   ],
   "published": "2026-12-23T15:48:27Z",
-  "modified": "2026-12-23T15:49:07Z",
+  "modified": "2026-12-23T18:51:06Z",
   "details": "* SECURITY UPDATE: Denied client reaches the application when\n     RequestFilterValve uses invalidAuthenticationWhenDeny with an\n     authenticator that does not support preemptive authentication\n     - debian/patches/CVE-2026-135902.patch: reject the request when the\n       authenticator cannot apply the forced authentication, and make\n       authentication mandatory for a JASPIC module in that case\n     - CVE-2026-135902\n   * SECURITY UPDATE: Request and response mix-up between HTTP/2 streams\n     with asynchronous processing\n     - debian/patches/CVE-2026-136989.patch: keep a stream open while the\n       application still owns the request, do not return the request and\n       response of a failed stream to the pool, and notify a waiting\n       processor of a stream error\n     - CVE-2026-136989\n   * SECURITY UPDATE: Memory leak when an HTTP/2 stream error occurs during\n     asynchronous processing\n     - debian/patches/CVE-2026-136989.patch: the notification of the waiting\n       processor also fixes this issue\n     - CVE-2026-133868\n   * SECURITY UPDATE: Denial of service with HTTP/2 streams that are reset\n     while they wait to be processed\n     - debian/patches/CVE-2026-137918.patch: remove a reset stream from the\n       queue of waiting streams, and count streams that still have queued\n       work towards the limit on concurrent streams\n     - CVE-2026-137918",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1798040905.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133868",
       "type": "ADVISORY"
     },
     {

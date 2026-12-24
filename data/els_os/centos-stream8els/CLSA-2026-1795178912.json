@@ -110,8 +110,8 @@
     "CVE-2026-5121",
     "CVE-2025-25724"
   ],
-  "published": "2026-11-20T12:48:53Z",
-  "modified": "2026-11-20T12:48:53Z",
+  "published": "2026-11-20T12:48:34Z",
+  "modified": "2026-11-20T12:49:21Z",
   "details": "- CVE-2025-5914: fix double free in the RAR reader with over 4 billion nodes\n- CVE-2026-4424: reallocate the RAR LZSS window when a PPMd block raises the\n  dictionary size\n- CVE-2026-5121: reject invalid zisofs block sizes in the ISO9660 reader\n- CVE-2025-25724: check the localtime() and strftime() results in bsdtar -tv\n- Guard the RAR seek cursor before the previous block lookup (no CVE; needed\n  after the CVE-2025-5914 type change)\n- Check the ISO9660 ZF entry length before reading its data bytes (no CVE)",
   "references": [
     {
