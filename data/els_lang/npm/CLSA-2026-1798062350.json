@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798062350",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T22:45:51Z",
+  "summary": "TuxCare security update for ip (1 CVE)",
+  "details": "TuxCare rebuilt ip to address 1 CVE. Fixed in 1.1.5-tuxcare.7.",
+  "upstream": [
+    "CVE-2024-29415"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ip",
+        "purl": "pkg:npm/ip"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.5-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.5-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.5",
+        "1.1.5-tuxcare.1",
+        "1.1.5-tuxcare.2",
+        "1.1.5-tuxcare.3",
+        "1.1.5-tuxcare.4",
+        "1.1.5-tuxcare.5",
+        "1.1.5-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.5",
+          "fixed_version": "1.1.5-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

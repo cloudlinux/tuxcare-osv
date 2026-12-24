@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798061626",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T22:33:47Z",
+  "summary": "TuxCare security update for org.apache.commons:commons-compress (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.commons:commons-compress to address 1 CVE. Fixed in 1.16.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2021-35515"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.commons:commons-compress",
+        "purl": "pkg:maven/org.apache.commons/commons-compress"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.16.1"
+            },
+            {
+              "fixed": "1.16.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.16.1",
+        "1.16.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.16.1",
+          "fixed_version": "1.16.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

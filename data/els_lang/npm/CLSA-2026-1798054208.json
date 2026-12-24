@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798054208",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T20:30:09Z",
+  "summary": "TuxCare security update for @graphql-tools/utils (1 CVE)",
+  "details": "TuxCare rebuilt @graphql-tools/utils to address 1 CVE. Fixed in 10.11.0-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-104852"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@graphql-tools/utils",
+        "purl": "pkg:npm/%40graphql-tools/utils"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.11.0-tuxcare.0"
+            },
+            {
+              "fixed": "10.11.0-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.11.0",
+        "10.11.0-tuxcare.1",
+        "10.11.0-tuxcare.2",
+        "10.11.0-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.11.0",
+          "fixed_version": "10.11.0-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

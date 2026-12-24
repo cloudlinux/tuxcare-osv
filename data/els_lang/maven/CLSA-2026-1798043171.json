@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798043171",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T17:26:12Z",
+  "summary": "TuxCare security update for com.google.guava:guava (1 CVE)",
+  "details": "TuxCare rebuilt com.google.guava:guava to address 1 CVE. Fixed in 28.2-android-tuxcare.2.",
+  "upstream": [
+    "CVE-2020-8908"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.guava:guava",
+        "purl": "pkg:maven/com.google.guava/guava"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "28.2-android"
+            },
+            {
+              "fixed": "28.2-android-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "28.2-android",
+        "28.2-android-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "28.2-android",
+          "fixed_version": "28.2-android-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798057250",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T21:20:51Z",
+  "summary": "TuxCare security update for io.netty:netty (1 CVE)",
+  "details": "TuxCare rebuilt io.netty:netty to address 1 CVE. Fixed in 3.6.6.Final-tuxcare.2.",
+  "upstream": [
+    "CVE-2021-21290"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "io.netty:netty",
+        "purl": "pkg:maven/io.netty/netty"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.6.6.Final"
+            },
+            {
+              "fixed": "3.6.6.Final-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.6.6.Final",
+        "3.6.6.Final-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.6.6.Final",
+          "fixed_version": "3.6.6.Final-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798062236",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T22:43:57Z",
+  "summary": "TuxCare security update for @sigstore/verify (1 CVE)",
+  "details": "TuxCare rebuilt @sigstore/verify to address 1 CVE. Fixed in 2.1.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-48816"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@sigstore/verify",
+        "purl": "pkg:npm/%40sigstore/verify"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.1-tuxcare.0"
+            },
+            {
+              "fixed": "2.1.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.1",
+          "fixed_version": "2.1.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

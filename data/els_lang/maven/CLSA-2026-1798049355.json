@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798049355",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T19:09:15Z",
+  "summary": "TuxCare security update for org.xerial.snappy:snappy-java (2 CVEs)",
+  "details": "TuxCare rebuilt org.xerial.snappy:snappy-java to address 2 CVEs. Fixed in 1.1.0.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-34454",
+    "CVE-2023-34455"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.xerial.snappy:snappy-java",
+        "purl": "pkg:maven/org.xerial.snappy/snappy-java"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0.1"
+            },
+            {
+              "fixed": "1.1.0.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.0.1",
+          "fixed_version": "1.1.0.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

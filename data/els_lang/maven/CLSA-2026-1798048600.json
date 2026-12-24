@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798048600",
+  "modified": "2026-12-24T07:01:25Z",
+  "published": "2026-12-23T18:56:41Z",
+  "summary": "TuxCare security update for org.springframework (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.springframework packages to address 1 CVE. Fixed in 5.3.34-tuxcare.5.",
+  "upstream": [
+    "CVE-2024-38816"
+  ],
+  "related": [
+    "CLSA-2026-1798001581"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-webflux",
+        "purl": "pkg:maven/org.springframework/spring-webflux"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.34"
+            },
+            {
+              "fixed": "5.3.34-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.34",
+        "5.3.34-tuxcare.1",
+        "5.3.34-tuxcare.2",
+        "5.3.34-tuxcare.3",
+        "5.3.34-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.34",
+          "fixed_version": "5.3.34-tuxcare.5"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework:spring-webmvc",
+        "purl": "pkg:maven/org.springframework/spring-webmvc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.34"
+            },
+            {
+              "fixed": "5.3.34-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.34",
+        "5.3.34-tuxcare.1",
+        "5.3.34-tuxcare.2",
+        "5.3.34-tuxcare.3",
+        "5.3.34-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.34",
+          "fixed_version": "5.3.34-tuxcare.5"
+        }
+      }
+    }
+  ]
+}
