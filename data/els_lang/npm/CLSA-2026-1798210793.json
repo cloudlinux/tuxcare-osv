@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798210793",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T15:59:54Z",
+  "summary": "TuxCare security update for ajv (1 CVE)",
+  "details": "TuxCare rebuilt ajv to address 1 CVE. Fixed in 6.9.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-69873"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ajv",
+        "purl": "pkg:npm/ajv"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.9.2-tuxcare.0"
+            },
+            {
+              "fixed": "6.9.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.9.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.9.2",
+          "fixed_version": "6.9.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

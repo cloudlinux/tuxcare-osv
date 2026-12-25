@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798210837",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T16:00:37Z",
+  "summary": "TuxCare security update for engine.io (4 CVEs)",
+  "details": "TuxCare rebuilt engine.io to address 4 CVEs. Fixed in 3.5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-36048",
+    "CVE-2022-41940",
+    "CVE-2026-137200",
+    "CVE-2026-144306"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "engine.io",
+        "purl": "pkg:npm/engine.io"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.0-tuxcare.0"
+            },
+            {
+              "fixed": "3.5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.5.0",
+          "fixed_version": "3.5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798214170",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T16:56:10Z",
+  "summary": "TuxCare security update for protobufjs-cli (1 CVE)",
+  "details": "TuxCare rebuilt protobufjs-cli to address 1 CVE. Fixed in 2.4.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-54269"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "protobufjs-cli",
+        "purl": "pkg:npm/protobufjs-cli"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.2-tuxcare.0"
+            },
+            {
+              "fixed": "2.4.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.2",
+        "2.4.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.2",
+          "fixed_version": "2.4.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

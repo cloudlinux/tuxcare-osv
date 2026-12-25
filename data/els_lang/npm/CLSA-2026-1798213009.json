@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798213009",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T16:36:50Z",
+  "summary": "TuxCare security update for fastify (7 CVEs)",
+  "details": "TuxCare rebuilt fastify to address 7 CVEs. Fixed in 5.12.1-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-107832",
+    "CVE-2026-120216",
+    "CVE-2026-133326",
+    "CVE-2026-135218",
+    "CVE-2026-147697",
+    "CVE-2026-147708",
+    "CVE-2026-154395"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "fastify",
+        "purl": "pkg:npm/fastify"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.12.1-tuxcare.0"
+            },
+            {
+              "fixed": "5.12.1-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.12.1",
+        "5.12.1-tuxcare.1",
+        "5.12.1-tuxcare.2",
+        "5.12.1-tuxcare.3",
+        "5.12.1-tuxcare.4",
+        "5.12.1-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.12.1",
+          "fixed_version": "5.12.1-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

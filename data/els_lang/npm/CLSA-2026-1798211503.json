@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798211503",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T16:11:44Z",
+  "summary": "TuxCare security update for xmldom (1 CVE)",
+  "details": "TuxCare rebuilt xmldom to address 1 CVE. Fixed in 0.1.27-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-83614"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "xmldom",
+        "purl": "pkg:npm/xmldom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.27-tuxcare.0"
+            },
+            {
+              "fixed": "0.1.27-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.1.27",
+        "0.1.27-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.1.27",
+          "fixed_version": "0.1.27-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

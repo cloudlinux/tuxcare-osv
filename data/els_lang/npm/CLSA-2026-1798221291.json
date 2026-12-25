@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798221291",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T18:54:52Z",
+  "summary": "TuxCare security update for tmp (1 CVE)",
+  "details": "TuxCare rebuilt tmp to address 1 CVE. Fixed in 0.0.29-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-49982"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "tmp",
+        "purl": "pkg:npm/tmp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.0.29-tuxcare.0"
+            },
+            {
+              "fixed": "0.0.29-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.0.29",
+        "0.0.29-tuxcare.1",
+        "0.0.29-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.0.29",
+          "fixed_version": "0.0.29-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

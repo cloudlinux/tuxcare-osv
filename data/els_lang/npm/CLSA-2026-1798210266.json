@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798210266",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T15:51:06Z",
+  "summary": "TuxCare security update for socket.io (1 CVE)",
+  "details": "TuxCare rebuilt socket.io to address 1 CVE. Fixed in 1.4.7-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-28481"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "socket.io",
+        "purl": "pkg:npm/socket.io"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.7-tuxcare.0"
+            },
+            {
+              "fixed": "1.4.7-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.7"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.7",
+          "fixed_version": "1.4.7-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798223662",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T19:34:23Z",
+  "summary": "TuxCare security update for webpack-dev-server (2 CVEs)",
+  "details": "TuxCare rebuilt webpack-dev-server to address 2 CVEs. Fixed in 5.2.5-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-112085",
+    "CVE-2026-114348"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "webpack-dev-server",
+        "purl": "pkg:npm/webpack-dev-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.5-tuxcare.0"
+            },
+            {
+              "fixed": "5.2.5-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.2.5",
+        "5.2.5-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.2.5",
+          "fixed_version": "5.2.5-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

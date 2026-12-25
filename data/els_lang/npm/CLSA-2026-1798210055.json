@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798210055",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T15:47:35Z",
+  "summary": "TuxCare security update for promzard (1 CVE)",
+  "details": "TuxCare rebuilt promzard to address 1 CVE. Fixed in 0.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-127109"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "promzard",
+        "purl": "pkg:npm/promzard"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "0.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.2.2",
+          "fixed_version": "0.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

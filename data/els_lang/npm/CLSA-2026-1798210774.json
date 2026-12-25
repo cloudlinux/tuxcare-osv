@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798210774",
+  "modified": "2026-12-25T20:44:03Z",
+  "published": "2026-12-25T15:59:35Z",
+  "summary": "TuxCare security update for find-my-way (1 CVE)",
+  "details": "TuxCare rebuilt find-my-way to address 1 CVE. Fixed in 7.7.0-tuxcare.3.",
+  "upstream": [
+    "GHSA-fcj7-c534-vj7f"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "find-my-way",
+        "purl": "pkg:npm/find-my-way"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.0-tuxcare.0"
+            },
+            {
+              "fixed": "7.7.0-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.7.0",
+        "7.7.0-tuxcare.1",
+        "7.7.0-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.7.0",
+          "fixed_version": "7.7.0-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
