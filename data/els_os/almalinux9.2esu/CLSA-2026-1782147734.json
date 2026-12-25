@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1782147734",
-  "summary": "Update of bind",
+  "summary": "bind: Fix of CVE-2025-8677",
   "affected": [
     {
       "package": {
@@ -207,8 +207,8 @@
   "upstream": [
     "CVE-2025-8677"
   ],
-  "published": "2026-06-22T17:02:26Z",
-  "modified": "2026-12-02T04:51:59Z",
+  "published": "2026-06-22T17:02:17Z",
+  "modified": "2026-12-15T02:01:02Z",
   "details": "- CVE-2025-8677: fail DNSSEC validation on a matching but cryptographically\n  invalid DNSKEY instead of skipping it, preventing CPU exhaustion from\n  malformed DNSKEY records in a specially crafted zone",
   "references": [
     {

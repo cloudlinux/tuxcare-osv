@@ -689,8 +689,8 @@
     "CVE-2026-90996",
     "CVE-2026-104045"
   ],
-  "published": "2026-10-20T17:33:31Z",
-  "modified": "2026-10-20T17:33:31Z",
+  "published": "2026-10-19T10:26:26Z",
+  "modified": "2026-10-20T17:36:26Z",
   "details": "- CVE-2026-90462: deny access and cache the deny decision when the LDAP\n  ppolicy access check lookup returns zero results, fixing a fail-open that\n  let deleted or deprovisioned users keep passing access checks\n- CVE-2026-90996: reject header-only requests with an empty body in the NSS\n  responder parsers, preventing a size_t underflow on body[blen - 1] access\n  that could crash the responder\n- CVE-2026-104045: skip reparenting the autofs enumeration context to the\n  maps table when its key was orphaned during the async request, fixing a\n  memory leak in the autofs responder",
   "references": [
     {

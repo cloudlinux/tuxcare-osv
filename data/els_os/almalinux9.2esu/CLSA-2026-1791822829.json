@@ -511,8 +511,8 @@
     "CVE-2026-91766",
     "CVE-2026-91769"
   ],
-  "published": "2026-10-12T16:34:03Z",
-  "modified": "2026-10-12T16:34:03Z",
+  "published": "2026-10-12T16:33:50Z",
+  "modified": "2026-10-12T16:35:55Z",
   "details": "- CVE-2025-14181: fix 32-bit length overflow in the SOAP HTTP client by using\n  overflow-checked zend_string_safe_alloc()/zend_string_safe_realloc() growth in\n  get_http_body() and make_http_soap_request() in ext/soap/php_http.c\n  (GHSA-cj93-vc83-wgqv); add regression test\n  ext/soap/tests/bugs/GHSA-cj93-vc83-wgqv.phpt\n- CVE-2026-6103: fix phar tar entry injection by rejecting unparsable or\n  unrepresentable entry sizes and skipping the data blocks of every entry type\n  that carries data in ext/phar/tar.c and ext/phar/phar_internal.h\n  (GHSA-j3wh-g957-2m85); add three regression tests under ext/phar/tests/tar\n- CVE-2026-91765: fix unbounded recursion in SOAP XML parsing and decoding by\n  bounding nesting depth in ext/soap/php_encoding.c, php_xml.c, soap.c and\n  php_soap.h (GHSA-rgrp-mwpx-f6rm); add regression tests under ext/soap/tests\n- CVE-2026-91766: strip Authorization, Cookie and Proxy-Authorization from\n  user-supplied headers on cross-origin redirects in\n  ext/standard/http_fopen_wrapper.c (GHSA-fpwc-w8rq-cr92); add regression test\n  ext/standard/tests/http/ghsa-fpwc-w8rq-cr92.phpt and update the pre-existing\n  ext/standard/tests/http/bug61548.phpt expectation as upstream did\n- CVE-2026-91769: do not fall back to matching the certificate CN when the\n  certificate presents a DNS-ID, SRV-ID or URI-ID subjectAltName, per RFC 6125\n  6.4.4, in ext/openssl/xp_ssl.c (GHSA-vvx9-73fr-5jjx); add regression tests\n  under ext/openssl/tests and update the pre-existing san_peer_matching.phpt\n  expectation as upstream did",
   "references": [
     {

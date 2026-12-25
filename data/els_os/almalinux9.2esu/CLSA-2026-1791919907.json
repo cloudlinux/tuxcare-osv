@@ -171,8 +171,8 @@
     "CVE-2026-19672",
     "CVE-2026-87910"
   ],
-  "published": "2026-10-13T19:32:00Z",
-  "modified": "2026-10-13T19:32:00Z",
+  "published": "2026-10-13T19:31:48Z",
+  "modified": "2026-10-13T19:32:38Z",
   "details": "- CVE-2026-8328: stop ftplib.ftpcp() trusting the IPv4 address the source\n  server advertises in its PASV reply, completing the CVE-2021-4189 fix\n- CVE-2026-15806: scope HTTPPasswordMgr credentials by URL scheme, so a\n  credential stored for an https URI is no longer sent to the matching http URI\n- CVE-2026-19672: normalize tar member names containing .. components in the\n  tarfile tar/data extraction filters, so a name that leaves the destination and\n  comes back no longer creates directories outside the destination\n- CVE-2026-87910: honor a None result from the extraction filter when tarfile\n  falls back to extracting a hardlink target, so a rejected member is skipped\n  instead of being written at the link's path",
   "references": [
     {

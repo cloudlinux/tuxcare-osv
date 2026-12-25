@@ -113,8 +113,8 @@
     "CVE-2026-42391",
     "CVE-2026-73208"
   ],
-  "published": "2026-10-21T08:16:09Z",
-  "modified": "2026-10-21T08:16:09Z",
+  "published": "2026-10-21T08:15:55Z",
+  "modified": "2026-10-21T08:16:49Z",
   "details": "- CVE-2026-27852: bound the transient RFC 2231 parameter list and the MIME\n  parameter budget so a single oversized Content-Type header cannot exhaust\n  imap memory\n- CVE-2026-33263: track SMTP server connection closure so submission-login\n  does not keep using a closed connection\n- CVE-2026-33605: fix ManageSieve parser handling of a single-byte quoted\n  string read in managesieve-login\n- CVE-2026-40018: connect before expanding the passdb-sql password query and\n  refuse to escape in the MySQL driver without a connection instead of\n  escaping with the default charset\n- CVE-2026-42007: fix Sieve editheader edit-mail handling of deleted and\n  NUL-containing header values\n- CVE-2026-42391: account external key/value pairs in the IMAP login ID\n  command so a client cannot send an unbounded number of them\n- CVE-2026-73208: validate the OAuth2 token audience and stop falling back to\n  the aud claim when audience is configured",
   "references": [
     {

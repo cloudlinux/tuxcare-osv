@@ -87,8 +87,8 @@
   "upstream": [
     "CVE-2026-81642"
   ],
-  "published": "2026-09-28T10:14:08Z",
-  "modified": "2026-09-28T10:14:08Z",
+  "published": "2026-09-28T10:13:59Z",
+  "modified": "2026-09-28T10:14:30Z",
   "details": "- CVE-2026-81642: check the scratch buffer capacity in\n  ds_create_dnskey_digest() before writing the DNSKEY owner name and RDATA, so\n  a DNSKEY whose owner name is a compression pointer into its own RDATA can no\n  longer overflow the digest buffer during DS validation; includes the upstream\n  unit test that exercises the bound with an undersized buffer",
   "references": [
     {

@@ -68,8 +68,8 @@
     "CVE-2026-66046",
     "CVE-2026-93990"
   ],
-  "published": "2026-10-04T19:51:19Z",
-  "modified": "2026-10-04T19:51:19Z",
+  "published": "2026-09-30T21:15:09Z",
+  "modified": "2026-10-04T19:51:35Z",
   "details": "- CVE-2026-66046: replace the linear scan of elementType->defaultAtts in\n  storeAtts() with a hash table lookup, and carry the attribute index\n  over in dtdCopy() so the lookup stays in bounds\n- CVE-2026-93990: reject a UTF-16 high surrogate that is not followed by\n  a low surrogate, so a lone high surrogate can no longer consume the\n  next code unit as a fake low and hide markup such as '<' from the\n  tokenizer",
   "references": [
     {

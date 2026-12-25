@@ -150,8 +150,8 @@
     "CVE-2026-106583",
     "CVE-2026-106585"
   ],
-  "published": "2026-10-17T00:36:47Z",
-  "modified": "2026-10-17T00:36:47Z",
+  "published": "2026-10-17T00:36:33Z",
+  "modified": "2026-10-17T00:37:33Z",
   "details": "- CVE-2026-106555: sshd kept GSSAPI client state from a partially completed\n  GSSAPIAuthentication attempt and could reuse it in a later attempt; reset the\n  global GSSAPI client state before each authentication attempt.\n  Backport upstream commit 670510d1.\n- CVE-2026-106553: sshd could store delegated GSSAPI credentials from a failed\n  GSSAPIAuthentication attempt; only store them when GSSAPI user authorization\n  succeeded. Backport upstream commit 6f9cd19a.\n- CVE-2026-106583: ssh(1) accepted '$' and '\\\\' in a command-line user name,\n  allowing shell injection via expanded commands; reject both characters.\n  Backport upstream commit 0c4c9a7b.\n- CVE-2026-106585: ssh(1) and sshd did not check that decompressed packet\n  payloads stay below the maximum packet size; reject oversized inflated\n  payloads. Backport upstream commit e0f85d83.",
   "references": [
     {

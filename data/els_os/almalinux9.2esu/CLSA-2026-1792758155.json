@@ -148,8 +148,8 @@
     "CVE-2026-78669",
     "CVE-2026-78667"
   ],
-  "published": "2026-10-23T12:22:48Z",
-  "modified": "2026-10-23T12:22:48Z",
+  "published": "2026-10-23T12:22:37Z",
+  "modified": "2026-10-23T12:23:12Z",
   "details": "- CVE-2026-78669: net/http - track HTTP/2 outbound stream flow-control windows\n  as a delta against a shared connection-level initial window, so a\n  SETTINGS_INITIAL_WINDOW_SIZE change is O(1) instead of iterating over every\n  open stream, preventing CPU exhaustion by a peer sending many SETTINGS frames\n- CVE-2026-78667: net/http - limit the number of ranges parsed from a Range\n  header in FileServer, ServeContent and ServeFile to 200 (configurable via\n  GODEBUG=httpservecontentmaxranges), ignoring headers with too many ranges to\n  avoid excessive CPU consumption",
   "references": [
     {

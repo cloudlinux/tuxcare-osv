@@ -1093,8 +1093,8 @@
     "CVE-2025-40135",
     "CVE-2026-43198"
   ],
-  "published": "2026-10-21T03:43:34Z",
-  "modified": "2026-10-21T03:43:34Z",
+  "published": "2026-07-17T11:29:03Z",
+  "modified": "2026-12-24T17:53:02Z",
   "details": "- xfs: resample the data fork mapping after cycling ILOCK\n- tls: Use __sk_dst_get() and dst_dev_rcu() in get_netdev_for_sock(). {CVE-2025-40149}\n- mpls: Use in6_dev_rcu() and dev_net_rcu() in mpls_forward() and mpls_xmit().\n- net: l3mdev: use skb_dst_dev_rcu() in l3mdev_l3_out()\n- ipv4: start using dst_dev_rcu()\n- tcp: use dst_dev_rcu() in tcp_fastopen_active_disable_ofo_check() {CVE-2025-68188}\n- tcp_metrics: use dst_dev_net_rcu() {CVE-2025-40075}\n- net: use dst_dev_rcu() in sk_setup_caps() {CVE-2025-40170}\n- udp6: Fix race condition in udp6_sendmsg & connect\n- ipv6: use RCU in ip6_output() {CVE-2025-40158}\n- ipv6: use RCU in ip6_xmit() {CVE-2025-40135}\n- ipv6: start using dst_dev_rcu()\n- net: dst: introduce dst->dev_rcu\n- neighbour: accept plain RCU readers in ___neigh_lookup_noref() {CVE-2025-40158}\n- net: Add locking to protect skb->dev access in ip_output\n- ipv6: adopt skb_dst_dev() and skb_dst_dev_net[_rcu]() helpers\n- ipv6: adopt dst_dev() helper\n- ipv4: adopt dst_dev, skb_dst_dev and skb_dst_dev_net[_rcu]\n- net: dst: add four helpers to annotate data-races around dst->dev\n- tcp: convert to dev_net_rcu()\n- tcp: fix potential race in tcp_v6_syn_recv_sock() {CVE-2026-43198}",
   "references": [
     {

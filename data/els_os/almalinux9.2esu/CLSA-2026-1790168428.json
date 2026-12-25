@@ -29,8 +29,8 @@
     "CVE-2026-56860",
     "CVE-2026-56862"
   ],
-  "published": "2026-10-26T17:15:53Z",
-  "modified": "2026-10-26T17:15:53Z",
+  "published": "2026-09-23T13:00:30Z",
+  "modified": "2026-12-24T21:31:49Z",
   "details": "- rebuild with golang 1.22.9-1.el9_2.tuxcare.els26 to fix Go standard library CVEs\n- CVE-2026-33818: enforce a maximum recursion depth in parseField and\n  parseSequenceOf in encoding/asn1, so a deeply nested crafted DER payload can no\n  longer exhaust the stack while unmarshalling\n- CVE-2026-56860: resolve reference paths on a byte buffer with index-based\n  backtracking in net/url instead of rebuilding a string on every \"..\" segment,\n  removing the quadratic time and allocation cost\n- CVE-2026-56862: only treat application data, and handshake records seen before\n  the handshake completes, as state-advancing in crypto/tls, so a peer can no\n  longer spam post-handshake KeyUpdate messages to force unbounded key derivation",
   "references": [
     {

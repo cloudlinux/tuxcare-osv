@@ -169,8 +169,8 @@
     "CVE-2026-66422",
     "CVE-2026-68525"
   ],
-  "published": "2026-10-06T15:44:31Z",
-  "modified": "2026-10-06T15:44:31Z",
+  "published": "2026-09-01T14:43:30Z",
+  "modified": "2026-12-24T20:44:20Z",
   "details": "- CVE-2026-65183: create and validate the parent directory of a unix domain\n  socket before binding the socket to it, with configurable required parent\n  directory permissions and an expected parent directory owner, and factor the\n  non-POSIX permission handling out into its own helper, so that another local\n  user can no longer win the race between the bind and the point at which the\n  socket permissions are applied and thereby gain access to the socket\n- CVE-2026-66422: resolve a security-role-ref alias only in\n  Request.isUserInRole(), and look the Context role mapping up in\n  RealmBase.hasRole() through the wrapper's parent Context, rather than\n  conflating the two lookups in StandardWrapper.findSecurityReference(), so\n  that a security-role-ref declared by a servlet is no longer honoured as a\n  role alias when the realm authorises a request\n- CVE-2026-68525: recompute the security constraints, the proxy caching headers\n  and the user data constraint after FORM authentication has restored the\n  original request, whenever the method of that restored request differs from\n  the method of the login submission, so that a user who is permitted to POST\n  to a resource but not to GET it can no longer reach it with a GET by driving\n  the request through the FORM login flow",
   "references": [
     {

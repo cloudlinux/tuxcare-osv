@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797439500",
-  "summary": "Fix of 5 CVEs",
+  "summary": "Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -313,7 +313,7 @@
     "CVE-2026-89092"
   ],
   "published": "2026-12-16T16:45:03Z",
-  "modified": "2026-12-16T16:45:59Z",
+  "modified": "2026-12-25T04:51:04Z",
   "details": "* SECURITY UPDATE: buffer over-read and overflow in ns_sprintrrf\n     - debian/patches/any/CVE-2026-6238.patch: format CERT, TKEY, TSIG and\n       OPT records as unknown types, and check the RDATA length of A6 and\n       LOC records in resolv/ns_print.c\n     - CVE-2026-6238\n     - CVE-2026-5435\n   * SECURITY UPDATE: assertion failure in res_init on long search domains\n     - debian/patches/any/CVE-2026-8674.patch: fix the search list\n       truncation check in resolv/resolv_conf.c\n     - CVE-2026-8674\n   * SECURITY UPDATE: printf directive injection via OUTPUT_CHARSET in\n     setuid programs\n     - debian/patches/any/CVE-2026-136270.patch: ignore OUTPUT_CHARSET in\n       AT_SECURE programs\n     - CVE-2026-136270\n   * SECURITY UPDATE: buffer overflow in multibyte conversion with the\n     CP1255 and CP1258 charmaps\n     - debian/patches/any/CVE-2026-146838.patch: declare the correct\n       mb_cur_max in localedata/charmaps/CP1255 and CP1258\n     - CVE-2026-146838\n   * SECURITY UPDATE: stack overflow in nscd on large host lookup results\n     - debian/patches/any/CVE-2026-89092.patch: use heap buffers instead of\n       unbounded alloca in the nscd caches\n     - CVE-2026-89092",
   "references": [
     {
@@ -326,6 +326,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5435",
       "type": "ADVISORY"
     },
     {

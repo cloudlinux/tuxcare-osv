@@ -88,8 +88,8 @@
     "CVE-2026-81634",
     "CVE-2026-80225"
   ],
-  "published": "2026-09-30T21:28:25Z",
-  "modified": "2026-09-30T21:28:25Z",
+  "published": "2026-09-30T21:28:14Z",
+  "modified": "2026-09-30T21:28:50Z",
   "details": "- CVE-2026-81634: check the remaining buffer space in rrset_canonical()\n  and rrset_canonicalize_to_buffer() before writing the signature, owner\n  name and RDATA, so an oversized RRset can no longer overflow the heap\n  buffer during DNSSEC canonicalization; includes the upstream unit test\n- CVE-2026-80225: cap the pipelined queries drained from one TCP/DoT\n  connection per event-loop turn (NUM_TCP_PER_SELECT) and defer the rest\n  with a zero-delay timer, so one client can no longer starve other\n  connections",
   "references": [
     {

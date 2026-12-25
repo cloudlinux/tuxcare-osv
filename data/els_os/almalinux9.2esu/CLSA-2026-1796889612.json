@@ -152,7 +152,7 @@
     "CVE-2026-97044"
   ],
   "published": "2026-12-10T08:00:14Z",
-  "modified": "2026-12-10T08:00:50Z",
+  "modified": "2026-12-24T12:58:00Z",
   "details": "- CVE-2026-97048: mime/multipart, net/http, net/http/httputil - parse\n  Content-Type and Content-Disposition with a new internal/mediatype\n  package that does not process RFC 2231 parameter continuations, so\n  crafted media type parameters in requests and multipart parts can no\n  longer cause excessive CPU and memory use\n- CVE-2026-97049: mime/multipart - clone small form and file names parsed\n  from Content-Disposition so they cannot keep a large header value alive\n  in memory\n- CVE-2026-97053: net/http - do not offer HTTP/2 in the TLS handshake with\n  an HTTPS proxy and never pass a proxy connection to TLSNextProto, so an\n  HTTP/2 connection to the proxy can no longer be pooled under the target\n  address and reused for HTTPS requests that bypass the CONNECT tunnel\n- CVE-2026-97047: net/http - HTTP/2 server: sort and compact declared\n  trailers once when they are written instead of a linear duplicate check\n  per declaration, preventing quadratic CPU use\n- CVE-2026-97044: vendor/golang.org/x/net/idna - limit Punycode labels to\n  256 runes while encoding and decoding, preventing quadratic CPU use on\n  long labels",
   "references": [
     {

@@ -49,8 +49,8 @@
     "CVE-2026-53796",
     "CVE-2026-70452"
   ],
-  "published": "2026-10-18T22:24:56Z",
-  "modified": "2026-10-18T22:24:56Z",
+  "published": "2026-10-18T22:24:47Z",
+  "modified": "2026-10-18T22:25:11Z",
   "details": "- CVE-2026-53792: reject a peer-supplied checksum header with a non-zero\n  block count and a zero block length, so a malicious receiver can no longer\n  drive the sender's block matching into an out-of-bounds read\n- CVE-2026-53796: resolve the non-daemon receiver's destination directory\n  through the ownership-checked symlink walk and fchdir() instead of a plain\n  chdir(), so a parent component raced to a symlink owned by another user\n  can no longer move the receiver outside the intended destination\n- CVE-2026-70452: fail closed when a \"hosts deny\" hostname token cannot be\n  resolved, so a DNS lookup failure can no longer silently skip a deny rule\n  and admit the host it was meant to block",
   "references": [
     {

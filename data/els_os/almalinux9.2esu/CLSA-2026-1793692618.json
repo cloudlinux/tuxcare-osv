@@ -149,8 +149,8 @@
     "CVE-2026-93518",
     "CVE-2026-93519"
   ],
-  "published": "2026-11-03T07:57:11Z",
-  "modified": "2026-11-03T07:57:11Z",
+  "published": "2026-11-03T07:57:00Z",
+  "modified": "2026-12-24T16:01:47Z",
   "details": "- CVE-2026-93517: GLX RenderLarge copied client dataBytes into a buffer\n  sized by the smaller embedded cmdlen, allowing a heap buffer overflow\n- CVE-2026-93518: XKB size_syms/num_syms/size_acts/num_acts were 16-bit,\n  so resize computations truncated and caused undersized allocations and\n  heap overflow\n- CVE-2026-93519: Crossing many pointer barriers at once wrote barrier\n  events past the end of the fixed-size input event buffer (heap\n  overflow)",
   "references": [
     {

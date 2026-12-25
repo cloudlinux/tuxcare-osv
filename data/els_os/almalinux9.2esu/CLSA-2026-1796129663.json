@@ -151,7 +151,7 @@
     "CVE-2026-93521"
   ],
   "published": "2026-12-01T12:54:25Z",
-  "modified": "2026-12-01T12:54:25Z",
+  "modified": "2026-12-24T15:54:23Z",
   "details": "- CVE-2026-88812: XKB SetGeometry left a dangling doodad text pointer\n  after a failed font string allocation, causing a double free\n- CVE-2026-93523: XIPassiveUngrabDevice did not validate modifier values,\n  allowing an out-of-bounds bit clear in the grab detail mask (heap\n  buffer overflow)\n- CVE-2026-93516: passive grabs referencing a removed input device were\n  not freed, leaving dangling device pointers (use-after-free)\n- CVE-2026-93521: RandR ChangeProviderProperty used wrong size and offset\n  for PropModePrepend/PropModeAppend (buffer overflow)\n- patches backported into the bundled xserver tree from the upstream\n  server-21.1-branch fixes",
   "references": [
     {
