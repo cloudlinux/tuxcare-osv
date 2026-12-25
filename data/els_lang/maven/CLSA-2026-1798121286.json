@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798121286",
+  "modified": "2026-12-25T08:29:35Z",
+  "published": "2026-12-24T15:08:08Z",
+  "summary": "TuxCare security update for tools.jackson.core:jackson-core (2 CVEs)",
+  "details": "TuxCare rebuilt tools.jackson.core:jackson-core to address 2 CVEs. Fixed in 3.1.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-89407",
+    "CVE-2026-89425"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "tools.jackson.core:jackson-core",
+        "purl": "pkg:maven/tools.jackson.core/jackson-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.2"
+            },
+            {
+              "fixed": "3.1.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.1.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.1.2",
+          "fixed_version": "3.1.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
