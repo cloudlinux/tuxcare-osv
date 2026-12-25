@@ -127,8 +127,8 @@
   "upstream": [
     "CVE-2026-96807"
   ],
-  "published": "2026-10-11T16:11:07Z",
-  "modified": "2026-10-11T16:11:07Z",
+  "published": "2026-10-11T16:10:58Z",
+  "modified": "2026-12-24T19:17:27Z",
   "details": "- CVE-2026-96807: regenerate_ld_cache() created and bind-mounted the\n  per-app .ld.so directory by path, and flatpak_switch_symlink_and_remove()\n  swapped its \"active\" symlink with path-based symlink()/rename()/unlink(),\n  so a sandboxed app could replace ~/.var/app/$APPID/.ld.so with a symlink\n  and have ld.so cache files written at an arbitrary host location;\n  regenerate_ld_cache() now opens the directory with\n  glnx_chase_and_mkdirat(), works on it with *at() syscalls and passes it\n  to bwrap with --bind-fd, and flatpak_switch_symlink_and_remove() takes\n  the directory fd and uses symlinkat()/renameat()/unlinkat()\n- Fix flatpak_switch_symlink_and_remove() returning -1 (truthy) instead of\n  FALSE on one error path",
   "references": [
     {

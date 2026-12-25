@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1783518302",
-  "summary": "runc: Fix of CVE-2026-41579",
+  "summary": "runc: Fix of 3 CVEs",
   "affected": [
     {
       "package": {
@@ -27,12 +27,20 @@
   "upstream": [
     "CVE-2026-41579"
   ],
-  "published": "2026-07-08T13:45:18Z",
-  "modified": "2026-12-02T02:22:07Z",
+  "published": "2026-07-08T13:45:05Z",
+  "modified": "2026-12-02T13:16:56Z",
   "details": "- CVE-2026-41579: fix /dev symlink path traversal in setupPtmx/setupDevSymlinks\n  by resolving /dev inside the rootfs via fd-based helpers",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1783518302.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32283",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33811",
       "type": "ADVISORY"
     },
     {

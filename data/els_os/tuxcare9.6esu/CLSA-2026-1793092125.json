@@ -90,8 +90,8 @@
     "CVE-2026-75804",
     "CVE-2026-35189"
   ],
-  "published": "2026-10-27T09:28:57Z",
-  "modified": "2026-10-27T09:28:57Z",
+  "published": "2026-10-27T09:08:47Z",
+  "modified": "2026-12-24T19:11:12Z",
   "details": "- CVE-2026-84782: reset the DTLS retransmission read position to the start of\n  the message and skip retransmission while a handshake write is suspended,\n  so a retransmit can no longer read past the message buffer or corrupt the\n  state of the suspended write\n- CVE-2026-72897: resize the signature algorithm validity flags when\n  SSL_set_SSL_CTX() switches context mid-handshake, so a replacement context\n  with more provider signature algorithms can no longer cause out-of-bounds\n  heap access\n- CVE-2026-75804: enforce the QUIC connection-level flow control limit for\n  stream data, so a peer can no longer make the receiver buffer far more data\n  than the advertised connection window\n- CVE-2026-35189: compute the full name of relative CRL distribution points\n  only when matching a CRL instead of for every parsed certificate, so a\n  crafted certificate can no longer cause excessive heap growth",
   "references": [
     {

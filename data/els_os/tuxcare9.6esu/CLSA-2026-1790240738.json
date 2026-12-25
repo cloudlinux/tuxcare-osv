@@ -88,8 +88,8 @@
     "CVE-2026-19173",
     "CVE-2026-19154"
   ],
-  "published": "2026-09-25T10:11:08Z",
-  "modified": "2026-09-25T10:11:08Z",
+  "published": "2026-09-24T09:05:41Z",
+  "modified": "2026-09-25T10:14:11Z",
   "details": "- Rebase to webkitgtk 2.54.0, moving this branch onto the release Red Hat ships\n  for the same two flaws (webkit2gtk3-2.54.0-1.el9_8, RHSA-2026:69098).\n- CVE-2026-19173: out-of-bounds write in Skia, reachable from a compromised\n  renderer process; fixed by the rebase to 2.54.0\n- CVE-2026-19154: use-after-free in Skia, reachable from a compromised renderer\n  process; fixed by the rebase to 2.54.0\n- Adopt the CentOS Stream 9 2.54.0 packaging patch set verbatim; skia-s390x.patch\n  and mimalloc.patch are new there for 2.54.0.\n- Drop fix-renderflexbox-typename.patch (was Patch17); the code it patched is\n  gone on 2.54.0.",
   "references": [
     {

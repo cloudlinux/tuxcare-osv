@@ -31,8 +31,8 @@
     "CVE-2026-56860",
     "CVE-2026-56862"
   ],
-  "published": "2026-10-06T09:39:12Z",
-  "modified": "2026-10-06T09:39:12Z",
+  "published": "2026-10-06T09:38:59Z",
+  "modified": "2026-12-24T21:31:49Z",
   "details": "- Rebuild with golang 1.25.7-1.el9_6.tuxcare.els16 to fix the following CVEs\n  - CVE-2026-33818: enforce a maximum recursion depth in encoding/asn1\n    Unmarshal to prevent stack exhaustion on deeply nested structures\n  - CVE-2026-56859: add a recursion depth guard in encoding/xml so that\n    DecodeElement no longer resets the depth counter\n  - CVE-2026-56858: track the JavaScript regexp context in html/template so\n    a pathological input cannot close an unescaped '/' early\n  - CVE-2026-56860: avoid quadratic complexity in net/url resolvePath by\n    resolving \"..\" segments with index-based backtracking\n  - CVE-2026-56862: do not count handshake messages as state-advancing after\n    the crypto/tls handshake has completed, bounding KeyUpdate key derivation",
   "references": [
     {

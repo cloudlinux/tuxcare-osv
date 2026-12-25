@@ -89,8 +89,8 @@
     "CVE-2026-78667",
     "CVE-2026-97031"
   ],
-  "published": "2026-10-28T19:40:01Z",
-  "modified": "2026-10-28T19:40:01Z",
+  "published": "2026-10-28T19:39:50Z",
+  "modified": "2026-10-28T19:40:26Z",
   "details": "- CVE-2026-78669: track the per-stream send window of the vendored\n  golang.org/x/net/http2 as a delta from the connection's initial window, so\n  that a SETTINGS_INITIAL_WINDOW_SIZE change no longer walks every open stream\n  on the server and the client, preventing CPU exhaustion from a SETTINGS flood\n- CVE-2026-78667, CVE-2026-78669, CVE-2026-97031: rebuild against\n  golang >= 1.25.7-1.el9_6.tuxcare.els21 to pick up the standard library fixes\n  in net/http and crypto/tls",
   "references": [
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1793885412",
-  "summary": "containernetworking-plugins: Fix of CVE-2026-97031",
+  "summary": "containernetworking-plugins: Fix of 4 CVEs",
   "affected": [
     {
       "package": {
@@ -27,12 +27,24 @@
   "upstream": [
     "CVE-2026-97031"
   ],
-  "published": "2026-11-05T13:30:24Z",
-  "modified": "2026-11-05T13:30:24Z",
+  "published": "2026-11-05T13:30:13Z",
+  "modified": "2026-12-02T12:49:53Z",
   "details": "- rebuild with newer golang version 1.25.7-1.el9_6.tuxcare.els21 to fix the following CVE\n  - CVE-2026-97031: validate ECH outer extension references in crypto/tls so a\n    malicious inner ClientHello can no longer amplify memory use",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1793885412.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27145",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33811",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667",
       "type": "ADVISORY"
     },
     {

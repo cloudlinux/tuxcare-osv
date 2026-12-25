@@ -108,8 +108,8 @@
     "CVE-2026-94054",
     "CVE-2026-94057"
   ],
-  "published": "2026-09-30T09:05:25Z",
-  "modified": "2026-09-30T09:05:25Z",
+  "published": "2026-09-30T09:05:15Z",
+  "modified": "2026-09-30T09:05:52Z",
   "details": "- CVE-2026-94054: recompute the PROXY protocol v1 header length from the copied\n  line in proxy_protocol_host(), so the following memchr() and end-of-line store\n  cannot read or write past the allocation\n- CVE-2026-94057: make read_message_data_smtp() honour the strict-CRLF state of\n  the current message when receive_swallow_smtp() drains input after a DATA\n  rejection, preventing further SMTP smuggling variants",
   "references": [
     {

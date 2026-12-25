@@ -32,7 +32,7 @@
     "CVE-2026-105803"
   ],
   "published": "2026-12-01T20:56:08Z",
-  "modified": "2026-12-01T20:56:08Z",
+  "modified": "2026-12-01T20:56:39Z",
   "details": "- CVE-2026-69260: Shell metacharacters in an SSH lfs.url/lfs.pushurl\n  from .lfsconfig were sent unquoted to the remote\n  git-lfs-authenticate/transfer command\n- CVE-2026-69261: Cookie headers were forwarded on redirects to a\n  different origin, leaking credentials; Authorization is now also\n  dropped when only the URL scheme changes\n- CVE-2026-78669: Vendored x/net http2: a peer sending many\n  SETTINGS_INITIAL_WINDOW_SIZE changes forced O(streams) work each time,\n  causing CPU exhaustion\n- CVE-2026-105802: Newlines in Git config values (e.g. submodule URL)\n  were parsed as separate options, letting a repo inject custom\n  transfer/extension programs (with prerequisite upstream 52ccb94)\n- CVE-2026-105803: Loose matching of lfs.customtransfer.*.path and of\n  remote/access keys in .lfsconfig let a repo configure an arbitrary\n  custom transfer program",
   "references": [
     {

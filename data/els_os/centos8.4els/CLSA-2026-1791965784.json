@@ -147,8 +147,8 @@
   "upstream": [
     "CVE-2026-19445"
   ],
-  "published": "2026-10-14T08:16:35Z",
-  "modified": "2026-10-14T08:16:35Z",
+  "published": "2026-10-14T08:16:26Z",
+  "modified": "2026-10-14T08:17:00Z",
   "details": "- CVE-2026-19445: look up the SNI servername callback's SSLContext from the\n  connection instead of the borrowed pointer registered with OpenSSL, and hold\n  strong references to that context and to the callback while they are in use,\n  so a callback that switches the socket to another context and drops the last\n  reference to the context carrying it can no longer be reached through freed\n  memory; the servername callback is also unregistered when a context is\n  deallocated, since its SSL_CTX can outlive the Python object",
   "references": [
     {

@@ -311,8 +311,8 @@
     "CVE-2026-14666",
     "CVE-2026-14663"
   ],
-  "published": "2026-10-25T10:46:04Z",
-  "modified": "2026-10-25T10:46:04Z",
+  "published": "2026-10-23T23:05:09Z",
+  "modified": "2026-10-25T10:47:16Z",
   "details": "- CVE-2026-14678: fix out-of-bounds read in pg_trgm's GiST picksplit function\n  with all-true signatures\n- CVE-2026-6470: require USAGE privilege on the subtype in CREATE TYPE AS\n  RANGE, on the composite type in ALTER TABLE OF, and on the types used by\n  stored expressions (defaults, constraints, indexes, policies, rules,\n  triggers, partition keys, domains and function parameter defaults)\n- CVE-2026-18024: fix out-of-bounds read in ascii() on invalid or truncated\n  multibyte characters\n- CVE-2026-14666: invalidate cached plans that depend on row-level security\n  after role membership or role attribute changes\n- CVE-2026-14663: make pgcrypto's PGP encryption fail when the cipher cannot\n  be initialized instead of emitting the plaintext; add the\n  ignore-cipher-failure decryption option to recover such messages",
   "references": [
     {

@@ -353,7 +353,7 @@
     "CVE-2026-103242"
   ],
   "published": "2026-12-02T14:02:30Z",
-  "modified": "2026-12-02T14:02:30Z",
+  "modified": "2026-12-02T14:03:49Z",
   "details": "- CVE-2026-78367: rpmbuild -t macro-expanded the spec member name from a\n  tarball twice, letting a crafted tarball execute arbitrary code\n- CVE-2026-84837: rpmbuild -t passed the tarball filename through macro\n  and shell expansion, letting a crafted filename execute arbitrary\n  commands\n- CVE-2026-95519: Package manifest entries were macro-expanded when\n  opened, allowing command execution via crafted manifest files\n- CVE-2026-95520: Archive iteration trusted symlink size from the\n  payload without checking it against the header link target\n- CVE-2026-95521: Source RPM install macro-expanded spec/source\n  basenames from the package header, allowing command injection\n- CVE-2026-103242: rpmfiles populated file signature data from header\n  without validating type/size/hex content, allowing memory corruption\n  via crafted packages",
   "references": [
     {

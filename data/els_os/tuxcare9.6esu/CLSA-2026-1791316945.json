@@ -27,8 +27,8 @@
   "upstream": [
     "CVE-2026-16730"
   ],
-  "published": "2026-10-06T20:02:37Z",
-  "modified": "2026-10-06T20:02:37Z",
+  "published": "2026-10-06T20:02:27Z",
+  "modified": "2026-10-06T20:02:48Z",
   "details": "- CVE-2026-16730: bump RLIMIT_NOFILE to the hard limit at startup. This raises the\n  session bus file-descriptor headroom from 1024 to 524288; the system unit sets a\n  single LimitNOFILE=16384, so soft equals hard there and the bump is a no-op.\n  accept4() in src/bus/listener.c still treats EMFILE/ENFILE as fatal, as upstream does.",
   "references": [
     {

@@ -29,8 +29,8 @@
     "CVE-2026-56860",
     "CVE-2026-56862"
   ],
-  "published": "2026-11-04T08:57:17Z",
-  "modified": "2026-11-04T08:57:17Z",
+  "published": "2026-09-15T09:33:54Z",
+  "modified": "2026-12-24T21:31:49Z",
   "details": "- rebuild with golang 1.25.7-1.el9_6.tuxcare.els16 to fix Go standard library CVEs\n- CVE-2026-33818: enforce a maximum recursion depth in encoding/asn1 Unmarshal\n  to prevent stack exhaustion when parsing deeply-nested recursive structures\n- CVE-2026-56860: avoid quadratic complexity in net/url resolvePath by\n  resolving '..' segments with index-based backtracking on a byte buffer\n- CVE-2026-56862: do not count handshake messages as state-advancing after the\n  handshake has completed in crypto/tls, bounding the key derivation work a\n  client can force with repeated KeyUpdate messages",
   "references": [
     {

@@ -151,7 +151,7 @@
     "CVE-2026-93523"
   ],
   "published": "2026-12-02T13:07:41Z",
-  "modified": "2026-12-02T13:07:41Z",
+  "modified": "2026-12-24T15:54:23Z",
   "details": "- CVE-2026-88812: XKB SetGeometry freed a doodad text string on the font\n  string error path without clearing the pointer, so freeing the geometry\n  freed it a second time (double free)\n- CVE-2026-93516: removing an input device left passive grabs that\n  referenced it, and a later pointer event dereferenced the freed modifier\n  device (use-after-free)\n- CVE-2026-93521: RandR ChangeProviderProperty set the wrong property size\n  for PropModePrepend and PropModeAppend and copied the old data to the\n  wrong offset for PropModePrepend (heap buffer overflow)\n- CVE-2026-93523: XIPassiveUngrabDevice did not validate modifier values,\n  so a modifier above 255 cleared a bit past the grab detail mask (heap\n  buffer overflow)",
   "references": [
     {
