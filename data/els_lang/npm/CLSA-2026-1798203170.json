@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798203170",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T13:52:49Z",
+  "summary": "TuxCare security update for h3 (6 CVEs)",
+  "details": "TuxCare rebuilt h3 to address 6 CVEs. Fixed in 1.10.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-23527",
+    "CVE-2026-33490",
+    "CVE-2026-86251",
+    "CVE-2026-86253",
+    "GHSA-72gr-qfp7-vwhw",
+    "GHSA-wr4h-v87w-p3r7"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "h3",
+        "purl": "pkg:npm/h3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.10.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.10.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.10.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.10.1",
+          "fixed_version": "1.10.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

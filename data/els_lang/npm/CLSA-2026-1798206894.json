@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798206894",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T14:54:55Z",
+  "summary": "TuxCare security update for basic-ftp (4 CVEs)",
+  "details": "TuxCare rebuilt basic-ftp to address 4 CVEs. Fixed in 5.0.5-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-152866",
+    "GHSA-2w5v-vj22-jp27",
+    "GHSA-5rfr-xx34-2xxv",
+    "GHSA-pc2x-w5vw-m98c"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "basic-ftp",
+        "purl": "pkg:npm/basic-ftp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.5-tuxcare.0"
+            },
+            {
+              "fixed": "5.0.5-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.0.5",
+        "5.0.5-tuxcare.1",
+        "5.0.5-tuxcare.2",
+        "5.0.5-tuxcare.3",
+        "5.0.5-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.0.5",
+          "fixed_version": "5.0.5-tuxcare.5"
+        }
+      }
+    }
+  ]
+}

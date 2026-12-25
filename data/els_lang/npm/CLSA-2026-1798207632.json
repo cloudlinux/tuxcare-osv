@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798207632",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T15:07:12Z",
+  "summary": "TuxCare security update for knex (3 CVEs)",
+  "details": "TuxCare rebuilt knex to address 3 CVEs. Fixed in 3.0.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-142190",
+    "CVE-2026-142191",
+    "CVE-2026-142192"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "knex",
+        "purl": "pkg:npm/knex"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.1-tuxcare.0"
+            },
+            {
+              "fixed": "3.0.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.0.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.0.1",
+          "fixed_version": "3.0.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

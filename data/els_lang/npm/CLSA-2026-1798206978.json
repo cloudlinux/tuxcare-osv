@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798206978",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T14:56:19Z",
+  "summary": "TuxCare security update for brace-expansion (1 CVE)",
+  "details": "TuxCare rebuilt brace-expansion to address 1 CVE. Fixed in 1.1.11-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-45149"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "brace-expansion",
+        "purl": "pkg:npm/brace-expansion"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.11-tuxcare.0"
+            },
+            {
+              "fixed": "1.1.11-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.11",
+        "1.1.11-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.11",
+          "fixed_version": "1.1.11-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

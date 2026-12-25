@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798148632",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-24T22:43:53Z",
+  "summary": "TuxCare security update for @babel/plugin-transform-modules-systemjs (1 CVE)",
+  "details": "TuxCare rebuilt @babel/plugin-transform-modules-systemjs to address 1 CVE. Fixed in 7.10.5-tuxcare.7.",
+  "upstream": [
+    "CVE-2026-44728"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@babel/plugin-transform-modules-systemjs",
+        "purl": "pkg:npm/%40babel/plugin-transform-modules-systemjs"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.10.5-tuxcare.0"
+            },
+            {
+              "fixed": "7.10.5-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.10.5",
+        "7.10.5-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.10.5",
+          "fixed_version": "7.10.5-tuxcare.7"
+        }
+      }
+    }
+  ]
+}

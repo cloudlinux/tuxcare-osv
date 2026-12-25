@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798206172",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T14:42:52Z",
+  "summary": "TuxCare security update for image-size (1 CVE)",
+  "details": "TuxCare rebuilt image-size to address 1 CVE. Fixed in 1.2.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-150225"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "image-size",
+        "purl": "pkg:npm/image-size"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.1-tuxcare.0"
+            },
+            {
+              "fixed": "1.2.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.2.1",
+        "1.2.1-tuxcare.1",
+        "1.2.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.2.1",
+          "fixed_version": "1.2.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

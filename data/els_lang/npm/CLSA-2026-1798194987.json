@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798194987",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T11:36:28Z",
+  "summary": "TuxCare security update for js-yaml (1 CVE)",
+  "details": "TuxCare rebuilt js-yaml to address 1 CVE. Fixed in 4.1.0-tuxcare.3.",
+  "upstream": [
+    "GHSA-r3ph-w7gj-g6xm"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "js-yaml",
+        "purl": "pkg:npm/js-yaml"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0-tuxcare.0"
+            },
+            {
+              "fixed": "4.1.0-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.0",
+        "4.1.0-tuxcare.1",
+        "4.1.0-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.0",
+          "fixed_version": "4.1.0-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

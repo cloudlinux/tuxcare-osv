@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798208888",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T15:28:08Z",
+  "summary": "TuxCare security update for import-in-the-middle (1 CVE)",
+  "details": "TuxCare rebuilt import-in-the-middle to address 1 CVE. Fixed in 1.3.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-38704"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "import-in-the-middle",
+        "purl": "pkg:npm/import-in-the-middle"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.3.5-tuxcare.0"
+            },
+            {
+              "fixed": "1.3.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.3.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.3.5",
+          "fixed_version": "1.3.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

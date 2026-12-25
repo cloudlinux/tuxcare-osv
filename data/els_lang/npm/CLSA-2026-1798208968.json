@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798208968",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T15:29:28Z",
+  "summary": "TuxCare security update for highlight.js (2 CVEs)",
+  "details": "TuxCare rebuilt highlight.js to address 2 CVEs. Fixed in 9.15.8-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-26237",
+    "GHSA-7wwv-vh3v-89cq"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "highlight.js",
+        "purl": "pkg:npm/highlight.js"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.15.8-tuxcare.0"
+            },
+            {
+              "fixed": "9.15.8-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.15.8"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.15.8",
+          "fixed_version": "9.15.8-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

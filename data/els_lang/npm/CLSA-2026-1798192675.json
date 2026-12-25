@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798192675",
+  "modified": "2026-12-25T16:58:57Z",
+  "published": "2026-12-25T10:57:56Z",
+  "summary": "TuxCare security update for fontkit (1 CVE)",
+  "details": "TuxCare rebuilt fontkit to address 1 CVE. Fixed in 1.9.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-151174"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "fontkit",
+        "purl": "pkg:npm/fontkit"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.0-tuxcare.0"
+            },
+            {
+              "fixed": "1.9.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.9.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.9.0",
+          "fixed_version": "1.9.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
