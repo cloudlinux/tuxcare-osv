@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1798134517",
-  "summary": "sssd: Fix of 5 CVEs",
+  "summary": "sssd: Fix of 6 CVEs",
   "affected": [
     {
       "package": {
@@ -692,7 +692,7 @@
     "CVE-2026-104037"
   ],
   "published": "2026-12-24T17:48:39Z",
-  "modified": "2026-12-24T17:49:51Z",
+  "modified": "2026-12-25T08:46:24Z",
   "details": "- CVE-2026-104033: LDAP access provider treated shadowExpire=0 (expired\n  at the epoch) as not expired, granting access to expired accounts\n- CVE-2026-104034: KCM TGT renewal used a ccache name freed before the\n  deferred renewal callback ran (use-after-free)\n- CVE-2026-104035: KCM per-connection credential cache was never pruned,\n  letting local users exhaust responder memory (DoS)\n- CVE-2026-104036: NFS idmap plugin copied a memcache user/group name\n  into a too-small buffer after detecting it (buffer overflow)\n- CVE-2026-104037: Responder accepted packets shorter than the header,\n  underflowing the body length used by request parsers (OOB read)",
   "references": [
     {
@@ -717,6 +717,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104037",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104043",
       "type": "ADVISORY"
     }
   ]
