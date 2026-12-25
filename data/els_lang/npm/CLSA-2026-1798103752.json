@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798103752",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T10:15:53Z",
+  "summary": "TuxCare security update for turbo-stream (1 CVE)",
+  "details": "TuxCare rebuilt turbo-stream to address 1 CVE. Fixed in 2.4.0-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-34077"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "turbo-stream",
+        "purl": "pkg:npm/turbo-stream"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.4.0-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.4.0",
+        "2.4.0-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.4.0",
+          "fixed_version": "2.4.0-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

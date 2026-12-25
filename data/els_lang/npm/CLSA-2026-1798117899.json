@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798117899",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T14:11:40Z",
+  "summary": "TuxCare security update for glob (1 CVE)",
+  "details": "TuxCare rebuilt glob to address 1 CVE. Fixed in 10.3.10-tuxcare.4.",
+  "upstream": [
+    "CVE-2026-137196"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "glob",
+        "purl": "pkg:npm/glob"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.3.10-tuxcare.0"
+            },
+            {
+              "fixed": "10.3.10-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.3.10",
+        "10.3.10-tuxcare.1",
+        "10.3.10-tuxcare.2",
+        "10.3.10-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.3.10",
+          "fixed_version": "10.3.10-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

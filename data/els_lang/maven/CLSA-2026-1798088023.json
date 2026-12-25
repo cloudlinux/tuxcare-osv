@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798088023",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T05:53:44Z",
+  "summary": "TuxCare security update for ch.qos.logback:logback-classic (1 CVE)",
+  "details": "TuxCare rebuilt ch.qos.logback:logback-classic to address 1 CVE. Fixed in 1.1.10-tuxcare.3.",
+  "upstream": [
+    "CVE-2017-5929"
+  ],
+  "related": [
+    "CLSA-2026-1798076744"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "ch.qos.logback:logback-classic",
+        "purl": "pkg:maven/ch.qos.logback/logback-classic"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.10"
+            },
+            {
+              "fixed": "1.1.10-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1.10",
+        "1.1.10-tuxcare.1",
+        "1.1.10-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1.10",
+          "fixed_version": "1.1.10-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

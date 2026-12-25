@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798111980",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T12:33:01Z",
+  "summary": "TuxCare security update for react-router (7 CVEs)",
+  "details": "TuxCare rebuilt react-router to address 7 CVEs. Fixed in 7.14.1-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-139994",
+    "CVE-2026-139995",
+    "CVE-2026-139996",
+    "CVE-2026-139997",
+    "CVE-2026-139998",
+    "CVE-2026-139999",
+    "CVE-2026-42211"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "react-router",
+        "purl": "pkg:npm/react-router"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.14.1-tuxcare.0"
+            },
+            {
+              "fixed": "7.14.1-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.14.1",
+        "7.14.1-tuxcare.1",
+        "7.14.1-tuxcare.2",
+        "7.14.1-tuxcare.3",
+        "7.14.1-tuxcare.4",
+        "7.14.1-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.14.1",
+          "fixed_version": "7.14.1-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798092182",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T07:03:03Z",
+  "summary": "TuxCare security update for org.apache.httpcomponents:httpclient (3 CVEs)",
+  "details": "TuxCare rebuilt org.apache.httpcomponents:httpclient to address 3 CVEs. Fixed in 4.3.4-tuxcare.1.",
+  "upstream": [
+    "CVE-2014-3577",
+    "CVE-2015-5262",
+    "CVE-2020-13956"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.httpcomponents:httpclient",
+        "purl": "pkg:maven/org.apache.httpcomponents/httpclient"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.4"
+            },
+            {
+              "fixed": "4.3.4-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.3.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.3.4",
+          "fixed_version": "4.3.4-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

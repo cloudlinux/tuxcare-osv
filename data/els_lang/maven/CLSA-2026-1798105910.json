@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798105910",
+  "modified": "2026-12-25T05:17:22Z",
+  "published": "2026-12-24T10:51:51Z",
+  "summary": "TuxCare security update for org.jline:jline-remote-telnet (1 CVE)",
+  "details": "TuxCare rebuilt org.jline:jline-remote-telnet to address 1 CVE. Fixed in 3.19.0-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-56741"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jline:jline-remote-telnet",
+        "purl": "pkg:maven/org.jline/jline-remote-telnet"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.19.0"
+            },
+            {
+              "fixed": "3.19.0-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.19.0",
+        "3.19.0-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.19.0",
+          "fixed_version": "3.19.0-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
