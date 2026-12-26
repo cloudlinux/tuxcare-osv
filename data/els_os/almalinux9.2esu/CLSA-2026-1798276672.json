@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798276672",
+  "summary": "pki-servlet-engine security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "pki-servlet-4.0-api",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-4.0-api?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.2.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "pki-servlet-engine",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-engine?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.2.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2023-45648"
+  ],
+  "published": "2026-12-26T09:17:54Z",
+  "modified": "2026-12-26T09:18:17Z",
+  "details": "- CVE-2023-45648: A specially crafted, invalid trailer header could cause\n  Tomcat to treat a single request as multiple requests leading to the\n  possibility of request smuggling when behind a reverse proxy",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798276672.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "type": "ADVISORY"
+    }
+  ]
+}
