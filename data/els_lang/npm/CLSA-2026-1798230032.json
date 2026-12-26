@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798230032",
+  "modified": "2026-12-26T04:14:56Z",
+  "published": "2026-12-25T21:20:32Z",
+  "summary": "TuxCare security update for superagent (1 CVE)",
+  "details": "TuxCare rebuilt superagent to address 1 CVE. Fixed in 1.8.5-tuxcare.1.",
+  "upstream": [
+    "CVE-2017-16129"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "superagent",
+        "purl": "pkg:npm/superagent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.8.5-tuxcare.0"
+            },
+            {
+              "fixed": "1.8.5-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.8.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.8.5",
+          "fixed_version": "1.8.5-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798226380",
+  "modified": "2026-12-26T04:14:56Z",
+  "published": "2026-12-25T20:19:42Z",
+  "summary": "TuxCare security update for mquery (1 CVE)",
+  "details": "TuxCare rebuilt mquery to address 1 CVE. Fixed in 3.2.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-35149"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "mquery",
+        "purl": "pkg:npm/mquery"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.2-tuxcare.0"
+            },
+            {
+              "fixed": "3.2.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.2",
+          "fixed_version": "3.2.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
