@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798284077",
+  "modified": "2026-12-26T15:41:58Z",
+  "published": "2026-12-26T12:21:18Z",
+  "summary": "TuxCare security update for axios (4 CVEs)",
+  "details": "TuxCare rebuilt axios to address 4 CVEs. Fixed in 1.7.7-tuxcare.12.",
+  "upstream": [
+    "CVE-2026-144325",
+    "CVE-2026-144326",
+    "CVE-2026-144328",
+    "CVE-2026-67316"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "axios",
+        "purl": "pkg:npm/axios"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7.7-tuxcare.0"
+            },
+            {
+              "fixed": "1.7.7-tuxcare.12"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.7.7",
+        "1.7.7-tuxcare.1",
+        "1.7.7-tuxcare.10",
+        "1.7.7-tuxcare.11",
+        "1.7.7-tuxcare.2",
+        "1.7.7-tuxcare.3",
+        "1.7.7-tuxcare.4",
+        "1.7.7-tuxcare.5",
+        "1.7.7-tuxcare.6",
+        "1.7.7-tuxcare.7",
+        "1.7.7-tuxcare.8",
+        "1.7.7-tuxcare.9"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.7.7",
+          "fixed_version": "1.7.7-tuxcare.12"
+        }
+      }
+    }
+  ]
+}
