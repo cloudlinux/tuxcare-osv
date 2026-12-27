@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1797224419",
-  "summary": "Fix of 10 CVEs",
+  "summary": "linux security update",
   "affected": [
     {
       "package": {
@@ -701,7 +701,7 @@
     "CVE-2026-23336"
   ],
   "published": "2026-12-14T05:00:21Z",
-  "modified": "2026-12-14T05:02:23Z",
+  "modified": "2026-12-27T07:42:05Z",
   "details": "* CVE-2026-64565\n     - Input: ims-pcu - fix heap-buffer-overflow in ims_pcu_process_data()\n       {CVE-2026-64565}\n   * CVE-2023-53827\n     - Bluetooth: L2CAP: Fix use-after-free in l2cap_disconnect_{req,rsp}\n       {CVE-2023-53827}\n   * CVE-2025-37782\n     - hfs/hfsplus: fix slab-out-of-bounds in hfs_bnode_read_key {CVE-2025-37782}\n   * CVE-2026-98341\n     - wifi: cfg80211: restore scan request module ABI {CVE-2026-98341}\n     - wifi: cfg80211: avoid tracing stale scan requests {CVE-2026-98341}\n   * CVE-2026-53358\n     - Bluetooth: L2CAP: use chan timer to close channels in cleanup_listen()\n       {CVE-2026-53358}\n   * CVE-2026-46065\n     - fbdev: defio: Disconnect deferred I/O from the lifetime of struct fb_info\n       {CVE-2026-46065}\n   * CVE-2026-46004\n     - ALSA: caiaq: Handle probe errors properly {CVE-2026-46004}\n   * CVE-2026-68184\n     - cdrom: fix stack out-of-bounds read in CDROMVOLCTRL {CVE-2026-68184}\n   * CVE-2026-46181\n     - RDMA/mlx4: harden SRQ publication and copyout cleanup {CVE-2026-46181}\n   * CVE-2024-49950\n     - Bluetooth: hci_core: Fix calling mgmt_device_connected {CVE-2024-49950}\n   * CVE-2026-23253\n     - media: dvb-core: fix wrong reinitialization of ringbuffer on reopen\n       {CVE-2026-23253}\n   * CVE-2026-43111\n     - HID: roccat: fix use-after-free in roccat_report_event {CVE-2026-43111}\n   * CVE-2026-46307\n     - wifi: ath5k: do not access array OOB {CVE-2026-46307}\n   * CVE-2026-23336\n     - wifi: cfg80211: cancel rfkill_block work in wiphy_unregister()\n       {CVE-2026-23336}\n   * Miscellaneous upstream changes\n     - Input: ims-pcu - fix logic error in packet reset\n     - Bluetooth: Fix l2cap_disconnect_req deadlock\n     - hfs/hfsplus: zero-initialize buffer in hfs_bnode_read\n     - Bluetooth: reject deleted L2CAP channels in BNEP and HIDP\n     - Bluetooth: L2CAP: refuse adding an already connected channel\n     - Bluetooth: L2CAP: check channel connection safely in socket options\n     - Bluetooth: 6lowpan: recognize deleted channels with retained connections\n     - Bluetooth: L2CAP: Fix UAF in channel timeout by holding conn ref\n     - Bluetooth: L2CAP: fix chan ref leak in l2cap_chan_timeout() on !conn\n     - ALSA: caiaq: Fix potential double-free at error path\n     - ALSA: caiaq: Fix potentially leftover ep1_in_urb at error path\n   * Bump ABI 4.4.0-298",
   "references": [
     {
@@ -730,6 +730,10 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46065",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46178",
       "type": "ADVISORY"
     },
     {
