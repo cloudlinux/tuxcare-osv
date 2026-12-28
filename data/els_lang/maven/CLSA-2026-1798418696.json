@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798418696",
+  "modified": "2026-12-28T08:27:19Z",
+  "published": "2026-12-28T01:44:57Z",
+  "summary": "TuxCare security update for commons-codec:commons-codec (1 CVE)",
+  "details": "TuxCare rebuilt commons-codec:commons-codec to address 1 CVE. Fixed in 1.16.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-119078"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "commons-codec:commons-codec",
+        "purl": "pkg:maven/commons-codec/commons-codec"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.16.0"
+            },
+            {
+              "fixed": "1.16.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.16.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.16.0",
+          "fixed_version": "1.16.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

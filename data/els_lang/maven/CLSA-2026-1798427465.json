@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798427465",
+  "modified": "2026-12-28T08:27:19Z",
+  "published": "2026-12-28T04:11:06Z",
+  "summary": "TuxCare security update for com.thoughtworks.xstream:xstream (5 CVEs)",
+  "details": "TuxCare rebuilt com.thoughtworks.xstream:xstream to address 5 CVEs. Fixed in 1.4.11.1-tuxcare.3.",
+  "upstream": [
+    "CVE-2021-39141",
+    "CVE-2021-39147",
+    "CVE-2021-39149",
+    "CVE-2021-39154",
+    "CVE-2022-41966"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.thoughtworks.xstream:xstream",
+        "purl": "pkg:maven/com.thoughtworks.xstream/xstream"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.11.1"
+            },
+            {
+              "fixed": "1.4.11.1-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.11.1",
+        "1.4.11.1-tuxcare.1",
+        "1.4.11.1-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.11.1",
+          "fixed_version": "1.4.11.1-tuxcare.3"
+        }
+      }
+    }
+  ]
+}
