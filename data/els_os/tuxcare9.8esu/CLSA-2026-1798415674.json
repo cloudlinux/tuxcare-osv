@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798415674",
+  "summary": "wget security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "wget",
+        "purl": "pkg:rpm/tuxcare/wget?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.21.1-11.el9_8.tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2024-10524"
+  ],
+  "published": "2026-12-27T23:54:36Z",
+  "modified": "2026-12-27T23:54:59Z",
+  "details": "- CVE-2024-10524: Applications that use Wget to access a remote resource using\n  shorthand URLs and pass arbitrary user credentials in the URL are vulnerable",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798415674.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10524",
+      "type": "ADVISORY"
+    }
+  ]
+}
