@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798465610",
+  "modified": "2026-12-28T20:40:08Z",
+  "published": "2026-12-28T14:46:50Z",
+  "summary": "TuxCare security update for nodemailer (1 CVE)",
+  "details": "TuxCare rebuilt nodemailer to address 1 CVE. Fixed in 10.0.15-tuxcare.6.",
+  "upstream": [
+    "CVE-2026-160626"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "nodemailer",
+        "purl": "pkg:npm/nodemailer"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0.15-tuxcare.0"
+            },
+            {
+              "fixed": "10.0.15-tuxcare.6"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.0.15",
+        "10.0.15-tuxcare.1",
+        "10.0.15-tuxcare.2",
+        "10.0.15-tuxcare.3",
+        "10.0.15-tuxcare.4",
+        "10.0.15-tuxcare.5"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.0.15",
+          "fixed_version": "10.0.15-tuxcare.6"
+        }
+      }
+    }
+  ]
+}

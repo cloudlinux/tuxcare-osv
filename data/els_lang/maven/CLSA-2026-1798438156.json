@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798438156",
+  "modified": "2026-12-28T20:40:08Z",
+  "published": "2026-12-28T07:09:16Z",
+  "summary": "TuxCare security update for org.lz4:lz4-java (2 CVEs)",
+  "details": "TuxCare rebuilt org.lz4:lz4-java to address 2 CVEs. Fixed in 1.4.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-12183",
+    "CVE-2026-59949"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.lz4:lz4-java",
+        "purl": "pkg:maven/org.lz4/lz4-java"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.0"
+            },
+            {
+              "fixed": "1.4.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.0",
+          "fixed_version": "1.4.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

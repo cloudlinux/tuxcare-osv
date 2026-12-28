@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798452124",
+  "modified": "2026-12-28T20:40:08Z",
+  "published": "2026-12-28T11:02:05Z",
+  "summary": "TuxCare security update for next (2 CVEs)",
+  "details": "TuxCare rebuilt next to address 2 CVEs. Fixed in 15.1.2-tuxcare.7.",
+  "upstream": [
+    "CVE-2026-119347",
+    "CVE-2026-119348"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "next",
+        "purl": "pkg:npm/next"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1.2-tuxcare.0"
+            },
+            {
+              "fixed": "15.1.2-tuxcare.7"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "15.1.2",
+        "15.1.2-tuxcare.1",
+        "15.1.2-tuxcare.2",
+        "15.1.2-tuxcare.3",
+        "15.1.2-tuxcare.4",
+        "15.1.2-tuxcare.5",
+        "15.1.2-tuxcare.6"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "15.1.2",
+          "fixed_version": "15.1.2-tuxcare.7"
+        }
+      }
+    }
+  ]
+}
