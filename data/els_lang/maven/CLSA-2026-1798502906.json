@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798502906",
+  "modified": "2026-12-29T12:08:34Z",
+  "published": "2026-12-29T05:24:40Z",
+  "summary": "TuxCare security update for org.jetbrains.kotlin:kotlin-stdlib (1 CVE)",
+  "details": "TuxCare rebuilt org.jetbrains.kotlin:kotlin-stdlib to address 1 CVE. Fixed in 1.4.20-tuxcare.2.",
+  "upstream": [
+    "CVE-2022-24329"
+  ],
+  "related": [
+    "CLSA-2026-1798518280"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jetbrains.kotlin:kotlin-stdlib",
+        "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.20"
+            },
+            {
+              "fixed": "1.4.20-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.20",
+        "1.4.20-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.20",
+          "fixed_version": "1.4.20-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
