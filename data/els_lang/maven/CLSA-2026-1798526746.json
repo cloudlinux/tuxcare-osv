@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798526746",
+  "modified": "2026-12-29T19:57:19Z",
+  "published": "2026-12-29T07:45:47Z",
+  "summary": "TuxCare security update for org.codehaus.groovy (1 CVE)",
+  "details": "TuxCare rebuilt 2 org.codehaus.groovy packages to address 1 CVE. Fixed in 2.1.6-tuxcare.2.",
+  "upstream": [
+    "CVE-2015-3253"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.codehaus.groovy:groovy",
+        "purl": "pkg:maven/org.codehaus.groovy/groovy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.6"
+            },
+            {
+              "fixed": "2.1.6-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.6",
+        "2.1.6-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.6",
+          "fixed_version": "2.1.6-tuxcare.2"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.codehaus.groovy:groovy-all",
+        "purl": "pkg:maven/org.codehaus.groovy/groovy-all"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.6"
+            },
+            {
+              "fixed": "2.1.6-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.1.6",
+        "2.1.6-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.1.6",
+          "fixed_version": "2.1.6-tuxcare.2"
+        }
+      }
+    }
+  ]
+}
