@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798536984",
+  "summary": "els-os-release bug fix update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "els-os-release",
+        "purl": "pkg:rpm/tuxcare/els-os-release?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.0-2.el7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-29T09:36:26Z",
+  "modified": "2026-12-29T09:36:35Z",
+  "details": "- Ship the pristine UEKR6 file in %{_datadir}/els-os-release and own the\n  /etc/yum.repos.d copy as %ghost: no in-place edits, no .rpmnew clutter\n- %posttrans works both ways: drop our copy (only if it has our marker) when\n  another .repo defines [oraclelinux7-els-UEKR6], restore it when none does\n- Warn when the section is left only in a .rpmsave/.rpmorig file",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1798536984.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

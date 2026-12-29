@@ -172,7 +172,7 @@
     "CVE-2026-118580"
   ],
   "published": "2026-12-28T22:52:19Z",
-  "modified": "2026-12-28T22:52:52Z",
+  "modified": "2026-12-29T09:04:14Z",
   "details": "- CVE-2026-65183: Unix domain socket created by NIO/APR connectors is\n  exposed to a TOCTOU race where permissions are set only after bind,\n  allowing local access\n- CVE-2026-66422: Context role mappings were applied through\n  security-role-ref lookups, letting role checks resolve to unintended\n  roles (authorization bypass)\n- CVE-2026-75973: JASPIC provider/ServerAuthConfig and callback handler\n  caching was inconsistent across contexts and re-registration, so\n  requests could use stale or shared auth\u2026\n- CVE-2026-116561: A JASPIC secureResponse() failure was only logged, so\n  the unsecured response was still sent and programmatic authenticate()\n  reported success\n- CVE-2026-118580: LockOutRealm keyed failures on the raw user name, so\n  case, space, invisible or Unicode variants of one user bypassed the\n  brute-force lockout",
   "references": [
     {
@@ -197,6 +197,22 @@
     },
     {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75973",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80353",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87022",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93446",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94232",
       "type": "ADVISORY"
     }
   ]

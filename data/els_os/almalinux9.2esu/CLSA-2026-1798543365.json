@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798543365",
+  "summary": "spamassassin security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "spamassassin",
+        "purl": "pkg:rpm/tuxcare/spamassassin?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.6-5.el9_2.tuxcare.els4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-133550",
+    "CVE-2026-138228",
+    "CVE-2026-116373"
+  ],
+  "published": "2026-12-29T11:22:47Z",
+  "modified": "2026-12-29T11:23:12Z",
+  "details": "- CVE-2026-133550: Perl code in a crafted rule file run by sa-compile\n- CVE-2026-138228: flood of DNS queries caused by a crafted message in URIDNSBL and AskDNS\n- CVE-2026-116373: denial of service through unfinished SSL connections in spamd",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798543365.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116373",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133550",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138228",
+      "type": "ADVISORY"
+    }
+  ]
+}

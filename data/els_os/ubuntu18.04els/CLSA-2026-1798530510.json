@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798530510",
+  "summary": "sudo security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "sudo",
+        "purl": "pkg:deb/tuxcare/sudo?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.21p2-3ubuntu1.6+tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Ubuntu:18.04",
+        "name": "sudo-ldap",
+        "purl": "pkg:deb/tuxcare/sudo-ldap?distro=ubuntu-18.04"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.21p2-3ubuntu1.6+tuxcare.els5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-155918"
+  ],
+  "published": "2026-12-29T07:48:31Z",
+  "modified": "2026-12-29T07:48:56Z",
+  "details": "* SECURITY UPDATE: global sudoers Defaults skipped when the SSSD query fails\n     - debian/patches/CVE-2026-155918.patch: only treat a missing SSSD sudo\n       connector as non-fatal in sudo_sss_setdefs() in\n       plugins/sudoers/sssd.c, and stop when a sudoers source cannot return\n       its defaults in plugins/sudoers/sudoers.c\n     - CVE-2026-155918",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1798530510.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155918",
+      "type": "ADVISORY"
+    }
+  ]
+}
