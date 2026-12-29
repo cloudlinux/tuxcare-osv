@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798502588",
+  "summary": "java-1.7.0-openjdk security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "java-1.7.0-openjdk",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "java-1.7.0-openjdk-demo",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-demo?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "java-1.7.0-openjdk-devel",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-devel?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "java-1.7.0-openjdk-javadoc",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-javadoc?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:6",
+        "name": "java-1.7.0-openjdk-src",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-src?distro=oraclelinux-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-91403"
+  ],
+  "published": "2026-12-29T00:03:20Z",
+  "modified": "2026-12-29T00:03:46Z",
+  "details": "- CVE-2026-91403: distrust eMudhra intermediate CA certificates signed\n  with weak keys by adding them to blacklisted.certs (JDK-8395142)",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux6els/CLSA-2026-1798502588.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403",
+      "type": "ADVISORY"
+    }
+  ]
+}

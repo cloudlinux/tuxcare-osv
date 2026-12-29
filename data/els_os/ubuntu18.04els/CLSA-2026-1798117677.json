@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1798117677",
-  "summary": "Fix CVE(s): CVE-2026-123978, CVE-2026-123980, CVE-2026-123983",
+  "summary": "hplip security update",
   "affected": [
     {
       "package": {
@@ -230,7 +230,7 @@
     "CVE-2026-123983"
   ],
   "published": "2026-12-24T13:07:58Z",
-  "modified": "2026-12-24T13:08:30Z",
+  "modified": "2026-12-28T18:43:59Z",
   "details": "* SECURITY UPDATE: buffer overflows while reading the image data of an LEDM\n     scanner and an aborted mDNS printer search (ELSCVE-317738)\n     - debian/patches/CVE-2026-123978.patch: limit the length of the chunk size\n       line and refuse chunks larger than the scan buffer in\n       scan/sane/bb_ledm.c, reject truncated records in base/mdns.py\n     - CVE-2026-123978\n   * SECURITY UPDATE: heap buffer overflows in the hpmud DOT4 transport and in\n     the raster page handling of hpcups and hpcupsfax (ELSCVE-317737)\n     - debian/patches/CVE-2026-123980.patch: reject DOT4 packets shorter than\n       their header in io/hpmud/dot4.c, refuse pages with a zero or oversized\n       width and compute the page buffer sizes without overflow in\n       prnt/hpcups/HPCupsFilter.cpp and prnt/hpijs/hpcupsfax.cpp\n     - CVE-2026-123980\n   * SECURITY UPDATE: command and PJL injection through user names, job titles,\n     job ids and plug-in addresses (ELSCVE-317739)\n     - debian/patches/CVE-2026-123983.patch: quote the values passed to the\n       shell in installer/pluginhandler.py and logcapture.py, fetch the plug-in\n       list over https, escape the PJL strings in prnt/hpps/hppsfilter.c, and\n       keep user names and job ids with a path separator out of the temporary\n       file names of the hp backend and the hpcups, hpcupsfax, hpijs and hpps\n       filters\n     - CVE-2026-123983",
   "references": [
     {
@@ -242,7 +242,15 @@
       "type": "ADVISORY"
     },
     {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123979",
+      "type": "ADVISORY"
+    },
+    {
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123980",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123981",
       "type": "ADVISORY"
     },
     {
