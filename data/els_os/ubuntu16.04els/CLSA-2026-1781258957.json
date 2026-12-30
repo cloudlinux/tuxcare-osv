@@ -327,9 +327,9 @@
   "upstream": [
     "CVE-2026-43961"
   ],
-  "published": "2026-06-12T10:09:34Z",
-  "modified": "2026-06-12T10:09:34Z",
-  "details": "   * SECURITY UPDATE: code injection in the netrw plugin via the mf\n     (mark file) command: s:NetrwMarkFile() embedded the marked filename\n     into a filter() expression by string concatenation, so a crafted\n     filename containing vimscript (e.g. nested execute()) was evaluated\n     when the user marked it in a netrw listing.\n     - debian/patches/CVE-2026-43961.patch: reference the filename\n       variable directly in the filter() expression instead of\n       concatenating it, in runtime/autoload/netrw.vim; matches upstream\n       patch 9.2.0480.\n     - CVE-2026-43961",
+  "published": "2026-06-12T10:09:21Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: code injection in the netrw plugin via the mf\n     (mark file) command: s:NetrwMarkFile() embedded the marked filename\n     into a filter() expression by string concatenation, so a crafted\n     filename containing vimscript (e.g. nested execute()) was evaluated\n     when the user marked it in a netrw listing.\n     - debian/patches/CVE-2026-43961.patch: reference the filename\n       variable directly in the filter() expression instead of\n       concatenating it, in runtime/autoload/netrw.vim; matches upstream\n       patch 9.2.0480.\n     - CVE-2026-43961",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1781258957.html",

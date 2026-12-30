@@ -247,9 +247,9 @@
   "upstream": [
     "CVE-2026-7210"
   ],
-  "published": "2026-06-08T09:07:23Z",
-  "modified": "2026-06-08T09:07:23Z",
-  "details": "   * SECURITY UPDATE: insufficient entropy in pyexpat/_elementtree hash-flooding\n     protection (CVE-2026-7210)\n     - debian/patches/CVE-2026-7210.patch: bind XML_SetHashSalt16Bytes as a weak\n       symbol to seed the parser with 16 bytes of entropy; falls back to the\n       legacy 8-byte XML_SetHashSalt when libexpat lacks the symbol.\n     - CVE-2026-7210",
+  "published": "2026-06-05T16:12:58Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: insufficient entropy in pyexpat/_elementtree hash-flooding\n     protection (CVE-2026-7210)\n     - debian/patches/CVE-2026-7210.patch: bind XML_SetHashSalt16Bytes as a weak\n       symbol to seed the parser with 16 bytes of entropy; falls back to the\n       legacy 8-byte XML_SetHashSalt when libexpat lacks the symbol.\n     - CVE-2026-7210",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1780675974.html",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2021-1635459227",
-  "summary": "Fix CVE(s): CVE-2021-2154, CVE-2021-2342, CVE-2021-2169, CVE-2021-2179, CVE-2021-2226, CVE-2021-2307, CVE-2021-2166, CVE-2021-2146, CVE-2021-2162, CVE-2021-2385, CVE-2021-2390, CVE-2021-2194, CVE-2021-2372, CVE-2021-2171, CVE-2021-2389, CVE-2021-2180",
+  "summary": "Fix CVE(s): Fix of 16 CVEs",
   "affected": [
     {
       "package": {
@@ -265,29 +265,29 @@
     }
   ],
   "upstream": [
-    "CVE-2021-2154",
     "CVE-2021-2342",
-    "CVE-2021-2169",
-    "CVE-2021-2179",
-    "CVE-2021-2226",
-    "CVE-2021-2307",
-    "CVE-2021-2166",
-    "CVE-2021-2146",
-    "CVE-2021-2162",
-    "CVE-2021-2385",
-    "CVE-2021-2390",
-    "CVE-2021-2194",
     "CVE-2021-2372",
-    "CVE-2021-2171",
+    "CVE-2021-2385",
     "CVE-2021-2389",
-    "CVE-2021-2180"
+    "CVE-2021-2390",
+    "CVE-2021-2146",
+    "CVE-2021-2154",
+    "CVE-2021-2162",
+    "CVE-2021-2166",
+    "CVE-2021-2169",
+    "CVE-2021-2171",
+    "CVE-2021-2179",
+    "CVE-2021-2180",
+    "CVE-2021-2194",
+    "CVE-2021-2226",
+    "CVE-2021-2307"
   ],
   "published": "2021-10-28T22:13:47Z",
-  "modified": "2026-11-29T18:55:45Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "\n   * SECURITY UPDATE: Update to 5.7.35 to fix security issues\n     - CVE-2021-2342, CVE-2021-2372, CVE-2021-2385, CVE-2021-2389,\n       CVE-2021-2390, CVE-2021-2146, CVE-2021-2154, CVE-2021-2162,\n       CVE-2021-2166, CVE-2021-2169, CVE-2021-2171, CVE-2021-2179,\n       CVE-2021-2180, CVE-2021-2194, CVE-2021-2226, CVE-2021-2307\n   * debian/patches/grant_user_lock.patch: fix test which failed during build\n     under root\n   * debian/patches/off_root_tests.patch: disable mysqld_daemon and mysqld_safe\n     tests under root due to known issues with these tests.",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2021-1635459227",
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2021-1635459227.html",
       "type": "ADVISORY"
     },
     {

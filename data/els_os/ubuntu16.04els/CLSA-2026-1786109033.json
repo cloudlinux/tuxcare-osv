@@ -67,9 +67,9 @@
   "upstream": [
     "CVE-2026-56131"
   ],
-  "published": "2026-08-07T13:24:04Z",
-  "modified": "2026-08-07T13:24:04Z",
-  "details": "   * SECURITY UPDATE: use-after-free through handler re-entrancy\n     - debian/patches/CVE-2026-56131.patch: track the handler call depth at\n       every handler call site, including the ones reached through a CDATA\n       section, and reject XML_ResumeParser, XML_Parse, XML_ParseBuffer,\n       XML_GetBuffer, XML_ParserFree and XML_ParserReset while a handler is\n       on the stack (libexpat PR #1246, PR #1267 and PR #1278).\n     - CVE-2026-56131",
+  "published": "2026-08-07T13:23:55Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: use-after-free through handler re-entrancy\n     - debian/patches/CVE-2026-56131.patch: track the handler call depth at\n       every handler call site, including the ones reached through a CDATA\n       section, and reject XML_ResumeParser, XML_Parse, XML_ParseBuffer,\n       XML_GetBuffer, XML_ParserFree and XML_ParserReset while a handler is\n       on the stack (libexpat PR #1246, PR #1267 and PR #1278).\n     - CVE-2026-56131",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1786109033.html",

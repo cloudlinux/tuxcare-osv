@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1657182029",
-  "summary": "Fix CVE(s): CVE-2022-31626, CVE-2022-31625",
+  "summary": "Fix CVE(s): Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -785,15 +785,15 @@
     }
   ],
   "upstream": [
-    "CVE-2022-31626",
-    "CVE-2022-31625"
+    "CVE-2022-31625",
+    "CVE-2022-31626"
   ],
   "published": "2022-07-07T08:20:29Z",
-  "modified": "2026-11-29T18:55:45Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "\n   * SECURITY UPDATE: RCE via Uninitialized array in pg_query_params()\n     - debian/patches/CVE-2022-31625.patch: don't free parameters which\n       haven't initialized yet in ext/pgsql/pgsql.c,\n       ext/pgsql/tests/bug81720.phpt.\n     - CVE-2022-31625\n   * SECURITY UPDATE: RCE via mysqlnd/pdo password buffer overflow\n     - debian/patches/CVE-2022-31626.patch: properly calculate size in\n       ext/mysqlnd/mysqlnd_wireprotocol.c.\n     - CVE-2022-31626",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1657182029",
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2022-1657182029.html",
       "type": "ADVISORY"
     },
     {

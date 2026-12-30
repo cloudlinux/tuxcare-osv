@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2022-1655317854",
-  "summary": "Fix CVE(s): CVE-2022-1886, CVE-2022-1897, CVE-2022-0714, CVE-2022-1927",
+  "summary": "Fix CVE(s): Fix of 4 CVEs",
   "affected": [
     {
       "package": {
@@ -325,17 +325,17 @@
     }
   ],
   "upstream": [
-    "CVE-2022-1886",
-    "CVE-2022-1897",
     "CVE-2022-0714",
-    "CVE-2022-1927"
+    "CVE-2022-1897",
+    "CVE-2022-1927",
+    "CVE-2022-1886"
   ],
   "published": "2022-06-15T18:30:54Z",
-  "modified": "2026-11-29T18:55:45Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "\n   * SECURITY UPDATE: Crash with weird 'vartabstop' value\n     - debian/patches/CVE-2022-0714.patch: Check for running into the end\n       of the line\n     - CVE-2022-0714\n   * SECURITY UPDATE: Substitute overwrites allocated buffer\n     - debian/patches/CVE-2022-1897.patch: Disallow undo when in\n       a substitute command\n     - CVE-2022-1897\n   * SECURITY UPDATE: Cursor position may be invalid after \"0;\" range\n     - debian/patches/CVE-2022-1927.patch: Check the cursor position\n       when it was set by \";\" in the range\n     - CVE-2022-1886",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ubuntu16_04/CLSA-2022-1655317854",
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2022-1655317854.html",
       "type": "ADVISORY"
     },
     {

@@ -227,9 +227,9 @@
   "upstream": [
     "CVE-2026-0864"
   ],
-  "published": "2026-08-25T15:21:49Z",
-  "modified": "2026-08-25T15:21:49Z",
-  "details": "   * SECURITY UPDATE: configuration file injection via carriage returns in\n     multi-line ConfigParser values (CVE-2026-0864)\n     - debian/patches/CVE-2026-0864.patch: normalize CR and CRLF to LF plus tab\n       continuation at both value-serialisation sites in\n       RawConfigParser.write() in Lib/ConfigParser.py, so a carriage return\n       inside an attacker-controlled value can no longer inject extra keys and\n       sections into the written file; adds the upstream regression test to\n       Lib/test/test_cfgparser.py.\n     - CVE-2026-0864",
+  "published": "2026-08-25T08:38:15Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: configuration file injection via carriage returns in\n     multi-line ConfigParser values (CVE-2026-0864)\n     - debian/patches/CVE-2026-0864.patch: normalize CR and CRLF to LF plus tab\n       continuation at both value-serialisation sites in\n       RawConfigParser.write() in Lib/ConfigParser.py, so a carriage return\n       inside an attacker-controlled value can no longer inject extra keys and\n       sections into the written file; adds the upstream regression test to\n       Lib/test/test_cfgparser.py.\n     - CVE-2026-0864",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2026-1787647093.html",

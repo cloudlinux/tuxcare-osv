@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2023-1677784249",
-  "summary": "Fix CVE(s): CVE-2022-48303, CVE-2021-20193",
+  "summary": "Fix CVE(s): Fix of 2 CVEs",
   "affected": [
     {
       "package": {
@@ -45,15 +45,15 @@
     }
   ],
   "upstream": [
-    "CVE-2022-48303",
-    "CVE-2021-20193"
+    "CVE-2021-20193",
+    "CVE-2022-48303"
   ],
   "published": "2023-03-02T19:10:49Z",
-  "modified": "2026-11-29T18:55:45Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "\n   * SECURITY UPDATE: memory leak in read_header\n     - debian/patches/CVE-2021-20193.patch: Don't return directly\n       from the loop. Instead set the status and break.  Return the\n       status.\n     - CVE-2021-20193.patch\n   * SECURITY UPDATE: a heap buffer overflow\n     - debian/patches/CVE-2022-48303.patch: Check for the end of\n       field after leading byte (0x80 or 0xff) of base-256 encoded\n       header value.\n     - CVE-2022-48303.patch\n   * improve debian/rules to build the project by root",
   "references": [
     {
-      "url": "https://errata.cloudlinux.com/ubuntu16_04-els/CLSA-2023-1677784249",
+      "url": "https://errata.tuxcare.com/els_os/ubuntu16.04els/CLSA-2023-1677784249.html",
       "type": "ADVISORY"
     },
     {
