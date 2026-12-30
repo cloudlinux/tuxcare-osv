@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798643222",
+  "summary": "frr security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "frr",
+        "purl": "pkg:rpm/tuxcare/frr?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.1-5.el9_2.2.alma.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "frr-selinux",
+        "purl": "pkg:rpm/tuxcare/frr-selinux?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.3.1-5.el9_2.2.alma.tuxcare.els8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-61100",
+    "CVE-2025-61107",
+    "CVE-2025-61102",
+    "CVE-2025-61103",
+    "CVE-2025-61106",
+    "CVE-2025-61101",
+    "CVE-2025-61104",
+    "CVE-2025-61099",
+    "CVE-2025-61105"
+  ],
+  "published": "2026-12-30T15:07:04Z",
+  "modified": "2026-12-30T15:07:44Z",
+  "details": "- CVE-2025-61100: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61107: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61102: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61103: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61106: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61101: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61104: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61099: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- CVE-2025-61105: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n- ospfd: keep the display of opaque LSA TLVs within the LSA",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798643222.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61099",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61100",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61101",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61102",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61103",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61104",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61105",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61106",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61107",
+      "type": "ADVISORY"
+    }
+  ]
+}
