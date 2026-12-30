@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798618037",
+  "summary": "tigervnc bug fix update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc",
+        "purl": "pkg:rpm/tuxcare/tigervnc?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-icons",
+        "purl": "pkg:rpm/tuxcare/tigervnc-icons?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-license",
+        "purl": "pkg:rpm/tuxcare/tigervnc-license?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-server",
+        "purl": "pkg:rpm/tuxcare/tigervnc-server?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-server-applet",
+        "purl": "pkg:rpm/tuxcare/tigervnc-server-applet?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-server-minimal",
+        "purl": "pkg:rpm/tuxcare/tigervnc-server-minimal?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:OracleLinux:7",
+        "name": "tigervnc-server-module",
+        "purl": "pkg:rpm/tuxcare/tigervnc-server-module?distro=oraclelinux-7"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.0-33.0.15.el7_9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [],
+  "published": "2026-12-30T08:07:19Z",
+  "modified": "2026-12-30T08:07:33Z",
+  "details": "- Rebase onto Oracle's 1.8.0-33.0.15.el7_9; no new CVE fixes: Xvnc is built\n  from the same xorg-x11-server-source (>= 1.20.4-99.el7_9.tuxcare.els21) as\n  1.8.0-33.0.11.tuxcare.els6\n- Take the x0vncserver shared-memory permissions fix from the vendor's\n  Patch1001 instead of our own patch; the change to\n  unix/x0vncserver/Image.cxx is the same\n- Require xorg-x11-server-devel of the same minimum version as\n  xorg-x11-server-source at build time",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/oraclelinux7els/CLSA-2026-1798618037.html",
+      "type": "ADVISORY"
+    }
+  ]
+}

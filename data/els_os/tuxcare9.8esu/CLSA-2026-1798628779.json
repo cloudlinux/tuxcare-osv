@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798628779",
+  "summary": "jackson-databind security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "pki-jackson-databind",
+        "purl": "pkg:rpm/tuxcare/pki-jackson-databind?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.21.6-1.el9_8.1.tuxcare.els6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-142548",
+    "CVE-2026-142546"
+  ],
+  "published": "2026-12-30T11:06:22Z",
+  "modified": "2026-12-30T11:06:46Z",
+  "details": "- CVE-2026-142548: An application that enables the feature as its hardening and\n  deserializes untrusted JSON into Object or other non-concrete types can\n  therefore be made to instantiate attacker-chosen classes, limited only by the\n  built-in class-name deny-list and the classes on the classpath\n- CVE-2026-142546: An attacker who controls the JSON and puts the type id last\n  in every object makes deserialization cost O(document size x nesting depth)\n  in both CPU and memory: a request of a few megabytes can take seconds to\n  process or cause an OutOfMemoryError, causing denial of service",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798628779.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142546",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142548",
+      "type": "ADVISORY"
+    }
+  ]
+}
