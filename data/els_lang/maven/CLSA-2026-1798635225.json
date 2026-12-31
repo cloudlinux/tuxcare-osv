@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798635225",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-30T13:18:21Z",
+  "summary": "TuxCare security update for com.google.protobuf:protobuf-kotlin-lite (1 CVE)",
+  "details": "TuxCare rebuilt com.google.protobuf:protobuf-kotlin-lite to address 1 CVE. Fixed in 3.17.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-7254"
+  ],
+  "related": [
+    "CLSA-2026-1798590763",
+    "CLSA-2026-1798633102",
+    "CLSA-2026-1798635635"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.protobuf:protobuf-kotlin-lite",
+        "purl": "pkg:maven/com.google.protobuf/protobuf-kotlin-lite"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.17.1"
+            },
+            {
+              "fixed": "3.17.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.17.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.17.1",
+          "fixed_version": "3.17.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

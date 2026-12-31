@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798683516",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T03:18:37Z",
+  "summary": "TuxCare security update for org.springframework.ws:spring-ws-core (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.ws:spring-ws-core to address 1 CVE. Fixed in 4.1.0-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-59349"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.ws:spring-ws-core",
+        "purl": "pkg:maven/org.springframework.ws/spring-ws-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "fixed": "4.1.0-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.1.0",
+        "4.1.0-tuxcare.1",
+        "4.1.0-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.1.0",
+          "fixed_version": "4.1.0-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

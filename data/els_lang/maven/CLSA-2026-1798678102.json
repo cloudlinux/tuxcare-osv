@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798678102",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T01:48:23Z",
+  "summary": "TuxCare security update for org.jboss.netty:netty (1 CVE)",
+  "details": "TuxCare rebuilt org.jboss.netty:netty to address 1 CVE. Fixed in 3.2.2.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2021-43797"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.jboss.netty:netty",
+        "purl": "pkg:maven/org.jboss.netty/netty"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.2.Final"
+            },
+            {
+              "fixed": "3.2.2.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "3.2.2.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "3.2.2.Final",
+          "fixed_version": "3.2.2.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

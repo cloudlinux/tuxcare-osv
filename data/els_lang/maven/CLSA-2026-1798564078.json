@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798564078",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-29T18:07:59Z",
+  "summary": "TuxCare security update for commons-fileupload:commons-fileupload (3 CVEs)",
+  "details": "TuxCare rebuilt commons-fileupload:commons-fileupload to address 3 CVEs. Fixed in 1.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2013-0248",
+    "CVE-2016-1000031",
+    "CVE-2025-48976"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "commons-fileupload:commons-fileupload",
+        "purl": "pkg:maven/commons-fileupload/commons-fileupload"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1"
+            },
+            {
+              "fixed": "1.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.1",
+        "1.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.1",
+          "fixed_version": "1.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

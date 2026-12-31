@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798685099",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T03:45:00Z",
+  "summary": "TuxCare security update for org.wildfly.security:wildfly-elytron-http-oidc (1 CVE)",
+  "details": "TuxCare rebuilt org.wildfly.security:wildfly-elytron-http-oidc to address 1 CVE. Fixed in 1.20.1.Final-tuxcare.2.",
+  "upstream": [
+    "CVE-2023-6236"
+  ],
+  "related": [
+    "CLSA-2026-1798695796"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.wildfly.security:wildfly-elytron-http-oidc",
+        "purl": "pkg:maven/org.wildfly.security/wildfly-elytron-http-oidc"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.20.1.Final"
+            },
+            {
+              "fixed": "1.20.1.Final-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.20.1.Final",
+        "1.20.1.Final-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.20.1.Final",
+          "fixed_version": "1.20.1.Final-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

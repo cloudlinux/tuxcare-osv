@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798679877",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T02:17:57Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-bom (1 CVE)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-bom to address 1 CVE. Fixed in 5.3.4.RELEASE-tuxcare.4.",
+  "upstream": [
+    "CVE-2021-22112"
+  ],
+  "related": [
+    "CLSA-2026-1798694203",
+    "CLSA-2026-1798695622",
+    "CLSA-2026-1798695854",
+    "CLSA-2026-1798695865",
+    "CLSA-2026-1798696080"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-bom",
+        "purl": "pkg:maven/org.springframework.security/spring-security-bom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.4.RELEASE"
+            },
+            {
+              "fixed": "5.3.4.RELEASE-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.3.4.RELEASE",
+        "5.3.4.RELEASE-tuxcare.1",
+        "5.3.4.RELEASE-tuxcare.2",
+        "5.3.4.RELEASE-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.3.4.RELEASE",
+          "fixed_version": "5.3.4.RELEASE-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

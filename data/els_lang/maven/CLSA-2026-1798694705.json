@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798694705",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T01:03:31Z",
+  "summary": "TuxCare security update for org.springframework.security:spring-security-oauth2-jose (2 CVEs)",
+  "details": "TuxCare rebuilt org.springframework.security:spring-security-oauth2-jose to address 2 CVEs. Fixed in 6.5.9-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-22748",
+    "CVE-2026-41707"
+  ],
+  "related": [
+    "CLSA-2026-1798675410",
+    "CLSA-2026-1798677158",
+    "CLSA-2026-1798693549",
+    "CLSA-2026-1798694115",
+    "CLSA-2026-1798694835",
+    "CLSA-2026-1798694947",
+    "CLSA-2026-1798696327"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.springframework.security:spring-security-oauth2-jose",
+        "purl": "pkg:maven/org.springframework.security/spring-security-oauth2-jose"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.5.9"
+            },
+            {
+              "fixed": "6.5.9-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.5.9",
+        "6.5.9-tuxcare.1",
+        "6.5.9-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.5.9",
+          "fixed_version": "6.5.9-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

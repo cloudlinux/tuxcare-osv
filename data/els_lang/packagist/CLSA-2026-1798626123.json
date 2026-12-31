@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798626123",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-30T11:22:03Z",
+  "summary": "TuxCare security update for symfony/routing (1 CVE)",
+  "details": "TuxCare rebuilt symfony/routing to address 1 CVE. Fixed in v6.4.37-p6+tuxcare.",
+  "upstream": [
+    "CVE-2026-149619"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Packagist",
+        "name": "symfony/routing",
+        "purl": "pkg:composer/symfony/routing"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "v6.4.37"
+            },
+            {
+              "fixed": "v6.4.37-p6+tuxcare"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "v6.4.37",
+        "v6.4.37-p1+tuxcare",
+        "v6.4.37-p2+tuxcare",
+        "v6.4.37-p3+tuxcare",
+        "v6.4.37-p4+tuxcare",
+        "v6.4.37-p5+tuxcare"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "v6.4.37",
+          "fixed_version": "v6.4.37-p6+tuxcare"
+        }
+      }
+    }
+  ]
+}

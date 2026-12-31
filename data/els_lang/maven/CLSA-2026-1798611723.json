@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798611723",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-30T07:22:04Z",
+  "summary": "TuxCare security update for com.google.oauth-client:google-oauth-client (1 CVE)",
+  "details": "TuxCare rebuilt com.google.oauth-client:google-oauth-client to address 1 CVE. Fixed in 1.29.2-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-7692"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "com.google.oauth-client:google-oauth-client",
+        "purl": "pkg:maven/com.google.oauth-client/google-oauth-client"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.29.2"
+            },
+            {
+              "fixed": "1.29.2-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.29.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.29.2",
+          "fixed_version": "1.29.2-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

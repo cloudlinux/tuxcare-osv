@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798643377",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-30T23:37:31Z",
+  "summary": "TuxCare security update for org.apache.tomcat:tomcat-util-scan (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.tomcat:tomcat-util-scan to address 1 CVE. Fixed in 9.0.80-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-55276"
+  ],
+  "related": [
+    "CLSA-2026-1798611703",
+    "CLSA-2026-1798619643",
+    "CLSA-2026-1798670252"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.tomcat:tomcat-util-scan",
+        "purl": "pkg:maven/org.apache.tomcat/tomcat-util-scan"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.80"
+            },
+            {
+              "fixed": "9.0.80-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.0.80",
+        "9.0.80-tuxcare.1",
+        "9.0.80-tuxcare.2",
+        "9.0.80-tuxcare.3",
+        "9.0.80-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.0.80",
+          "fixed_version": "9.0.80-tuxcare.5"
+        }
+      }
+    }
+  ]
+}

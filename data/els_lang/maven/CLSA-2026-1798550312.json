@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798550312",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-29T14:18:32Z",
+  "summary": "TuxCare security update for org.apache.flume.flume-ng-sources:flume-jms-source (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.flume.flume-ng-sources:flume-jms-source to address 1 CVE. Fixed in 1.7.0-tuxcare.4.",
+  "upstream": [
+    "CVE-2022-25167"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.flume.flume-ng-sources:flume-jms-source",
+        "purl": "pkg:maven/org.apache.flume.flume-ng-sources/flume-jms-source"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7.0"
+            },
+            {
+              "fixed": "1.7.0-tuxcare.4"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.7.0",
+        "1.7.0-tuxcare.1",
+        "1.7.0-tuxcare.2",
+        "1.7.0-tuxcare.3"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.7.0",
+          "fixed_version": "1.7.0-tuxcare.4"
+        }
+      }
+    }
+  ]
+}

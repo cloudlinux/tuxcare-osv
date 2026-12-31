@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798614012",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-30T01:32:38Z",
+  "summary": "TuxCare security update for org.apache.activemq:activemq-parent (2 CVEs)",
+  "details": "TuxCare rebuilt org.apache.activemq:activemq-parent to address 2 CVEs. Fixed in 5.7.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-13920",
+    "CVE-2021-26117"
+  ],
+  "related": [
+    "CLSA-2026-1798590757"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.activemq:activemq-parent",
+        "purl": "pkg:maven/org.apache.activemq/activemq-parent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.7.0"
+            },
+            {
+              "fixed": "5.7.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.7.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.7.0",
+          "fixed_version": "5.7.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798672017",
+  "modified": "2026-12-31T20:55:56Z",
+  "published": "2026-12-31T00:06:58Z",
+  "summary": "TuxCare security update for 2 packages (4 CVEs)",
+  "details": "TuxCare rebuilt 2 packages to address 4 CVEs. Fixed in 6.0.13.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2019-10219",
+    "CVE-2020-10693",
+    "CVE-2023-1932",
+    "CVE-2025-35036"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.hibernate.validator:hibernate-validator",
+        "purl": "pkg:maven/org.hibernate.validator/hibernate-validator"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.13.Final"
+            },
+            {
+              "fixed": "6.0.13.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.13.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.13.Final",
+          "fixed_version": "6.0.13.Final-tuxcare.1"
+        }
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.hibernate:hibernate-validator",
+        "purl": "pkg:maven/org.hibernate/hibernate-validator"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.13.Final"
+            },
+            {
+              "fixed": "6.0.13.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "6.0.13.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "6.0.13.Final",
+          "fixed_version": "6.0.13.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
