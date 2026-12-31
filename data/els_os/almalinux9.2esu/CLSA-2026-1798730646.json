@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798730646",
+  "summary": "compat-openssl11 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "compat-openssl11",
+        "purl": "pkg:rpm/tuxcare/compat-openssl11?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.1.1k-4.el9_0.tuxcare.els11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2023-0464",
+    "CVE-2023-0215"
+  ],
+  "published": "2026-12-31T15:24:08Z",
+  "modified": "2026-12-31T15:24:34Z",
+  "details": "- CVE-2023-0464: Excessive resource use (DoS) when verifying X.509 certificate\n  chains that include policy constraints\n- CVE-2023-0215: Fix a UAF resulting from a bug in BIO_new_NDEF",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798730646.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0215",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0464",
+      "type": "ADVISORY"
+    }
+  ]
+}

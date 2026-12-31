@@ -48,11 +48,15 @@
     "CVE-2026-78663"
   ],
   "published": "2026-12-30T23:45:17Z",
-  "modified": "2026-12-30T23:45:42Z",
+  "modified": "2026-12-31T12:47:34Z",
   "details": "- CVE-2026-78663: refund HTTP/2 flow control for unread request data only once\n  when a client resets a stream, so a malicious client can no longer exceed the\n  connection-level flow control limit; rebuild with golang\n  1.25.7-1.el9_6.tuxcare.els27 for the standard library and apply the same fix\n  to the vendored golang.org/x/net/http2",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798674315.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61725",
       "type": "ADVISORY"
     },
     {

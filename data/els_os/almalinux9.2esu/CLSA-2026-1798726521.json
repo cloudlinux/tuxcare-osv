@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798726521",
+  "summary": "libgxps security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "libgxps",
+        "purl": "pkg:rpm/tuxcare/libgxps?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.3.2-3.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "libgxps-devel",
+        "purl": "pkg:rpm/tuxcare/libgxps-devel?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.3.2-3.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "libgxps-tools",
+        "purl": "pkg:rpm/tuxcare/libgxps-tools?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.3.2-3.el9.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-158356",
+    "CVE-2026-158357"
+  ],
+  "published": "2026-12-31T14:15:24Z",
+  "modified": "2026-12-31T14:15:52Z",
+  "details": "- CVE-2026-158356: GNOME libgxps through 0.3.2 contains a memory allocation\n  with excessive size vulnerability in gxps_archive_read_entry() that passes\n  uncapped ZIP entry sizes to g_malloc()\n- CVE-2026-158357: GNOME libgxps through 0.3.2 contains an integer overflow\n  vulnerability in gxps_archive_read_entry() that allows attackers to wrap the\n  guint buffer_size during unsized ZIP entry reads",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798726521.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158356",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158357",
+      "type": "ADVISORY"
+    }
+  ]
+}

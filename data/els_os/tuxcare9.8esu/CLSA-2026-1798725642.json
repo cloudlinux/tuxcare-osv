@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798725642",
+  "summary": "cockpit-files security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "cockpit-files",
+        "purl": "pkg:rpm/tuxcare/cockpit-files?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "36.1-1.el9_8.tuxcare.els1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-91203"
+  ],
+  "published": "2026-12-31T14:00:45Z",
+  "modified": "2026-12-31T14:01:08Z",
+  "details": "- CVE-2026-91203: symlink race in chmod of the permissions dialog",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798725642.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91203",
+      "type": "ADVISORY"
+    }
+  ]
+}

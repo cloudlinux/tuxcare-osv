@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798729194",
+  "summary": "patch security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "patch",
+        "purl": "pkg:rpm/tuxcare/patch?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.7.6-16.el9.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-115207"
+  ],
+  "published": "2026-12-31T14:59:55Z",
+  "modified": "2026-12-31T15:00:19Z",
+  "details": "- CVE-2026-115207: check the file name in intuit_diff_type() before reversing a\n  patch automatically, to prevent file creation outside the working directory",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798729194.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115207",
+      "type": "ADVISORY"
+    }
+  ]
+}
