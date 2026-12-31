@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1781606975",
-  "summary": "Fix CVE(s): CVE-2026-46692",
+  "summary": "Fix CVE(s): Fix of CVE-2026-46692",
   "affected": [
     {
       "package": {
@@ -647,8 +647,8 @@
   "upstream": [
     "CVE-2026-46692"
   ],
-  "published": "2026-06-16T10:49:51Z",
-  "modified": "2026-06-16T10:49:51Z",
+  "published": "2026-06-16T10:49:39Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "   * SECURITY UPDATE: heap buffer over-write in the distributed pixel cache\n     read and write paths\n     - debian/patches/CVE-2026-46692.patch: validate the requested region/length\n       against the pixel-cache extent in the Read and Write DistributeCache\n       functions (ReadDistributeCacheIndexes/Pixels,\n       WriteDistributeCacheIndexes/Pixels) in magick/distribute-cache.c\n     - CVE-2026-46692",
   "references": [
     {

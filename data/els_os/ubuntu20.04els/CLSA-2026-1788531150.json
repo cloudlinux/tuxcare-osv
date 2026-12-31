@@ -27,9 +27,9 @@
   "upstream": [
     "CVE-2026-53789"
   ],
-  "published": "2026-09-04T14:12:40Z",
-  "modified": "2026-09-04T14:12:40Z",
-  "details": "   * SECURITY UPDATE: arbitrary file deletion via malicious file list\n     - debian/patches/CVE-2026-53789.patch: keep synthetic and legacy implied\n       parent directories non-content in exclude.c, flist.c so a malicious\n       sender cannot forge the transfer-root entry as a content directory and\n       expand a scoped --delete beyond the requested path; additionally reject\n       a non-directory transfer-root entry in flist.c so a forged \".\" file\n       entry cannot be used with --force to recursively wipe the destination\n     - CVE-2026-53789",
+  "published": "2026-09-04T14:12:32Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: arbitrary file deletion via malicious file list\n     - debian/patches/CVE-2026-53789.patch: keep synthetic and legacy implied\n       parent directories non-content in exclude.c, flist.c so a malicious\n       sender cannot forge the transfer-root entry as a content directory and\n       expand a scoped --delete beyond the requested path; additionally reject\n       a non-directory transfer-root entry in flist.c so a forged \".\" file\n       entry cannot be used with --force to recursively wipe the destination\n     - CVE-2026-53789",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1788531150.html",

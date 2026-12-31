@@ -130,9 +130,9 @@
     "CVE-2026-86143",
     "CVE-2026-86144"
   ],
-  "published": "2026-09-18T08:11:24Z",
-  "modified": "2026-09-18T08:11:24Z",
-  "details": "   * SECURITY UPDATE: integer overflow leading to heap buffer overflow in\n     xmlDictAddQString()\n     - debian/patches/CVE-2026-86138.patch: add SIZE_MAX-based overflow guards to\n       the pool size computation in xmlDictAddQString() in dict.c, plus a\n       SIZE_MAX fallback define, so an oversized prefix and name can no longer\n       wrap the allocation size and let the following memcpy() write past the\n       dictionary string pool\n     - CVE-2026-86138",
+  "published": "2026-09-16T14:00:58Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: integer overflow leading to heap buffer overflow in\n     xmlDictAddQString()\n     - debian/patches/CVE-2026-86138.patch: add SIZE_MAX-based overflow guards to\n       the pool size computation in xmlDictAddQString() in dict.c, plus a\n       SIZE_MAX fallback define, so an oversized prefix and name can no longer\n       wrap the allocation size and let the following memcpy() write past the\n       dictionary string pool\n     - CVE-2026-86138",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1789567256.html",

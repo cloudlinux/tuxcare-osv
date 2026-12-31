@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798714317",
+  "summary": "pki-servlet-engine security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "pki-servlet-4.0-api",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-4.0-api?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.3.tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "pki-servlet-engine",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-engine?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.3.tuxcare.els13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-66614"
+  ],
+  "published": "2026-12-31T10:51:59Z",
+  "modified": "2026-12-31T10:52:24Z",
+  "details": "- CVE-2025-66614: fix client certificate bypass via SNI/Host mismatch,\n  including the later upstream corrections",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798714317.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66614",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87022",
+      "type": "ADVISORY"
+    }
+  ]
+}

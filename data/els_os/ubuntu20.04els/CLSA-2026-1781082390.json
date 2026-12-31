@@ -227,9 +227,9 @@
   "upstream": [
     "CVE-2025-13462"
   ],
-  "published": "2026-06-10T09:06:47Z",
-  "modified": "2026-06-10T09:06:47Z",
-  "details": "   * SECURITY UPDATE: tarfile module misinterprets AREGTYPE blocks as\n     DIRTYPE when processing GNU long name or link headers\n     - debian/patches/CVE-2025-13462.patch: add dircheck parameter to\n       frombuf() and fromtarfile() and pass dircheck=False from\n       _proc_gnulong() and _proc_pax() to prevent AREGTYPE-to-DIRTYPE\n       normalisation on follow-up headers in Lib/tarfile.py,\n       Lib/test/test_tarfile.py\n     - CVE-2025-13462",
+  "published": "2026-06-10T09:06:34Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: tarfile module misinterprets AREGTYPE blocks as\n     DIRTYPE when processing GNU long name or link headers\n     - debian/patches/CVE-2025-13462.patch: add dircheck parameter to\n       frombuf() and fromtarfile() and pass dircheck=False from\n       _proc_gnulong() and _proc_pax() to prevent AREGTYPE-to-DIRTYPE\n       normalisation on follow-up headers in Lib/tarfile.py,\n       Lib/test/test_tarfile.py\n     - CVE-2025-13462",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1781082390.html",

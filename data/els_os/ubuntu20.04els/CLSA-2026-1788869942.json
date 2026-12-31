@@ -68,9 +68,9 @@
     "CVE-2026-72522",
     "CVE-2026-76957"
   ],
-  "published": "2026-09-08T12:19:14Z",
-  "modified": "2026-09-08T12:19:14Z",
-  "details": "   * SECURITY UPDATE:\n     - debian/patches/CVE-2026-72522.patch: stop the UTF-16 to UTF-16\n       converters mis-classifying a trailing low surrogate as a high\n       surrogate, which truncated input and lost a code unit, by masking\n       with 0xFC instead of 0xF8 in expat/lib/xmltok.c\n     - debian/patches/CVE-2026-76957.patch: protect the application-supplied\n       XML_Encoding convert and release callbacks from parser reentry by\n       routing them through expat's handler call-depth tracking in\n       expat/lib/xmlparse.c, closing a use-after-free\n     - CVE-2026-72522\n     - CVE-2026-76957",
+  "published": "2026-09-08T12:19:04Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE:\n     - debian/patches/CVE-2026-72522.patch: stop the UTF-16 to UTF-16\n       converters mis-classifying a trailing low surrogate as a high\n       surrogate, which truncated input and lost a code unit, by masking\n       with 0xFC instead of 0xF8 in expat/lib/xmltok.c\n     - debian/patches/CVE-2026-76957.patch: protect the application-supplied\n       XML_Encoding convert and release callbacks from parser reentry by\n       routing them through expat's handler call-depth tracking in\n       expat/lib/xmlparse.c, closing a use-after-free\n     - CVE-2026-72522\n     - CVE-2026-76957",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1788869942.html",

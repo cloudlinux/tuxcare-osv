@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
   "id": "CLSA-2026-1786449396",
-  "summary": "Fix CVE(s): CVE-2026-7260",
+  "summary": "Fix CVE(s): Fix of CVE-2026-7260",
   "affected": [
     {
       "package": {
@@ -747,8 +747,8 @@
   "upstream": [
     "CVE-2026-7260"
   ],
-  "published": "2026-08-11T11:56:49Z",
-  "modified": "2026-08-11T11:56:49Z",
+  "published": "2026-08-11T11:56:38Z",
+  "modified": "2026-12-28T23:10:46Z",
   "details": "   * SECURITY UPDATE: uncontrolled recursion (stack-overflow DoS) in\n     phar_get_link_source() on circular symlink chains in tar/phar archives\n     - debian/patches/CVE-2026-7260.patch: replace the recursive\n       phar_get_link_source() with Floyd cycle detection in ext/phar/util.c,\n       and restore the phar path separator in phar_get_link_location() so the\n       symlink walk stays idempotent\n     - CVE-2026-7260",
   "references": [
     {

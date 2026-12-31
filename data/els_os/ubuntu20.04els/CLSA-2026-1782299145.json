@@ -227,9 +227,9 @@
   "upstream": [
     "CVE-2026-42536"
   ],
-  "published": "2026-06-24T11:06:02Z",
-  "modified": "2026-06-24T11:06:02Z",
-  "details": "   * SECURITY UPDATE: mod_xml2enc heap-based buffer overflow via xml2StartParse\n     with untrusted content\n     - debian/patches/CVE-2026-42536.patch: add the missing\n       ctx->bblen -= (p-ctx->buf) accounting in fix_skipto() in\n       modules/filters/mod_xml2enc.c so the bblen byte-length counter stays in\n       sync with bytes when leading content is skipped, preventing a heap\n       buffer overflow. Upstream fix\n       cb1f79c0ce66393c48657b19df754f16b79af543 (SVN r1934971).\n     - CVE-2026-42536",
+  "published": "2026-06-24T11:05:49Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: mod_xml2enc heap-based buffer overflow via xml2StartParse\n     with untrusted content\n     - debian/patches/CVE-2026-42536.patch: add the missing\n       ctx->bblen -= (p-ctx->buf) accounting in fix_skipto() in\n       modules/filters/mod_xml2enc.c so the bblen byte-length counter stays in\n       sync with bytes when leading content is skipped, preventing a heap\n       buffer overflow. Upstream fix\n       cb1f79c0ce66393c48657b19df754f16b79af543 (SVN r1934971).\n     - CVE-2026-42536",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu20.04els/CLSA-2026-1782299145.html",

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798711683",
+  "summary": "mod_security security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "mod_security",
+        "purl": "pkg:rpm/tuxcare/mod_security?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.9.6-4.el9.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "mod_security-mlogc",
+        "purl": "pkg:rpm/tuxcare/mod_security-mlogc?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.9.6-4.el9.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-61812",
+    "CVE-2026-104259",
+    "CVE-2026-61813"
+  ],
+  "published": "2026-12-31T10:08:16Z",
+  "modified": "2026-12-31T10:08:43Z",
+  "details": "- CVE-2026-61812: Attackers can encode ASCII separators and operators with\n  unhandled entity names, including aliases, to bypass rules that depend on the\n  transformation\n- CVE-2026-104259: t:removeComments copied the byte after a comment terminator\n  unchecked, so an adjacent comment could stay in the value and bypass rules\n  that depend on comment stripping\n- CVE-2026-61813: fix: use secure value for host verification in case of remote\n  rules",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798711683.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104259",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61812",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61813",
+      "type": "ADVISORY"
+    }
+  ]
+}

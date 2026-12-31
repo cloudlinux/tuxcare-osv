@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798714440",
+  "summary": "frr security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "frr",
+        "purl": "pkg:rpm/tuxcare/frr?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.5.3-15.el9_8.1.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.8",
+        "name": "frr-selinux",
+        "purl": "pkg:rpm/tuxcare/frr-selinux?distro=almalinux-9.8"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.5.3-15.el9_8.1.tuxcare.els2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2025-61100",
+    "CVE-2025-61107",
+    "CVE-2025-61102",
+    "CVE-2025-61103",
+    "CVE-2025-61106",
+    "CVE-2025-61101",
+    "CVE-2025-61104",
+    "CVE-2025-61099",
+    "CVE-2025-61105"
+  ],
+  "published": "2026-12-31T10:54:03Z",
+  "modified": "2026-12-31T10:54:42Z",
+  "details": "- CVE-2025-61100: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n  with packet debugging enabled\n- CVE-2025-61107: NULL pointer dereference in show_vty_ext_pref_pref_sid()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61102: NULL pointer dereference in show_vty_ext_link_adj_sid()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61103: NULL pointer dereference in show_vty_ext_link_lan_adj_sid()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61106: NULL pointer dereference in show_vty_ext_pref_pref_sid()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61101: NULL pointer dereference in show_vty_ext_link_rmt_itf_addr()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61104: NULL pointer dereference in show_vty_unknown_tlv()\n  (ospf_ext.c) in FRRouting v4.0 through v10.4.1\n- CVE-2025-61099: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n  with packet debugging enabled\n- CVE-2025-61105: fix NULL pointer dereference in ospfd when dumping opaque LSAs\n  with packet debugging enabled",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.8esu/CLSA-2026-1798714440.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61099",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61100",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61101",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61102",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61103",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61104",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61105",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61106",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61107",
+      "type": "ADVISORY"
+    }
+  ]
+}
