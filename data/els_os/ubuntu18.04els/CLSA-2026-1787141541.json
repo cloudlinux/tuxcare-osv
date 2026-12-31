@@ -149,9 +149,9 @@
     "CVE-2026-34501",
     "CVE-2026-34502"
   ],
-  "published": "2026-08-19T12:12:33Z",
-  "modified": "2026-08-19T12:12:33Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow in the memcached client\n     - debian/patches/CVE-2026-34502.patch: validate CRLF line termination and\n       response lengths in memcache/apr_memcache.c\n     - CVE-2026-34502\n   * SECURITY UPDATE: heap buffer overflow in the redis client\n     - debian/patches/CVE-2026-34501.patch: bound the bulk response length in\n       redis/apr_redis.c\n     - CVE-2026-34501\n   * SECURITY UPDATE: stack recursion crash on deeply nested XML\n     - debian/patches/CVE-2026-32327.patch: limit element nesting depth in\n       xml/apr_xml.c\n     - CVE-2026-32327",
+  "published": "2026-08-19T12:12:23Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow in the memcached client\n     - debian/patches/CVE-2026-34502.patch: validate CRLF line termination and\n       response lengths in memcache/apr_memcache.c\n     - CVE-2026-34502\n   * SECURITY UPDATE: heap buffer overflow in the redis client\n     - debian/patches/CVE-2026-34501.patch: bound the bulk response length in\n       redis/apr_redis.c\n     - CVE-2026-34501\n   * SECURITY UPDATE: stack recursion crash on deeply nested XML\n     - debian/patches/CVE-2026-32327.patch: limit element nesting depth in\n       xml/apr_xml.c\n     - CVE-2026-32327",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1787141541.html",

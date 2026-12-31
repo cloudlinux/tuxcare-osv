@@ -507,9 +507,9 @@
   "upstream": [
     "CVE-2026-42055"
   ],
-  "published": "2026-08-04T12:13:44Z",
-  "modified": "2026-08-04T12:13:44Z",
-  "details": "   * SECURITY UPDATE: Heap buffer overflow in ngx_http_grpc_module when\n     proxying oversized headers to a gRPC/HTTP/2 upstream\n     - debian/patches/CVE-2026-42055.patch: reject request line and header\n       fields longer than NGX_HTTP_V2_MAX_FIELD in\n       ngx_http_grpc_create_request to prevent buffer overrun when\n       large_client_header_buffers exceeds 2 megabytes and\n       ignore_invalid_headers is off\n     - CVE-2026-42055",
+  "published": "2026-08-04T12:13:34Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: Heap buffer overflow in ngx_http_grpc_module when\n     proxying oversized headers to a gRPC/HTTP/2 upstream\n     - debian/patches/CVE-2026-42055.patch: reject request line and header\n       fields longer than NGX_HTTP_V2_MAX_FIELD in\n       ngx_http_grpc_create_request to prevent buffer overrun when\n       large_client_header_buffers exceeds 2 megabytes and\n       ignore_invalid_headers is off\n     - CVE-2026-42055",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1785845612.html",

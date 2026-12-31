@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798674191",
+  "summary": "tesseract security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "tesseract",
+        "purl": "pkg:rpm/tuxcare/tesseract?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.1-7.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "tesseract-devel",
+        "purl": "pkg:rpm/tuxcare/tesseract-devel?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.1-7.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "tesseract-tools",
+        "purl": "pkg:rpm/tuxcare/tesseract-tools?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.1-7.el9_6.tuxcare.els3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-73067",
+    "CVE-2026-88049",
+    "CVE-2026-88050",
+    "CVE-2026-88054"
+  ],
+  "published": "2026-12-30T23:43:13Z",
+  "modified": "2026-12-30T23:43:44Z",
+  "details": "- CVE-2026-73067: validate DAWG edge runs and bound counts read from\n  .traineddata components\n- CVE-2026-88049: reject LSTM layers whose gate matrix sizes do not\n  match the layer sizes\n- CVE-2026-88050: reject recoder codes outside the valid range, recoder\n  code ranges wider than the network output and out-of-range null\n  characters when loading LSTM models\n- CVE-2026-88054: reject empty LSTM network stacks and fail the model\n  load gracefully",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798674191.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73067",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88049",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88050",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88054",
+      "type": "ADVISORY"
+    }
+  ]
+}

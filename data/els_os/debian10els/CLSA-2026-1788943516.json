@@ -128,9 +128,9 @@
     "CVE-2026-86140",
     "CVE-2025-24928"
   ],
-  "published": "2026-09-09T08:45:27Z",
-  "modified": "2026-09-09T08:45:27Z",
-  "details": "   * SECURITY UPDATE: stack buffer overflow in xmlSnprintfElements\n     - debian/patches/CVE-2026-86140.patch: bounds-check the space left in the\n       output buffer in valid.c before the strcat() of the opening and closing\n       parenthesis in xmlSnprintfElements(), returning early with an ellipsis\n       when there is not enough room, matching the guards CVE-2025-24928 added\n       to the sibling xmlSnprintfElementContent()\n     - CVE-2026-86140",
+  "published": "2026-09-09T08:45:18Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: stack buffer overflow in xmlSnprintfElements\n     - debian/patches/CVE-2026-86140.patch: bounds-check the space left in the\n       output buffer in valid.c before the strcat() of the opening and closing\n       parenthesis in xmlSnprintfElements(), returning early with an ellipsis\n       when there is not enough room, matching the guards CVE-2025-24928 added\n       to the sibling xmlSnprintfElementContent()\n     - CVE-2026-86140",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1788943516.html",

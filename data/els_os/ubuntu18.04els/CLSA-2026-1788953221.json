@@ -68,9 +68,9 @@
     "CVE-2026-72522",
     "CVE-2026-76957"
   ],
-  "published": "2026-09-09T11:27:12Z",
-  "modified": "2026-09-09T11:27:12Z",
-  "details": "   * SECURITY UPDATE: out-of-bounds read and infinite loop in the *_toUtf16\n     converters used by the -DXML_UNICODE build (libexpatw)\n     - debian/patches/CVE-2026-72522.patch: only treat a trailing high\n       surrogate (0xD800-0xDBFF) as a split surrogate pair in\n       DEFINE_UTF16_TO_UTF16(), masking with 0xFC instead of 0xF8\n       (libexpat PR #1296).\n     - CVE-2026-72522\n   * SECURITY UPDATE: use-after-free through same-parser calls made from the\n     application's custom encoding callbacks\n     - debian/patches/CVE-2026-76957.patch: route the unknown-encoding\n       convert and release callbacks through the handler call depth\n       tracking so XML_Parse, XML_ParseBuffer, XML_GetBuffer, XML_ParserFree\n       and XML_ParserReset are rejected from inside them (libexpat PR #1322).\n     - CVE-2026-76957",
+  "published": "2026-09-09T11:27:03Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: out-of-bounds read and infinite loop in the *_toUtf16\n     converters used by the -DXML_UNICODE build (libexpatw)\n     - debian/patches/CVE-2026-72522.patch: only treat a trailing high\n       surrogate (0xD800-0xDBFF) as a split surrogate pair in\n       DEFINE_UTF16_TO_UTF16(), masking with 0xFC instead of 0xF8\n       (libexpat PR #1296).\n     - CVE-2026-72522\n   * SECURITY UPDATE: use-after-free through same-parser calls made from the\n     application's custom encoding callbacks\n     - debian/patches/CVE-2026-76957.patch: route the unknown-encoding\n       convert and release callbacks through the handler call depth\n       tracking so XML_Parse, XML_ParseBuffer, XML_GetBuffer, XML_ParserFree\n       and XML_ParserReset are rejected from inside them (libexpat PR #1322).\n     - CVE-2026-76957",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1788953221.html",

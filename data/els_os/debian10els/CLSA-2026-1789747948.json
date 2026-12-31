@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-86142"
   ],
-  "published": "2026-09-18T16:12:39Z",
-  "modified": "2026-09-18T16:12:39Z",
-  "details": "   * SECURITY UPDATE: heap-based buffer overflow in XPointer expression parsing\n     - debian/patches/CVE-2026-86142.patch: reject XPointer parts longer than\n       INT_MAX before allocating xmlXPtrEvalXPtrPart()'s copy buffer, avoiding\n       xmlStrlen() wraparound and the resulting heap overflow\n     - CVE-2026-86142",
+  "published": "2026-09-18T16:12:30Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: heap-based buffer overflow in XPointer expression parsing\n     - debian/patches/CVE-2026-86142.patch: reject XPointer parts longer than\n       INT_MAX before allocating xmlXPtrEvalXPtrPart()'s copy buffer, avoiding\n       xmlStrlen() wraparound and the resulting heap overflow\n     - CVE-2026-86142",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1789747948.html",

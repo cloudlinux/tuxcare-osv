@@ -95,7 +95,7 @@
     "CVE-2026-93683"
   ],
   "published": "2026-12-09T11:47:12Z",
-  "modified": "2026-12-16T23:49:10Z",
+  "modified": "2026-12-30T01:03:18Z",
   "details": "- CVE-2026-86848: vhost/crypto: descriptor index re-read from the guest\n  avail ring at finalize time allows an out-of-bounds used ring write\n- CVE-2026-86846: vhost/crypto: same descriptor index re-read, fixed by the\n  same commit as CVE-2026-86848\n- CVE-2026-86562: vhost: control queue descriptor chains not bounds\n  checked, descriptor length double-fetch overflows the request buffer\n- CVE-2026-86564: vhost: control queue request length not validated before\n  reading command_data (out-of-bounds read)\n- CVE-2026-86563: vhost: log base address mapping offset applied twice\n- CVE-2026-86565: vhost: inflight descriptor table indexed past its size\n  after the virtqueue is resized\n- CVE-2026-86566: vhost: guest can shorten descriptors after the net\n  header size check, breaking the header copy across descriptors\n- CVE-2026-93683: vhost: indirect descriptor length double-fetch makes\n  the table allocation and the descriptor walk disagree (out-of-bounds read)",
   "references": [
     {

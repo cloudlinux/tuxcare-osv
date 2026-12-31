@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-86138"
   ],
-  "published": "2026-09-18T15:14:56Z",
-  "modified": "2026-09-18T15:14:56Z",
-  "details": "   * SECURITY UPDATE: heap buffer overflow in the XML dictionary QName\n     interning path\n     - debian/patches/CVE-2026-86138.patch: Add integer overflow checks to the\n       pool size calculation in xmlDictAddQString() in dict.c, and cap the\n       prefix and name lengths in xmlDictQLookup() so the sum namelen + plen + 1\n       cannot wrap and undersize the pool allocation\n     - CVE-2026-86138",
+  "published": "2026-09-18T15:14:46Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: heap buffer overflow in the XML dictionary QName\n     interning path\n     - debian/patches/CVE-2026-86138.patch: Add integer overflow checks to the\n       pool size calculation in xmlDictAddQString() in dict.c, and cap the\n       prefix and name lengths in xmlDictQLookup() so the sum namelen + plen + 1\n       cannot wrap and undersize the pool allocation\n     - CVE-2026-86138",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/ubuntu18.04els/CLSA-2026-1789744484.html",

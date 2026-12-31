@@ -69,9 +69,9 @@
     "CVE-2026-56408",
     "CVE-2026-56409"
   ],
-  "published": "2026-08-11T12:26:59Z",
-  "modified": "2026-08-11T12:26:59Z",
-  "details": "   * SECURITY UPDATE: Integer overflow in doProlog related to\n     storeEntityValue and entity textLen (libexpat before 2.8.2)\n     - debian/patches/CVE-2026-56407.patch: cap the entity value pool\n       length at INT_MAX before assigning it to the signed\n       ENTITY::textLen in doProlog\n     - CVE-2026-56407\n   * SECURITY UPDATE: Integer overflow in copyString (libexpat before\n     2.8.2)\n     - debian/patches/CVE-2026-56408.patch: reject lengths above\n       SIZE_MAX / sizeof(XML_Char) before sizing the copy, closing the\n       multiplication overflow in wide-character (libexpatw) builds\n     - CVE-2026-56408\n   * SECURITY UPDATE: Integer overflow for the output filename in xmlwf\n     when -d outputDir is used (libexpat before 2.8.2)\n     - debian/patches/CVE-2026-56409.patch: check the output path join\n       for addition and multiplication overflow, and check the malloc\n       result, before writing the joined path\n     - CVE-2026-56409",
+  "published": "2026-08-11T12:26:48Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: Integer overflow in doProlog related to\n     storeEntityValue and entity textLen (libexpat before 2.8.2)\n     - debian/patches/CVE-2026-56407.patch: cap the entity value pool\n       length at INT_MAX before assigning it to the signed\n       ENTITY::textLen in doProlog\n     - CVE-2026-56407\n   * SECURITY UPDATE: Integer overflow in copyString (libexpat before\n     2.8.2)\n     - debian/patches/CVE-2026-56408.patch: reject lengths above\n       SIZE_MAX / sizeof(XML_Char) before sizing the copy, closing the\n       multiplication overflow in wide-character (libexpatw) builds\n     - CVE-2026-56408\n   * SECURITY UPDATE: Integer overflow for the output filename in xmlwf\n     when -d outputDir is used (libexpat before 2.8.2)\n     - debian/patches/CVE-2026-56409.patch: check the output path join\n       for addition and multiplication overflow, and check the malloc\n       result, before writing the joined path\n     - CVE-2026-56409",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian10els/CLSA-2026-1786451206.html",
