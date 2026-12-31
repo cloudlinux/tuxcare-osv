@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798676354",
+  "summary": "pki-servlet-engine security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "pki-servlet-4.0-api",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-4.0-api?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.2.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.6",
+        "name": "pki-servlet-engine",
+        "purl": "pkg:rpm/tuxcare/pki-servlet-engine?distro=almalinux-9.6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:9.0.50-1.el9_2.2.tuxcare.els10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-74049",
+    "CVE-2026-77756"
+  ],
+  "published": "2026-12-31T00:19:17Z",
+  "modified": "2026-12-31T00:19:43Z",
+  "details": "- CVE-2026-74049: Execution After Redirect (EAR) vulnerability in Apache Tomcat\n- CVE-2026-77756: Inconsistent Interpretation of HTTP Requests ('HTTP\n  Request/Response Smuggling') vulnerability in Apache Tomcat caused by\n  processing the transfer-encoding header for an HTTP/1.0 request may allow an\n  attacker to cause one request from another user to fail when Tomcat is\n  located behind a reverse proxy",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/tuxcare9.6esu/CLSA-2026-1798676354.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74049",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77756",
+      "type": "ADVISORY"
+    }
+  ]
+}

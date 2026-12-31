@@ -127,9 +127,9 @@
   "upstream": [
     "CVE-2026-89157"
   ],
-  "published": "2026-09-18T15:32:57Z",
-  "modified": "2026-09-18T15:32:57Z",
-  "details": "   * SECURITY UPDATE: Integer overflow in the allocation size computation of\n     pcre2_pattern_convert() and pcre2_substring_get_bynumber() leading to an\n     undersized buffer and an out-of-bounds heap write, because both sites\n     multiplied the code-unit count by the code-unit BIT width rather than its\n     byte width and never checked the product for wraparound; reachable with a\n     large pattern or captured substring on 32-bit platforms\n     - debian/patches/CVE-2026-89157.patch: size both allocations with\n       CU2BYTES() and reject a code-unit count that would overflow\n       sizeof(pcre2_memctl) + CU2BYTES(n + 1), in src/pcre2_convert.c and\n       src/pcre2_substring.c\n     - CVE-2026-89157",
+  "published": "2026-09-18T15:32:48Z",
+  "modified": "2026-12-28T23:10:46Z",
+  "details": "* SECURITY UPDATE: Integer overflow in the allocation size computation of\n     pcre2_pattern_convert() and pcre2_substring_get_bynumber() leading to an\n     undersized buffer and an out-of-bounds heap write, because both sites\n     multiplied the code-unit count by the code-unit BIT width rather than its\n     byte width and never checked the product for wraparound; reachable with a\n     large pattern or captured substring on 32-bit platforms\n     - debian/patches/CVE-2026-89157.patch: size both allocations with\n       CU2BYTES() and reject a code-unit count that would overflow\n       sizeof(pcre2_memctl) + CU2BYTES(n + 1), in src/pcre2_convert.c and\n       src/pcre2_substring.c\n     - CVE-2026-89157",
   "references": [
     {
       "url": "https://errata.tuxcare.com/els_os/debian11els/CLSA-2026-1789745566.html",
