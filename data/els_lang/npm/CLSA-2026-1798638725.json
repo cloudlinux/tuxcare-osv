@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798638725",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-30T14:52:06Z",
+  "summary": "TuxCare security update for @intlify/core (1 CVE)",
+  "details": "TuxCare rebuilt @intlify/core to address 1 CVE. Fixed in 10.0.8-tuxcare.5.",
+  "upstream": [
+    "CVE-2026-118257"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@intlify/core",
+        "purl": "pkg:npm/%40intlify/core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0.8-tuxcare.0"
+            },
+            {
+              "fixed": "10.0.8-tuxcare.5"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "10.0.8",
+        "10.0.8-tuxcare.4"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "10.0.8",
+          "fixed_version": "10.0.8-tuxcare.5"
+        }
+      }
+    }
+  ]
+}

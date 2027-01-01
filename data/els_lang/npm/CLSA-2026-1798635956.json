@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798635956",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-30T14:05:56Z",
+  "summary": "TuxCare security update for is-my-json-valid (1 CVE)",
+  "details": "TuxCare rebuilt is-my-json-valid to address 1 CVE. Fixed in 2.13.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2018-1107"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "is-my-json-valid",
+        "purl": "pkg:npm/is-my-json-valid"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.13.1-tuxcare.0"
+            },
+            {
+              "fixed": "2.13.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.13.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.13.1",
+          "fixed_version": "2.13.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

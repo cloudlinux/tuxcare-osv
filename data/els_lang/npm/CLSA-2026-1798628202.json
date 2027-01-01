@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798628202",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-30T11:56:42Z",
+  "summary": "TuxCare security update for valibot (1 CVE)",
+  "details": "TuxCare rebuilt valibot to address 1 CVE. Fixed in 0.42.1-tuxcare.2.",
+  "upstream": [
+    "CVE-2025-66020"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "valibot",
+        "purl": "pkg:npm/valibot"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.42.1-tuxcare.0"
+            },
+            {
+              "fixed": "0.42.1-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.42.1",
+        "0.42.1-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.42.1",
+          "fixed_version": "0.42.1-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798727623",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-31T15:33:43Z",
+  "summary": "TuxCare security update for diff (1 CVE)",
+  "details": "TuxCare rebuilt diff to address 1 CVE. Fixed in 4.0.2-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-147505"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "diff",
+        "purl": "pkg:npm/diff"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.2-tuxcare.0"
+            },
+            {
+              "fixed": "4.0.2-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "4.0.2",
+        "4.0.2-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "4.0.2",
+          "fixed_version": "4.0.2-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

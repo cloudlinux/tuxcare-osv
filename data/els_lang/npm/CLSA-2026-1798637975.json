@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798637975",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-30T14:39:35Z",
+  "summary": "TuxCare security update for messageformat (1 CVE)",
+  "details": "TuxCare rebuilt messageformat to address 1 CVE. Fixed in 2.3.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-57349"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "messageformat",
+        "purl": "pkg:npm/messageformat"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.0-tuxcare.0"
+            },
+            {
+              "fixed": "2.3.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.3.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.3.0",
+          "fixed_version": "2.3.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

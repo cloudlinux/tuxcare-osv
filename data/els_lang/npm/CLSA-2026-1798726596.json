@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798726596",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-31T15:16:35Z",
+  "summary": "TuxCare security update for @fastify/static (1 CVE)",
+  "details": "TuxCare rebuilt @fastify/static to address 1 CVE. Fixed in 7.0.4-tuxcare.2.",
+  "upstream": [
+    "CVE-2026-115515"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "@fastify/static",
+        "purl": "pkg:npm/%40fastify/static"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.4-tuxcare.0"
+            },
+            {
+              "fixed": "7.0.4-tuxcare.2"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "7.0.4",
+        "7.0.4-tuxcare.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "7.0.4",
+          "fixed_version": "7.0.4-tuxcare.2"
+        }
+      }
+    }
+  ]
+}

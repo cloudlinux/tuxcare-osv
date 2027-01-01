@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798550311",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-29T14:18:32Z",
+  "summary": "TuxCare security update for node-forge (5 CVEs)",
+  "details": "TuxCare rebuilt node-forge to address 5 CVEs. Fixed in 1.4.4-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-159116",
+    "CVE-2026-159117",
+    "CVE-2026-159118",
+    "CVE-2026-159119",
+    "CVE-2026-161164"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "node-forge",
+        "purl": "pkg:npm/node-forge"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.4-tuxcare.0"
+            },
+            {
+              "fixed": "1.4.4-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.4.4",
+        "1.4.4-tuxcare.1",
+        "1.4.4-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.4.4",
+          "fixed_version": "1.4.4-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798717867",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-31T12:51:08Z",
+  "summary": "TuxCare security update for vite-plus (1 CVE)",
+  "details": "TuxCare rebuilt vite-plus to address 1 CVE. Fixed in 0.3.3-tuxcare.3.",
+  "upstream": [
+    "CVE-2026-162119"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "vite-plus",
+        "purl": "pkg:npm/vite-plus"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.3.3-tuxcare.0"
+            },
+            {
+              "fixed": "0.3.3-tuxcare.3"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.3.3",
+        "0.3.3-tuxcare.1",
+        "0.3.3-tuxcare.2"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.3.3",
+          "fixed_version": "0.3.3-tuxcare.3"
+        }
+      }
+    }
+  ]
+}

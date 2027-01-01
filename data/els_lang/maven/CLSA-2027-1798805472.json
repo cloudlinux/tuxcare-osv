@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2027-1798805472",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2027-01-01T10:40:55Z",
+  "summary": "TuxCare security update for org.eclipse.jetty:jetty-webapp (1 CVE)",
+  "details": "TuxCare rebuilt org.eclipse.jetty:jetty-webapp to address 1 CVE. Fixed in 9.2.6.v20141205-tuxcare.1.",
+  "upstream": [
+    "CVE-2020-27216"
+  ],
+  "related": [
+    "CLSA-2027-1798796454"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.eclipse.jetty:jetty-webapp",
+        "purl": "pkg:maven/org.eclipse.jetty/jetty-webapp"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.6.v20141205"
+            },
+            {
+              "fixed": "9.2.6.v20141205-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "9.2.6.v20141205"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "9.2.6.v20141205",
+          "fixed_version": "9.2.6.v20141205-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

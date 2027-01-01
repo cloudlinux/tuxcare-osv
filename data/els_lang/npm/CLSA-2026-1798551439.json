@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798551439",
+  "modified": "2027-01-01T23:36:13Z",
+  "published": "2026-12-29T14:37:19Z",
+  "summary": "TuxCare security update for ses (1 CVE)",
+  "details": "TuxCare rebuilt ses to address 1 CVE. Fixed in 0.18.8-tuxcare.1.",
+  "upstream": [
+    "CVE-2025-32792"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:npm",
+        "name": "ses",
+        "purl": "pkg:npm/ses"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.18.8-tuxcare.0"
+            },
+            {
+              "fixed": "0.18.8-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "0.18.8"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "0.18.8",
+          "fixed_version": "0.18.8-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
