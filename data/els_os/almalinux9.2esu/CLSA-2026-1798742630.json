@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798742630",
+  "summary": "compat-openssl11 security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:AlmaLinux:9.2",
+        "name": "compat-openssl11",
+        "purl": "pkg:rpm/tuxcare/compat-openssl11?distro=almalinux-9.2"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.1.1k-4.el9_0.tuxcare.els12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-28387"
+  ],
+  "published": "2026-12-31T18:43:54Z",
+  "modified": "2026-12-31T18:44:19Z",
+  "details": "- CVE-2026-28387: fix use-after-free and double free in a TLS client that does\n  DANE authentication with both PKIX-TA/PKIX-EE and DANE-TA TLSA records",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/almalinux9.2esu/CLSA-2026-1798742630.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28387",
+      "type": "ADVISORY"
+    }
+  ]
+}
