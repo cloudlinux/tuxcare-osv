@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2027-1798814514",
+  "modified": "2027-01-02T01:42:05Z",
+  "published": "2027-01-01T15:41:55Z",
+  "summary": "TuxCare security update for org.apache.httpcomponents.client5:httpclient5 (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.httpcomponents.client5:httpclient5 to address 1 CVE. Fixed in 5.0-tuxcare.1.",
+  "upstream": [
+    "CVE-2026-64607"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.httpcomponents.client5:httpclient5",
+        "purl": "pkg:maven/org.apache.httpcomponents.client5/httpclient5"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0"
+            },
+            {
+              "fixed": "5.0-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "5.0"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "5.0",
+          "fixed_version": "5.0-tuxcare.1"
+        }
+      }
+    }
+  ]
+}

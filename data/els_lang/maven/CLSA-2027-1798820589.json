@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2027-1798820589",
+  "modified": "2027-01-02T01:42:05Z",
+  "published": "2027-01-01T17:23:10Z",
+  "summary": "TuxCare security update for org.wildfly.security:wildfly-elytron-realm-token (1 CVE)",
+  "details": "TuxCare rebuilt org.wildfly.security:wildfly-elytron-realm-token to address 1 CVE. Fixed in 2.2.2.Final-tuxcare.1.",
+  "upstream": [
+    "CVE-2024-1233"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.wildfly.security:wildfly-elytron-realm-token",
+        "purl": "pkg:maven/org.wildfly.security/wildfly-elytron-realm-token"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.2.Final"
+            },
+            {
+              "fixed": "2.2.2.Final-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "2.2.2.Final"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "2.2.2.Final",
+          "fixed_version": "2.2.2.Final-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
