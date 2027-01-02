@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2027-1798843136",
+  "modified": "2027-01-02T04:00:07Z",
+  "published": "2027-01-01T23:38:57Z",
+  "summary": "TuxCare security update for org.apache.avro:avro (1 CVE)",
+  "details": "TuxCare rebuilt org.apache.avro:avro to address 1 CVE. Fixed in 1.10.1-tuxcare.1.",
+  "upstream": [
+    "CVE-2023-39410"
+  ],
+  "related": [
+    "CLSA-2027-1798787501"
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:Maven",
+        "name": "org.apache.avro:avro",
+        "purl": "pkg:maven/org.apache.avro/avro"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.10.1"
+            },
+            {
+              "fixed": "1.10.1-tuxcare.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.10.1"
+      ],
+      "database_specific": {
+        "tuxcare": {
+          "base_version": "1.10.1",
+          "fixed_version": "1.10.1-tuxcare.1"
+        }
+      }
+    }
+  ]
+}
