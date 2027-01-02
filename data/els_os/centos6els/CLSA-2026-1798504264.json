@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.8.0",
+  "id": "CLSA-2026-1798504264",
+  "summary": "java-1.7.0-openjdk security update",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:6",
+        "name": "java-1.7.0-openjdk",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk?distro=centos-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:6",
+        "name": "java-1.7.0-openjdk-demo",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-demo?distro=centos-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:6",
+        "name": "java-1.7.0-openjdk-devel",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-devel?distro=centos-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:6",
+        "name": "java-1.7.0-openjdk-javadoc",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-javadoc?distro=centos-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "TuxCare:CentOS:6",
+        "name": "java-1.7.0-openjdk-src",
+        "purl": "pkg:rpm/tuxcare/java-1.7.0-openjdk-src?distro=centos-6"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1:1.7.0.351-2.6.28.0.el6.tuxcare.els7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upstream": [
+    "CVE-2026-91403"
+  ],
+  "published": "2026-12-29T00:31:06Z",
+  "modified": "2027-01-02T08:02:58Z",
+  "details": "- CVE-2026-91403: distrust eMudhra intermediate CA certificates signed\n  with weak keys by adding them to blacklisted.certs (JDK-8395142)",
+  "references": [
+    {
+      "url": "https://errata.tuxcare.com/els_os/centos6els/CLSA-2026-1798504264.html",
+      "type": "ADVISORY"
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91403",
+      "type": "ADVISORY"
+    }
+  ]
+}
